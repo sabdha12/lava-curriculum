@@ -1,0 +1,1375 @@
+34 runs on 2 worker(s)
+[sanity_1_0 s42]    10,240 steps  task=direct  target greedy=0.25 stoch=0.88  stages=[0.1, 0.12, 0.0]  1s
+[sanity_1_0 s42]    20,480 steps  task=direct  target greedy=0.75 stoch=0.98  stages=[0.63, 0.36, 0.0]  1s
+[sanity_1_0 s42]    30,208 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[1.0, 0.53, 0.0]  2s
+[sanity_4_0 s42]    50,176 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.0, 0.01, 0.0]  3s
+[sanity_1_0 s42]    40,448 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[1.0, 0.52, 0.0]  3s
+[sanity_1_0 s42]    50,176 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[0.98, 0.56, 0.0]  4s
+[sanity_1_0 s42]    60,416 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[0.98, 0.54, 0.0]  5s
+[sanity_4_0 s42]   100,352 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.0, 0.0, 0.0]  6s
+[sanity_1_0 s42]    70,144 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[0.93, 0.59, 0.0]  6s
+[sanity_1_0 s42]    80,384 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[0.98, 0.57, 0.0]  8s
+[sanity_4_0 s42]   150,016 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.0, 0.02, 0.0]  8s
+[sanity_1_0 s42]    90,112 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[1.0, 0.55, 0.0]  9s
+[sanity_1_0 s42]   100,352 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[0.99, 0.56, 0.0]  10s
+[sanity_4_0 s42]   200,192 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.0, 0.02, 0.0]  11s
+[sanity_1_0 s42]   110,080 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[0.98, 0.53, 0.0]  12s
+[sanity_1_0 s42]   120,320 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[1.0, 0.6, 0.0]  14s
+[sanity_4_0 s42]   250,368 steps  task=direct  target greedy=0.00 stoch=0.10  stages=[0.03, 0.02, 0.0]  14s
+[sanity_1_0 s42]   130,048 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[1.0, 0.6, 0.0]  15s
+[sanity_1_0 s42]   140,288 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[1.0, 0.56, 0.0]  17s
+[sanity_4_0 s42]   300,032 steps  task=direct  target greedy=0.00 stoch=0.24  stages=[0.16, 0.1, 0.0]  17s
+[sanity_1_0 s42]   150,016 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[1.0, 0.62, 0.0]  18s
+[sanity_1_0 s42]   160,256 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[1.0, 0.57, 0.0]  20s
+[sanity_4_0 s42]   350,208 steps  task=direct  target greedy=0.04 stoch=0.46  stages=[0.31, 0.25, 0.09]  21s
+[sanity_1_0 s42]   170,496 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[0.99, 0.56, 0.0]  21s
+[sanity_1_0 s42]   180,224 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[0.99, 0.55, 0.0]  22s
+[sanity_4_0 s42]   400,384 steps  task=direct  target greedy=0.29 stoch=0.71  stages=[0.63, 0.37, 0.4]  24s
+[sanity_1_0 s42]   190,464 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[1.0, 0.52, 0.0]  24s
+[sanity_1_0 s42]   200,192 steps  task=direct  target greedy=1.00 stoch=1.00  stages=[1.0, 0.57, 0.0]  26s
+done: results/sanity/sanity_1_0_s42.json
+[sanity_4_0 s42]   450,048 steps  task=direct  target greedy=0.46 stoch=0.91  stages=[0.66, 0.41, 0.49]  27s
+[direct s42]    50,176 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.01, 0.03, 0.0]  3s
+[sanity_4_0 s42]   500,224 steps  task=direct  target greedy=0.65 stoch=0.95  stages=[0.83, 0.53, 0.69]  30s
+[direct s42]   100,352 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.01, 0.03, 0.0]  5s
+[sanity_4_0 s42]   550,400 steps  task=direct  target greedy=0.68 stoch=0.96  stages=[0.79, 0.54, 0.81]  33s
+[direct s42]   150,016 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.01, 0.03, 0.0]  8s
+[sanity_4_0 s42]   600,064 steps  task=direct  target greedy=0.78 stoch=0.97  stages=[0.72, 0.59, 0.88]  36s
+[direct s42]   200,192 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.0, 0.01, 0.0]  11s
+[sanity_4_0 s42]   650,240 steps  task=direct  target greedy=0.78 stoch=0.99  stages=[0.78, 0.59, 0.87]  39s
+[direct s42]   250,368 steps  task=direct  target greedy=0.00 stoch=0.03  stages=[0.02, 0.05, 0.0]  14s
+[sanity_4_0 s42]   700,416 steps  task=direct  target greedy=0.84 stoch=0.98  stages=[0.88, 0.64, 0.93]  42s
+[direct s42]   300,032 steps  task=direct  target greedy=0.00 stoch=0.06  stages=[0.18, 0.06, 0.0]  17s
+[sanity_4_0 s42]   750,080 steps  task=direct  target greedy=0.80 stoch=0.98  stages=[0.8, 0.63, 0.91]  45s
+[direct s42]   350,208 steps  task=direct  target greedy=0.00 stoch=0.07  stages=[0.16, 0.13, 0.0]  20s
+[sanity_4_0 s42]   800,256 steps  task=direct  target greedy=0.87 stoch=0.97  stages=[0.73, 0.6, 0.94]  48s
+[direct s42]   400,384 steps  task=direct  target greedy=0.05 stoch=0.43  stages=[0.39, 0.28, 0.16]  23s
+[sanity_4_0 s42]   850,432 steps  task=direct  target greedy=0.93 stoch=0.98  stages=[0.74, 0.65, 0.94]  51s
+[direct s42]   450,048 steps  task=direct  target greedy=0.17 stoch=0.60  stages=[0.68, 0.41, 0.34]  26s
+[sanity_4_0 s42]   900,096 steps  task=direct  target greedy=0.89 stoch=0.98  stages=[0.91, 0.66, 0.93]  54s
+[direct s42]   500,224 steps  task=direct  target greedy=0.19 stoch=0.74  stages=[0.68, 0.5, 0.51]  28s
+[sanity_4_0 s42]   950,272 steps  task=direct  target greedy=0.94 stoch=0.99  stages=[0.97, 0.74, 0.97]  57s
+[direct s42]   550,400 steps  task=direct  target greedy=0.37 stoch=0.73  stages=[0.96, 0.59, 0.68]  31s
+[sanity_4_0 s42] 1,000,448 steps  task=direct  target greedy=0.92 stoch=0.98  stages=[0.7, 0.47, 0.9]  60s
+[direct s42]   600,064 steps  task=direct  target greedy=0.37 stoch=0.83  stages=[0.84, 0.61, 0.63]  34s
+[sanity_4_0 s42] 1,050,112 steps  task=direct  target greedy=0.84 stoch=0.97  stages=[0.82, 0.55, 0.91]  62s
+[direct s42]   650,240 steps  task=direct  target greedy=0.50 stoch=0.86  stages=[0.88, 0.6, 0.8]  37s
+[sanity_4_0 s42] 1,100,288 steps  task=direct  target greedy=0.90 stoch=0.97  stages=[0.71, 0.58, 0.94]  66s
+[direct s42]   700,416 steps  task=direct  target greedy=0.46 stoch=0.88  stages=[0.9, 0.66, 0.82]  40s
+[sanity_4_0 s42] 1,150,464 steps  task=direct  target greedy=0.87 stoch=0.98  stages=[0.65, 0.5, 0.91]  70s
+[direct s42]   750,080 steps  task=direct  target greedy=0.55 stoch=0.86  stages=[0.86, 0.65, 0.85]  43s
+[sanity_4_0 s42] 1,200,128 steps  task=direct  target greedy=0.91 stoch=0.99  stages=[0.67, 0.5, 0.97]  73s
+[direct s42]   800,256 steps  task=direct  target greedy=0.48 stoch=0.90  stages=[0.86, 0.64, 0.81]  46s
+[sanity_4_0 s42] 1,250,304 steps  task=direct  target greedy=0.93 stoch=0.98  stages=[0.72, 0.56, 0.97]  76s
+[direct s42]   850,432 steps  task=direct  target greedy=0.52 stoch=0.87  stages=[0.96, 0.6, 0.82]  50s
+[sanity_4_0 s42] 1,300,480 steps  task=direct  target greedy=0.87 stoch=0.99  stages=[0.61, 0.46, 0.89]  79s
+[direct s42]   900,096 steps  task=direct  target greedy=0.70 stoch=0.89  stages=[0.93, 0.71, 0.89]  53s
+[sanity_4_0 s42] 1,350,144 steps  task=direct  target greedy=0.94 stoch=1.00  stages=[0.75, 0.6, 0.95]  82s
+[direct s42]   950,272 steps  task=direct  target greedy=0.62 stoch=0.86  stages=[0.86, 0.69, 0.81]  56s
+[sanity_4_0 s42] 1,400,320 steps  task=direct  target greedy=0.94 stoch=0.99  stages=[0.82, 0.62, 0.93]  85s
+[direct s42] 1,000,448 steps  task=direct  target greedy=0.60 stoch=0.91  stages=[0.86, 0.69, 0.89]  61s
+[sanity_4_0 s42] 1,450,496 steps  task=direct  target greedy=0.98 stoch=0.99  stages=[0.88, 0.68, 0.94]  89s
+[direct s42] 1,050,112 steps  task=direct  target greedy=0.66 stoch=0.88  stages=[0.97, 0.7, 0.89]  64s
+[sanity_4_0 s42] 1,500,160 steps  task=direct  target greedy=0.92 stoch=0.99  stages=[0.76, 0.54, 0.96]  92s
+[direct s42] 1,100,288 steps  task=direct  target greedy=0.64 stoch=0.86  stages=[0.9, 0.7, 0.86]  67s
+[sanity_4_0 s42] 1,550,336 steps  task=direct  target greedy=0.92 stoch=0.98  stages=[0.69, 0.54, 0.94]  95s
+[direct s42] 1,150,464 steps  task=direct  target greedy=0.66 stoch=0.92  stages=[0.93, 0.72, 0.89]  70s
+[sanity_4_0 s42] 1,600,000 steps  task=direct  target greedy=0.93 stoch=1.00  stages=[0.6, 0.52, 0.92]  98s
+[direct s42] 1,200,128 steps  task=direct  target greedy=0.70 stoch=0.94  stages=[0.94, 0.75, 0.88]  72s
+[sanity_4_0 s42] 1,650,176 steps  task=direct  target greedy=0.95 stoch=1.00  stages=[0.87, 0.64, 0.97]  101s
+[direct s42] 1,250,304 steps  task=direct  target greedy=0.69 stoch=0.86  stages=[0.77, 0.63, 0.9]  76s
+[sanity_4_0 s42] 1,700,352 steps  task=direct  target greedy=0.97 stoch=0.98  stages=[0.62, 0.58, 0.97]  104s
+[direct s42] 1,300,480 steps  task=direct  target greedy=0.73 stoch=0.92  stages=[0.8, 0.64, 0.93]  78s
+[direct s42] 1,350,144 steps  task=direct  target greedy=0.69 stoch=0.91  stages=[0.89, 0.68, 0.93]  82s
+[sanity_4_0 s42] 1,750,016 steps  task=direct  target greedy=0.88 stoch=1.00  stages=[0.82, 0.62, 0.96]  108s
+[direct s42] 1,400,320 steps  task=direct  target greedy=0.72 stoch=0.91  stages=[0.87, 0.69, 0.94]  85s
+[sanity_4_0 s42] 1,800,192 steps  task=direct  target greedy=0.94 stoch=1.00  stages=[0.77, 0.57, 0.92]  112s
+[direct s42] 1,450,496 steps  task=direct  target greedy=0.73 stoch=0.93  stages=[0.78, 0.66, 0.95]  88s
+[sanity_4_0 s42] 1,850,368 steps  task=direct  target greedy=0.91 stoch=0.99  stages=[0.95, 0.67, 0.94]  115s
+[sanity_4_0 s42] 1,900,032 steps  task=direct  target greedy=0.94 stoch=1.00  stages=[0.79, 0.63, 0.98]  118s
+[direct s42] 1,500,160 steps  task=direct  target greedy=0.70 stoch=0.92  stages=[0.88, 0.74, 0.9]  91s
+[sanity_4_0 s42] 1,950,208 steps  task=direct  target greedy=0.98 stoch=1.00  stages=[0.79, 0.62, 0.97]  120s
+[direct s42] 1,550,336 steps  task=direct  target greedy=0.72 stoch=0.92  stages=[0.93, 0.7, 0.86]  95s
+[sanity_4_0 s42] 2,000,384 steps  task=direct  target greedy=0.93 stoch=1.00  stages=[0.75, 0.53, 0.91]  123s
+done: results/sanity/sanity_4_0_s42.json
+[direct s42] 1,600,000 steps  task=direct  target greedy=0.79 stoch=0.92  stages=[0.89, 0.75, 0.92]  98s
+[direct s101]    50,176 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.0, 0.0, 0.0]  4s
+[direct s42] 1,650,176 steps  task=direct  target greedy=0.70 stoch=0.91  stages=[0.82, 0.62, 0.87]  102s
+[direct s101]   100,352 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.02, 0.02, 0.0]  8s
+[direct s42] 1,700,352 steps  task=direct  target greedy=0.66 stoch=0.91  stages=[0.79, 0.67, 0.88]  106s
+[direct s101]   150,016 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.04, 0.05, 0.0]  11s
+[direct s42] 1,750,016 steps  task=direct  target greedy=0.76 stoch=0.95  stages=[0.82, 0.64, 0.92]  110s
+[direct s101]   200,192 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.02, 0.0, 0.0]  15s
+[direct s42] 1,800,192 steps  task=direct  target greedy=0.80 stoch=0.95  stages=[0.9, 0.71, 0.95]  114s
+[direct s101]   250,368 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.04, 0.02, 0.0]  18s
+[direct s42] 1,850,368 steps  task=direct  target greedy=0.79 stoch=0.95  stages=[0.96, 0.74, 0.93]  117s
+[direct s101]   300,032 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.06, 0.04, 0.0]  20s
+[direct s101]   350,208 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.06, 0.04, 0.0]  23s
+[direct s42] 1,900,032 steps  task=direct  target greedy=0.80 stoch=0.93  stages=[0.8, 0.54, 0.95]  121s
+[direct s101]   400,384 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.03, 0.03, 0.0]  26s
+[direct s42] 1,950,208 steps  task=direct  target greedy=0.76 stoch=0.91  stages=[0.72, 0.63, 0.89]  125s
+[direct s101]   450,048 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.01, 0.03, 0.0]  29s
+[direct s42] 2,000,384 steps  task=direct  target greedy=0.84 stoch=0.92  stages=[0.83, 0.66, 0.94]  129s
+[direct s101]   500,224 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.01, 0.02, 0.0]  32s
+done: results/main/direct_s42.json
+[direct s101]   550,400 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.01, 0.02, 0.0]  34s
+[direct s202]    50,176 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.0, 0.0, 0.0]  3s
+[direct s101]   600,064 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.0, 0.01, 0.0]  37s
+[direct s202]   100,352 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.02, 0.04, 0.0]  6s
+[direct s101]   650,240 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.02, 0.03, 0.0]  40s
+[direct s202]   150,016 steps  task=direct  target greedy=0.00 stoch=0.02  stages=[0.06, 0.03, 0.0]  10s
+[direct s101]   700,416 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.02, 0.05, 0.0]  43s
+[direct s202]   200,192 steps  task=direct  target greedy=0.00 stoch=0.01  stages=[0.03, 0.04, 0.0]  13s
+[direct s101]   750,080 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.01, 0.02, 0.0]  46s
+[direct s202]   250,368 steps  task=direct  target greedy=0.00 stoch=0.03  stages=[0.02, 0.04, 0.0]  15s
+[direct s101]   800,256 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.05, 0.08, 0.0]  49s
+[direct s202]   300,032 steps  task=direct  target greedy=0.00 stoch=0.12  stages=[0.11, 0.04, 0.02]  18s
+[direct s101]   850,432 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.03, 0.08, 0.0]  53s
+[direct s202]   350,208 steps  task=direct  target greedy=0.00 stoch=0.17  stages=[0.31, 0.18, 0.0]  21s
+[direct s202]   400,384 steps  task=direct  target greedy=0.07 stoch=0.33  stages=[0.45, 0.28, 0.09]  24s
+[direct s101]   900,096 steps  task=direct  target greedy=0.00 stoch=0.03  stages=[0.09, 0.07, 0.01]  56s
+[direct s202]   450,048 steps  task=direct  target greedy=0.14 stoch=0.52  stages=[0.64, 0.31, 0.32]  27s
+[direct s101]   950,272 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.1, 0.08, 0.0]  59s
+[direct s202]   500,224 steps  task=direct  target greedy=0.24 stoch=0.70  stages=[0.51, 0.46, 0.57]  30s
+[direct s101] 1,000,448 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.13, 0.09, 0.0]  63s
+[direct s202]   550,400 steps  task=direct  target greedy=0.32 stoch=0.78  stages=[0.69, 0.54, 0.7]  34s
+[direct s101] 1,050,112 steps  task=direct  target greedy=0.00 stoch=0.03  stages=[0.12, 0.08, 0.0]  66s
+[direct s202]   600,064 steps  task=direct  target greedy=0.41 stoch=0.83  stages=[0.77, 0.62, 0.78]  37s
+[direct s101] 1,100,288 steps  task=direct  target greedy=0.01 stoch=0.20  stages=[0.17, 0.15, 0.02]  70s
+[direct s202]   650,240 steps  task=direct  target greedy=0.43 stoch=0.82  stages=[0.53, 0.41, 0.66]  40s
+[direct s101] 1,150,464 steps  task=direct  target greedy=0.21 stoch=0.67  stages=[0.48, 0.35, 0.3]  73s
+[direct s202]   700,416 steps  task=direct  target greedy=0.47 stoch=0.83  stages=[0.7, 0.51, 0.74]  43s
+[direct s101] 1,200,128 steps  task=direct  target greedy=0.33 stoch=0.70  stages=[0.69, 0.5, 0.38]  76s
+[direct s202]   750,080 steps  task=direct  target greedy=0.50 stoch=0.83  stages=[0.83, 0.65, 0.77]  46s
+[direct s101] 1,250,304 steps  task=direct  target greedy=0.53 stoch=0.81  stages=[0.74, 0.49, 0.67]  79s
+[direct s202]   800,256 steps  task=direct  target greedy=0.50 stoch=0.89  stages=[0.77, 0.58, 0.7]  49s
+[direct s101] 1,300,480 steps  task=direct  target greedy=0.43 stoch=0.80  stages=[0.83, 0.6, 0.72]  83s
+[direct s202]   850,432 steps  task=direct  target greedy=0.50 stoch=0.87  stages=[0.91, 0.66, 0.78]  52s
+[direct s101] 1,350,144 steps  task=direct  target greedy=0.51 stoch=0.85  stages=[0.61, 0.48, 0.74]  86s
+[direct s202]   900,096 steps  task=direct  target greedy=0.56 stoch=0.86  stages=[0.91, 0.69, 0.84]  56s
+[direct s101] 1,400,320 steps  task=direct  target greedy=0.56 stoch=0.88  stages=[0.86, 0.6, 0.8]  88s
+[direct s101] 1,450,496 steps  task=direct  target greedy=0.55 stoch=0.91  stages=[0.86, 0.7, 0.82]  91s
+[direct s202]   950,272 steps  task=direct  target greedy=0.54 stoch=0.87  stages=[0.75, 0.65, 0.85]  60s
+[direct s101] 1,500,160 steps  task=direct  target greedy=0.48 stoch=0.86  stages=[0.76, 0.69, 0.8]  94s
+[direct s202] 1,000,448 steps  task=direct  target greedy=0.54 stoch=0.87  stages=[0.72, 0.54, 0.85]  64s
+[direct s101] 1,550,336 steps  task=direct  target greedy=0.60 stoch=0.93  stages=[0.91, 0.71, 0.86]  97s
+[direct s202] 1,050,112 steps  task=direct  target greedy=0.66 stoch=0.90  stages=[0.85, 0.68, 0.87]  67s
+[direct s101] 1,600,000 steps  task=direct  target greedy=0.62 stoch=0.89  stages=[0.74, 0.63, 0.9]  100s
+[direct s202] 1,100,288 steps  task=direct  target greedy=0.67 stoch=0.90  stages=[0.83, 0.63, 0.83]  70s
+[direct s101] 1,650,176 steps  task=direct  target greedy=0.55 stoch=0.86  stages=[0.78, 0.61, 0.82]  103s
+[direct s202] 1,150,464 steps  task=direct  target greedy=0.58 stoch=0.91  stages=[0.73, 0.56, 0.77]  73s
+[direct s101] 1,700,352 steps  task=direct  target greedy=0.62 stoch=0.89  stages=[0.93, 0.69, 0.92]  105s
+[direct s202] 1,200,128 steps  task=direct  target greedy=0.67 stoch=0.90  stages=[0.79, 0.67, 0.89]  76s
+[direct s101] 1,750,016 steps  task=direct  target greedy=0.57 stoch=0.94  stages=[0.9, 0.7, 0.89]  108s
+[direct s202] 1,250,304 steps  task=direct  target greedy=0.62 stoch=0.92  stages=[0.94, 0.69, 0.9]  79s
+[direct s101] 1,800,192 steps  task=direct  target greedy=0.57 stoch=0.91  stages=[0.84, 0.68, 0.85]  111s
+[direct s202] 1,300,480 steps  task=direct  target greedy=0.78 stoch=0.91  stages=[0.77, 0.61, 0.91]  82s
+[direct s101] 1,850,368 steps  task=direct  target greedy=0.69 stoch=0.91  stages=[0.81, 0.74, 0.87]  115s
+[direct s202] 1,350,144 steps  task=direct  target greedy=0.62 stoch=0.90  stages=[0.9, 0.71, 0.84]  85s
+[direct s101] 1,900,032 steps  task=direct  target greedy=0.64 stoch=0.90  stages=[0.93, 0.74, 0.93]  118s
+[direct s202] 1,400,320 steps  task=direct  target greedy=0.71 stoch=0.90  stages=[0.75, 0.6, 0.87]  87s
+[direct s101] 1,950,208 steps  task=direct  target greedy=0.69 stoch=0.91  stages=[0.88, 0.69, 0.86]  122s
+[direct s202] 1,450,496 steps  task=direct  target greedy=0.72 stoch=0.92  stages=[0.93, 0.73, 0.92]  90s
+[direct s101] 2,000,384 steps  task=direct  target greedy=0.71 stoch=0.91  stages=[0.92, 0.77, 0.9]  125s
+[direct s202] 1,500,160 steps  task=direct  target greedy=0.68 stoch=0.92  stages=[0.68, 0.59, 0.91]  93s
+done: results/main/direct_s101.json
+[direct s202] 1,550,336 steps  task=direct  target greedy=0.64 stoch=0.91  stages=[0.95, 0.74, 0.8]  96s
+[direct s303]    50,176 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.01, 0.02, 0.0]  3s
+[direct s202] 1,600,000 steps  task=direct  target greedy=0.75 stoch=0.89  stages=[0.87, 0.75, 0.91]  99s
+[direct s303]   100,352 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.02, 0.02, 0.0]  6s
+[direct s202] 1,650,176 steps  task=direct  target greedy=0.65 stoch=0.93  stages=[0.95, 0.77, 0.96]  102s
+[direct s303]   150,016 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.03, 0.05, 0.0]  9s
+[direct s202] 1,700,352 steps  task=direct  target greedy=0.69 stoch=0.89  stages=[0.97, 0.78, 0.93]  104s
+[direct s303]   200,192 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.03, 0.03, 0.0]  12s
+[direct s202] 1,750,016 steps  task=direct  target greedy=0.71 stoch=0.94  stages=[0.86, 0.69, 0.94]  108s
+[direct s303]   250,368 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.02, 0.04, 0.0]  14s
+[direct s303]   300,032 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.05, 0.06, 0.0]  17s
+[direct s202] 1,800,192 steps  task=direct  target greedy=0.77 stoch=0.91  stages=[0.96, 0.7, 0.96]  111s
+[direct s303]   350,208 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.02, 0.03, 0.0]  20s
+[direct s202] 1,850,368 steps  task=direct  target greedy=0.74 stoch=0.94  stages=[0.85, 0.64, 0.92]  114s
+[direct s303]   400,384 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.02, 0.03, 0.0]  22s
+[direct s202] 1,900,032 steps  task=direct  target greedy=0.74 stoch=0.90  stages=[0.83, 0.65, 0.95]  117s
+[direct s303]   450,048 steps  task=direct  target greedy=0.00 stoch=0.02  stages=[0.0, 0.04, 0.0]  25s
+[direct s202] 1,950,208 steps  task=direct  target greedy=0.74 stoch=0.93  stages=[0.77, 0.6, 0.93]  120s
+[direct s303]   500,224 steps  task=direct  target greedy=0.00 stoch=0.02  stages=[0.03, 0.04, 0.0]  28s
+[direct s202] 2,000,384 steps  task=direct  target greedy=0.73 stoch=0.95  stages=[0.88, 0.61, 0.95]  124s
+done: results/main/direct_s202.json
+[direct s303]   550,400 steps  task=direct  target greedy=0.00 stoch=0.05  stages=[0.01, 0.08, 0.0]  31s
+[direct s404]    50,176 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.02, 0.01, 0.0]  3s
+[direct s303]   600,064 steps  task=direct  target greedy=0.00 stoch=0.03  stages=[0.01, 0.04, 0.0]  35s
+[direct s404]   100,352 steps  task=direct  target greedy=0.00 stoch=0.01  stages=[0.01, 0.01, 0.0]  5s
+[direct s303]   650,240 steps  task=direct  target greedy=0.00 stoch=0.13  stages=[0.15, 0.07, 0.01]  38s
+[direct s404]   150,016 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.0, 0.0, 0.0]  8s
+[direct s404]   200,192 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.0, 0.02, 0.0]  11s
+[direct s303]   700,416 steps  task=direct  target greedy=0.01 stoch=0.41  stages=[0.3, 0.18, 0.11]  41s
+[direct s404]   250,368 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.02, 0.02, 0.0]  13s
+[direct s303]   750,080 steps  task=direct  target greedy=0.20 stoch=0.63  stages=[0.63, 0.35, 0.35]  45s
+[direct s404]   300,032 steps  task=direct  target greedy=0.00 stoch=0.00  stages=[0.03, 0.08, 0.0]  16s
+[direct s303]   800,256 steps  task=direct  target greedy=0.22 stoch=0.71  stages=[0.65, 0.44, 0.44]  48s
+[direct s404]   350,208 steps  task=direct  target greedy=0.00 stoch=0.03  stages=[0.03, 0.07, 0.0]  18s
+[direct s303]   850,432 steps  task=direct  target greedy=0.28 stoch=0.75  stages=[0.53, 0.45, 0.68]  51s
+[direct s404]   400,384 steps  task=direct  target greedy=0.00 stoch=0.07  stages=[0.08, 0.09, 0.0]  21s
+[direct s303]   900,096 steps  task=direct  target greedy=0.39 stoch=0.77  stages=[0.63, 0.51, 0.63]  54s
+[direct s404]   450,048 steps  task=direct  target greedy=0.00 stoch=0.19  stages=[0.16, 0.13, 0.04]  24s
+[direct s303]   950,272 steps  task=direct  target greedy=0.37 stoch=0.71  stages=[0.75, 0.55, 0.61]  57s
+[direct s404]   500,224 steps  task=direct  target greedy=0.03 stoch=0.42  stages=[0.35, 0.24, 0.11]  27s
+[direct s303] 1,000,448 steps  task=direct  target greedy=0.51 stoch=0.82  stages=[0.94, 0.64, 0.74]  59s
+[direct s404]   550,400 steps  task=direct  target greedy=0.15 stoch=0.65  stages=[0.66, 0.39, 0.29]  31s
+[direct s303] 1,050,112 steps  task=direct  target greedy=0.54 stoch=0.89  stages=[0.93, 0.7, 0.86]  62s
+[direct s404]   600,064 steps  task=direct  target greedy=0.23 stoch=0.75  stages=[0.6, 0.48, 0.51]  34s
+[direct s303] 1,100,288 steps  task=direct  target greedy=0.65 stoch=0.90  stages=[0.96, 0.71, 0.8]  65s
+[direct s404]   650,240 steps  task=direct  target greedy=0.30 stoch=0.84  stages=[0.63, 0.55, 0.66]  37s
+[direct s303] 1,150,464 steps  task=direct  target greedy=0.56 stoch=0.88  stages=[0.92, 0.75, 0.85]  68s
+[direct s404]   700,416 steps  task=direct  target greedy=0.33 stoch=0.85  stages=[0.57, 0.5, 0.55]  41s
+[direct s303] 1,200,128 steps  task=direct  target greedy=0.61 stoch=0.87  stages=[0.94, 0.63, 0.83]  72s
+[direct s404]   750,080 steps  task=direct  target greedy=0.48 stoch=0.86  stages=[0.79, 0.64, 0.7]  44s
+[direct s303] 1,250,304 steps  task=direct  target greedy=0.58 stoch=0.90  stages=[0.99, 0.76, 0.86]  75s
+[direct s404]   800,256 steps  task=direct  target greedy=0.46 stoch=0.82  stages=[0.71, 0.6, 0.68]  47s
+[direct s303] 1,300,480 steps  task=direct  target greedy=0.55 stoch=0.87  stages=[0.93, 0.69, 0.87]  78s
+[direct s404]   850,432 steps  task=direct  target greedy=0.51 stoch=0.88  stages=[0.72, 0.56, 0.74]  50s
+[direct s303] 1,350,144 steps  task=direct  target greedy=0.61 stoch=0.89  stages=[0.89, 0.74, 0.85]  81s
+[direct s404]   900,096 steps  task=direct  target greedy=0.56 stoch=0.89  stages=[0.81, 0.57, 0.63]  53s
+[direct s303] 1,400,320 steps  task=direct  target greedy=0.62 stoch=0.91  stages=[0.96, 0.74, 0.9]  84s
+[direct s404]   950,272 steps  task=direct  target greedy=0.63 stoch=0.85  stages=[0.69, 0.6, 0.64]  57s
+[direct s303] 1,450,496 steps  task=direct  target greedy=0.65 stoch=0.93  stages=[0.94, 0.65, 0.84]  88s
+[direct s404] 1,000,448 steps  task=direct  target greedy=0.61 stoch=0.94  stages=[0.68, 0.6, 0.86]  60s
+[direct s303] 1,500,160 steps  task=direct  target greedy=0.61 stoch=0.86  stages=[0.86, 0.76, 0.9]  91s
+[direct s404] 1,050,112 steps  task=direct  target greedy=0.67 stoch=0.91  stages=[0.78, 0.65, 0.92]  63s
+[direct s303] 1,550,336 steps  task=direct  target greedy=0.62 stoch=0.90  stages=[0.95, 0.75, 0.94]  94s
+[direct s404] 1,100,288 steps  task=direct  target greedy=0.60 stoch=0.89  stages=[0.75, 0.67, 0.72]  65s
+[direct s303] 1,600,000 steps  task=direct  target greedy=0.75 stoch=0.92  stages=[1.0, 0.79, 0.97]  96s
+[direct s404] 1,150,464 steps  task=direct  target greedy=0.69 stoch=0.89  stages=[0.81, 0.7, 0.8]  68s
+[direct s303] 1,650,176 steps  task=direct  target greedy=0.71 stoch=0.91  stages=[0.94, 0.7, 0.9]  99s
+[direct s404] 1,200,128 steps  task=direct  target greedy=0.62 stoch=0.92  stages=[0.93, 0.64, 0.83]  71s
+[direct s303] 1,700,352 steps  task=direct  target greedy=0.65 stoch=0.90  stages=[0.96, 0.78, 0.87]  102s
+[direct s303] 1,750,016 steps  task=direct  target greedy=0.69 stoch=0.92  stages=[0.9, 0.69, 0.93]  105s
+[direct s404] 1,250,304 steps  task=direct  target greedy=0.68 stoch=0.92  stages=[0.83, 0.73, 0.89]  74s
+[direct s404] 1,300,480 steps  task=direct  target greedy=0.58 stoch=0.88  stages=[0.89, 0.59, 0.74]  77s
+[direct s303] 1,800,192 steps  task=direct  target greedy=0.71 stoch=0.89  stages=[0.88, 0.71, 0.9]  108s
+[direct s404] 1,350,144 steps  task=direct  target greedy=0.67 stoch=0.92  stages=[0.75, 0.68, 0.89]  80s
+[direct s303] 1,850,368 steps  task=direct  target greedy=0.65 stoch=0.90  stages=[0.95, 0.69, 0.92]  112s
+[direct s404] 1,400,320 steps  task=direct  target greedy=0.77 stoch=0.93  stages=[0.84, 0.65, 0.83]  83s
+[direct s303] 1,900,032 steps  task=direct  target greedy=0.70 stoch=0.92  stages=[0.96, 0.68, 0.92]  115s
+[direct s404] 1,450,496 steps  task=direct  target greedy=0.66 stoch=0.91  stages=[0.81, 0.71, 0.9]  86s
+[direct s303] 1,950,208 steps  task=direct  target greedy=0.76 stoch=0.92  stages=[0.87, 0.69, 0.95]  118s
+[direct s404] 1,500,160 steps  task=direct  target greedy=0.78 stoch=0.91  stages=[0.98, 0.78, 0.95]  89s
+[direct s303] 2,000,384 steps  task=direct  target greedy=0.72 stoch=0.92  stages=[0.86, 0.7, 0.93]  121s
+done: results/main/direct_s303.json
+[direct s404] 1,550,336 steps  task=direct  target greedy=0.73 stoch=0.90  stages=[0.96, 0.74, 0.93]  92s
+[direct s404] 1,600,000 steps  task=direct  target greedy=0.76 stoch=0.92  stages=[0.82, 0.7, 0.88]  94s
+[fixed s42]    50,176 steps  task=(1, 0)  target greedy=0.00 stoch=0.01  stages=[0.99, 0.57, 0.0]  4s
+[direct s404] 1,650,176 steps  task=direct  target greedy=0.78 stoch=0.93  stages=[0.93, 0.74, 0.93]  97s
+[fixed s42]   100,352 steps  task=(1, 1)  target greedy=0.00 stoch=0.02  stages=[1.0, 0.56, 0.0]  9s
+[direct s404] 1,700,352 steps  task=direct  target greedy=0.74 stoch=0.92  stages=[0.97, 0.77, 0.92]  100s
+[direct s404] 1,750,016 steps  task=direct  target greedy=0.68 stoch=0.93  stages=[0.8, 0.69, 0.88]  103s
+[fixed s42]   150,016 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.6, 0.0]  14s
+[direct s404] 1,800,192 steps  task=direct  target greedy=0.76 stoch=0.90  stages=[0.96, 0.75, 0.92]  106s
+[fixed s42]   200,192 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.62, 0.0]  17s
+[direct s404] 1,850,368 steps  task=direct  target greedy=0.76 stoch=0.93  stages=[0.92, 0.64, 0.94]  110s
+[fixed s42]   250,368 steps  task=(1, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.61, 0.0]  21s
+[direct s404] 1,900,032 steps  task=direct  target greedy=0.79 stoch=0.92  stages=[0.88, 0.72, 0.9]  113s
+[fixed s42]   300,032 steps  task=(2, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.72, 0.0]  25s
+[direct s404] 1,950,208 steps  task=direct  target greedy=0.70 stoch=0.92  stages=[0.93, 0.79, 0.93]  116s
+[direct s404] 2,000,384 steps  task=direct  target greedy=0.80 stoch=0.93  stages=[0.95, 0.73, 0.92]  119s
+done: results/main/direct_s404.json
+[fixed s42]   350,208 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.86, 0.0]  29s
+[fixed s101]    50,176 steps  task=(1, 0)  target greedy=0.00 stoch=0.01  stages=[0.97, 0.55, 0.0]  4s
+[fixed s42]   400,384 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.91, 0.0]  32s
+[fixed s42]   450,048 steps  task=(2, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.9, 0.0]  36s
+[fixed s101]   100,352 steps  task=(1, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.56, 0.0]  9s
+[fixed s42]   500,224 steps  task=(2, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.93, 0.0]  40s
+[fixed s101]   150,016 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.58, 0.0]  14s
+[fixed s42]   550,400 steps  task=(3, 0)  target greedy=0.00 stoch=0.01  stages=[1.0, 0.94, 0.0]  43s
+[fixed s101]   200,192 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.57, 0.0]  18s
+[fixed s42]   600,064 steps  task=(3, 0)  target greedy=0.01 stoch=0.06  stages=[1.0, 0.88, 0.01]  47s
+[fixed s101]   250,368 steps  task=(1, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.62, 0.0]  22s
+[fixed s42]   650,240 steps  task=(3, 1)  target greedy=0.02 stoch=0.20  stages=[0.98, 0.75, 0.1]  50s
+[fixed s42]   700,416 steps  task=(3, 2)  target greedy=0.09 stoch=0.39  stages=[0.96, 0.76, 0.25]  53s
+[fixed s101]   300,032 steps  task=(2, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.74, 0.0]  25s
+[fixed s42]   750,080 steps  task=(3, 3)  target greedy=0.28 stoch=0.75  stages=[0.9, 0.66, 0.68]  57s
+[fixed s101]   350,208 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.83, 0.0]  30s
+[fixed s42]   800,256 steps  task=(3, 3)  target greedy=0.40 stoch=0.82  stages=[0.98, 0.82, 0.83]  60s
+[fixed s101]   400,384 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.89, 0.0]  35s
+[fixed s42]   850,432 steps  task=(4, 0)  target greedy=0.48 stoch=0.86  stages=[0.94, 0.76, 0.82]  64s
+[fixed s42]   900,096 steps  task=(4, 1)  target greedy=0.50 stoch=0.87  stages=[0.9, 0.74, 0.84]  68s
+[fixed s101]   450,048 steps  task=(2, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.93, 0.0]  40s
+[fixed s42]   950,272 steps  task=(4, 2)  target greedy=0.55 stoch=0.88  stages=[0.89, 0.73, 0.81]  72s
+[fixed s101]   500,224 steps  task=(2, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.93, 0.0]  44s
+[fixed s42] 1,000,448 steps  task=(4, 2)  target greedy=0.56 stoch=0.91  stages=[0.99, 0.83, 0.87]  75s
+[fixed s101]   550,400 steps  task=(3, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.9, 0.0]  48s
+[fixed s42] 1,050,112 steps  task=(4, 3)  target greedy=0.51 stoch=0.89  stages=[0.83, 0.71, 0.85]  78s
+[fixed s101]   600,064 steps  task=(3, 0)  target greedy=0.00 stoch=0.03  stages=[0.99, 0.9, 0.0]  50s
+[fixed s42] 1,100,288 steps  task=(4, 3)  target greedy=0.62 stoch=0.93  stages=[0.95, 0.74, 0.88]  81s
+[fixed s101]   650,240 steps  task=(3, 1)  target greedy=0.00 stoch=0.13  stages=[0.78, 0.73, 0.0]  53s
+[fixed s101]   700,416 steps  task=(3, 2)  target greedy=0.01 stoch=0.24  stages=[0.8, 0.63, 0.06]  55s
+[fixed s42] 1,150,464 steps  task=(4, 3)  target greedy=0.57 stoch=0.90  stages=[0.87, 0.76, 0.88]  84s
+[fixed s101]   750,080 steps  task=(3, 3)  target greedy=0.06 stoch=0.38  stages=[0.88, 0.56, 0.15]  58s
+[fixed s42] 1,200,128 steps  task=(4, 3)  target greedy=0.64 stoch=0.94  stages=[0.9, 0.74, 0.9]  87s
+[fixed s101]   800,256 steps  task=(3, 3)  target greedy=0.13 stoch=0.51  stages=[0.9, 0.52, 0.41]  61s
+[fixed s42] 1,250,304 steps  task=(4, 3)  target greedy=0.65 stoch=0.95  stages=[0.87, 0.76, 0.92]  90s
+[fixed s101]   850,432 steps  task=(4, 0)  target greedy=0.21 stoch=0.75  stages=[0.87, 0.61, 0.63]  64s
+[fixed s42] 1,300,480 steps  task=(4, 3)  target greedy=0.67 stoch=0.92  stages=[0.99, 0.76, 0.89]  92s
+[fixed s101]   900,096 steps  task=(4, 1)  target greedy=0.40 stoch=0.78  stages=[0.97, 0.73, 0.83]  67s
+[fixed s42] 1,350,144 steps  task=(4, 3)  target greedy=0.71 stoch=0.91  stages=[0.79, 0.7, 0.84]  96s
+[fixed s101]   950,272 steps  task=(4, 2)  target greedy=0.54 stoch=0.82  stages=[0.96, 0.71, 0.8]  70s
+[fixed s42] 1,400,320 steps  task=(4, 3)  target greedy=0.64 stoch=0.92  stages=[0.92, 0.79, 0.92]  100s
+[fixed s101] 1,000,448 steps  task=(4, 2)  target greedy=0.48 stoch=0.86  stages=[0.98, 0.67, 0.76]  72s
+[fixed s101] 1,050,112 steps  task=(4, 3)  target greedy=0.59 stoch=0.87  stages=[0.74, 0.58, 0.78]  75s
+[fixed s42] 1,450,496 steps  task=(4, 3)  target greedy=0.70 stoch=0.95  stages=[0.84, 0.65, 0.94]  104s
+[fixed s101] 1,100,288 steps  task=(4, 3)  target greedy=0.55 stoch=0.87  stages=[0.88, 0.65, 0.6]  78s
+[fixed s42] 1,500,160 steps  task=(4, 3)  target greedy=0.70 stoch=0.95  stages=[0.79, 0.64, 0.92]  107s
+[fixed s101] 1,150,464 steps  task=(4, 3)  target greedy=0.67 stoch=0.94  stages=[0.8, 0.64, 0.82]  81s
+[fixed s42] 1,550,336 steps  task=(4, 3)  target greedy=0.74 stoch=0.96  stages=[0.83, 0.73, 0.93]  110s
+[fixed s101] 1,200,128 steps  task=(4, 3)  target greedy=0.53 stoch=0.91  stages=[0.93, 0.8, 0.82]  84s
+[fixed s42] 1,600,000 steps  task=(4, 3)  target greedy=0.67 stoch=0.93  stages=[0.77, 0.62, 0.89]  115s
+[fixed s101] 1,250,304 steps  task=(4, 3)  target greedy=0.62 stoch=0.92  stages=[0.9, 0.66, 0.84]  87s
+[fixed s42] 1,650,176 steps  task=(4, 3)  target greedy=0.71 stoch=0.90  stages=[0.87, 0.67, 0.94]  117s
+[fixed s101] 1,300,480 steps  task=(4, 3)  target greedy=0.68 stoch=0.90  stages=[0.95, 0.77, 0.8]  91s
+[fixed s42] 1,700,352 steps  task=(4, 3)  target greedy=0.74 stoch=0.94  stages=[0.75, 0.64, 0.88]  122s
+[fixed s101] 1,350,144 steps  task=(4, 3)  target greedy=0.75 stoch=0.92  stages=[0.89, 0.67, 0.87]  95s
+[fixed s42] 1,750,016 steps  task=(4, 3)  target greedy=0.80 stoch=0.93  stages=[0.76, 0.69, 0.88]  124s
+[fixed s101] 1,400,320 steps  task=(4, 3)  target greedy=0.75 stoch=0.89  stages=[0.93, 0.66, 0.86]  98s
+[fixed s42] 1,800,192 steps  task=(4, 3)  target greedy=0.81 stoch=0.93  stages=[0.82, 0.66, 0.9]  127s
+[fixed s101] 1,450,496 steps  task=(4, 3)  target greedy=0.69 stoch=0.90  stages=[0.76, 0.6, 0.91]  102s
+[fixed s42] 1,850,368 steps  task=(4, 3)  target greedy=0.71 stoch=0.96  stages=[0.73, 0.56, 0.89]  130s
+[fixed s42] 1,900,032 steps  task=(4, 3)  target greedy=0.73 stoch=0.89  stages=[0.85, 0.68, 0.91]  134s
+[fixed s101] 1,500,160 steps  task=(4, 3)  target greedy=0.62 stoch=0.89  stages=[0.96, 0.71, 0.94]  105s
+[fixed s42] 1,950,208 steps  task=(4, 3)  target greedy=0.82 stoch=0.96  stages=[0.79, 0.67, 0.98]  136s
+[fixed s101] 1,550,336 steps  task=(4, 3)  target greedy=0.71 stoch=0.91  stages=[0.97, 0.8, 0.96]  108s
+[fixed s101] 1,600,000 steps  task=(4, 3)  target greedy=0.71 stoch=0.94  stages=[0.91, 0.69, 0.95]  112s
+[fixed s42] 2,000,384 steps  task=(4, 3)  target greedy=0.71 stoch=0.94  stages=[0.73, 0.58, 0.91]  140s
+done: results/main/fixed_s42.json
+[fixed s101] 1,650,176 steps  task=(4, 3)  target greedy=0.73 stoch=0.93  stages=[0.92, 0.71, 0.92]  115s
+[fixed s202]    50,176 steps  task=(1, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.58, 0.0]  4s
+[fixed s101] 1,700,352 steps  task=(4, 3)  target greedy=0.76 stoch=0.91  stages=[0.93, 0.77, 0.96]  118s
+[fixed s202]   100,352 steps  task=(1, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.57, 0.0]  8s
+[fixed s101] 1,750,016 steps  task=(4, 3)  target greedy=0.75 stoch=0.91  stages=[1.0, 0.78, 0.9]  122s
+[fixed s202]   150,016 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.59, 0.0]  12s
+[fixed s101] 1,800,192 steps  task=(4, 3)  target greedy=0.79 stoch=0.92  stages=[0.91, 0.79, 0.95]  125s
+[fixed s202]   200,192 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.58, 0.0]  16s
+[fixed s101] 1,850,368 steps  task=(4, 3)  target greedy=0.76 stoch=0.95  stages=[0.86, 0.68, 0.92]  129s
+[fixed s101] 1,900,032 steps  task=(4, 3)  target greedy=0.73 stoch=0.95  stages=[0.96, 0.74, 0.92]  132s
+[fixed s202]   250,368 steps  task=(1, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.57, 0.0]  21s
+[fixed s101] 1,950,208 steps  task=(4, 3)  target greedy=0.77 stoch=0.91  stages=[0.77, 0.59, 0.95]  135s
+[fixed s202]   300,032 steps  task=(2, 0)  target greedy=0.00 stoch=0.01  stages=[1.0, 0.66, 0.0]  25s
+[fixed s101] 2,000,384 steps  task=(4, 3)  target greedy=0.84 stoch=0.95  stages=[0.92, 0.72, 0.96]  139s
+done: results/main/fixed_s101.json
+[fixed s202]   350,208 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.84, 0.0]  29s
+[fixed s303]    50,176 steps  task=(1, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.56, 0.0]  4s
+[fixed s202]   400,384 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.91, 0.0]  33s
+[fixed s303]   100,352 steps  task=(1, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.57, 0.0]  8s
+[fixed s202]   450,048 steps  task=(2, 2)  target greedy=0.00 stoch=0.00  stages=[0.99, 0.89, 0.0]  36s
+[fixed s303]   150,016 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.57, 0.0]  13s
+[fixed s202]   500,224 steps  task=(2, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.95, 0.0]  41s
+[fixed s202]   550,400 steps  task=(3, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.89, 0.0]  45s
+[fixed s303]   200,192 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.6, 0.0]  18s
+[fixed s202]   600,064 steps  task=(3, 0)  target greedy=0.00 stoch=0.16  stages=[0.67, 0.61, 0.0]  49s
+[fixed s303]   250,368 steps  task=(1, 3)  target greedy=0.00 stoch=0.00  stages=[0.99, 0.58, 0.0]  22s
+[fixed s202]   650,240 steps  task=(3, 1)  target greedy=0.02 stoch=0.26  stages=[0.81, 0.61, 0.11]  51s
+[fixed s303]   300,032 steps  task=(2, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.72, 0.0]  26s
+[fixed s202]   700,416 steps  task=(3, 2)  target greedy=0.04 stoch=0.41  stages=[0.72, 0.51, 0.17]  54s
+[fixed s303]   350,208 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.77, 0.0]  30s
+[fixed s202]   750,080 steps  task=(3, 3)  target greedy=0.07 stoch=0.48  stages=[0.81, 0.64, 0.35]  57s
+[fixed s202]   800,256 steps  task=(3, 3)  target greedy=0.27 stoch=0.76  stages=[1.0, 0.76, 0.71]  60s
+[fixed s303]   400,384 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.83, 0.0]  34s
+[fixed s202]   850,432 steps  task=(4, 0)  target greedy=0.40 stoch=0.81  stages=[0.96, 0.75, 0.8]  64s
+[fixed s303]   450,048 steps  task=(2, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.89, 0.0]  38s
+[fixed s202]   900,096 steps  task=(4, 1)  target greedy=0.43 stoch=0.85  stages=[0.84, 0.63, 0.81]  68s
+[fixed s303]   500,224 steps  task=(2, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.95, 0.0]  42s
+[fixed s202]   950,272 steps  task=(4, 2)  target greedy=0.43 stoch=0.82  stages=[0.88, 0.67, 0.79]  72s
+[fixed s303]   550,400 steps  task=(3, 0)  target greedy=0.00 stoch=0.02  stages=[0.95, 0.84, 0.0]  45s
+[fixed s202] 1,000,448 steps  task=(4, 2)  target greedy=0.55 stoch=0.84  stages=[0.83, 0.64, 0.84]  74s
+[fixed s303]   600,064 steps  task=(3, 0)  target greedy=0.01 stoch=0.16  stages=[0.72, 0.64, 0.0]  48s
+[fixed s202] 1,050,112 steps  task=(4, 3)  target greedy=0.55 stoch=0.89  stages=[0.87, 0.66, 0.84]  77s
+[fixed s303]   650,240 steps  task=(3, 1)  target greedy=0.08 stoch=0.36  stages=[0.91, 0.69, 0.26]  50s
+[fixed s202] 1,100,288 steps  task=(4, 3)  target greedy=0.59 stoch=0.90  stages=[0.94, 0.67, 0.83]  79s
+[fixed s303]   700,416 steps  task=(3, 2)  target greedy=0.19 stoch=0.57  stages=[0.98, 0.76, 0.43]  53s
+[fixed s202] 1,150,464 steps  task=(4, 3)  target greedy=0.54 stoch=0.92  stages=[0.76, 0.59, 0.79]  82s
+[fixed s303]   750,080 steps  task=(3, 3)  target greedy=0.34 stoch=0.74  stages=[0.95, 0.8, 0.79]  55s
+[fixed s202] 1,200,128 steps  task=(4, 3)  target greedy=0.65 stoch=0.93  stages=[0.93, 0.69, 0.93]  85s
+[fixed s303]   800,256 steps  task=(3, 3)  target greedy=0.38 stoch=0.76  stages=[0.93, 0.77, 0.87]  58s
+[fixed s202] 1,250,304 steps  task=(4, 3)  target greedy=0.69 stoch=0.91  stages=[0.93, 0.71, 0.91]  88s
+[fixed s303]   850,432 steps  task=(4, 0)  target greedy=0.52 stoch=0.79  stages=[0.88, 0.77, 0.84]  61s
+[fixed s202] 1,300,480 steps  task=(4, 3)  target greedy=0.65 stoch=0.91  stages=[1.0, 0.78, 0.86]  90s
+[fixed s303]   900,096 steps  task=(4, 1)  target greedy=0.53 stoch=0.86  stages=[0.93, 0.73, 0.88]  63s
+[fixed s303]   950,272 steps  task=(4, 2)  target greedy=0.55 stoch=0.84  stages=[0.92, 0.8, 0.83]  66s
+[fixed s202] 1,350,144 steps  task=(4, 3)  target greedy=0.73 stoch=0.93  stages=[1.0, 0.8, 0.94]  93s
+[fixed s202] 1,400,320 steps  task=(4, 3)  target greedy=0.77 stoch=0.94  stages=[0.95, 0.78, 0.93]  96s
+[fixed s303] 1,000,448 steps  task=(4, 2)  target greedy=0.53 stoch=0.81  stages=[0.9, 0.76, 0.87]  69s
+[fixed s202] 1,450,496 steps  task=(4, 3)  target greedy=0.58 stoch=0.93  stages=[0.94, 0.81, 0.89]  99s
+[fixed s303] 1,050,112 steps  task=(4, 3)  target greedy=0.49 stoch=0.90  stages=[0.92, 0.76, 0.89]  73s
+[fixed s202] 1,500,160 steps  task=(4, 3)  target greedy=0.73 stoch=0.91  stages=[0.95, 0.74, 0.92]  102s
+[fixed s303] 1,100,288 steps  task=(4, 3)  target greedy=0.62 stoch=0.91  stages=[0.97, 0.79, 0.94]  77s
+[fixed s202] 1,550,336 steps  task=(4, 3)  target greedy=0.68 stoch=0.92  stages=[0.79, 0.62, 0.9]  105s
+[fixed s303] 1,150,464 steps  task=(4, 3)  target greedy=0.64 stoch=0.91  stages=[0.9, 0.84, 0.82]  80s
+[fixed s202] 1,600,000 steps  task=(4, 3)  target greedy=0.76 stoch=0.93  stages=[0.95, 0.68, 0.9]  108s
+[fixed s303] 1,200,128 steps  task=(4, 3)  target greedy=0.65 stoch=0.94  stages=[0.94, 0.82, 0.94]  83s
+[fixed s202] 1,650,176 steps  task=(4, 3)  target greedy=0.78 stoch=0.92  stages=[0.97, 0.76, 0.92]  111s
+[fixed s303] 1,250,304 steps  task=(4, 3)  target greedy=0.55 stoch=0.90  stages=[0.86, 0.69, 0.87]  86s
+[fixed s202] 1,700,352 steps  task=(4, 3)  target greedy=0.74 stoch=0.94  stages=[0.91, 0.73, 0.96]  113s
+[fixed s303] 1,300,480 steps  task=(4, 3)  target greedy=0.67 stoch=0.92  stages=[0.95, 0.88, 0.86]  88s
+[fixed s202] 1,750,016 steps  task=(4, 3)  target greedy=0.82 stoch=0.91  stages=[0.95, 0.7, 0.93]  116s
+[fixed s202] 1,800,192 steps  task=(4, 3)  target greedy=0.71 stoch=0.92  stages=[0.91, 0.7, 0.92]  119s
+[fixed s303] 1,350,144 steps  task=(4, 3)  target greedy=0.69 stoch=0.94  stages=[0.92, 0.85, 0.87]  92s
+[fixed s202] 1,850,368 steps  task=(4, 3)  target greedy=0.78 stoch=0.96  stages=[1.0, 0.77, 0.94]  121s
+[fixed s303] 1,400,320 steps  task=(4, 3)  target greedy=0.68 stoch=0.92  stages=[0.89, 0.79, 0.82]  96s
+[fixed s202] 1,900,032 steps  task=(4, 3)  target greedy=0.79 stoch=0.94  stages=[0.96, 0.69, 0.95]  124s
+[fixed s303] 1,450,496 steps  task=(4, 3)  target greedy=0.69 stoch=0.92  stages=[0.96, 0.75, 0.9]  99s
+[fixed s202] 1,950,208 steps  task=(4, 3)  target greedy=0.76 stoch=0.93  stages=[0.9, 0.71, 0.93]  127s
+[fixed s303] 1,500,160 steps  task=(4, 3)  target greedy=0.71 stoch=0.92  stages=[0.87, 0.73, 0.9]  102s
+[fixed s202] 2,000,384 steps  task=(4, 3)  target greedy=0.79 stoch=0.91  stages=[0.99, 0.74, 0.9]  130s
+done: results/main/fixed_s202.json
+[fixed s303] 1,550,336 steps  task=(4, 3)  target greedy=0.69 stoch=0.92  stages=[0.93, 0.71, 0.87]  105s
+[fixed s404]    50,176 steps  task=(1, 0)  target greedy=0.00 stoch=0.01  stages=[1.0, 0.58, 0.0]  4s
+[fixed s303] 1,600,000 steps  task=(4, 3)  target greedy=0.78 stoch=0.92  stages=[0.84, 0.68, 0.87]  108s
+[fixed s303] 1,650,176 steps  task=(4, 3)  target greedy=0.62 stoch=0.91  stages=[0.95, 0.71, 0.75]  111s
+[fixed s404]   100,352 steps  task=(1, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.55, 0.0]  8s
+[fixed s303] 1,700,352 steps  task=(4, 3)  target greedy=0.83 stoch=0.94  stages=[0.84, 0.71, 0.87]  114s
+[fixed s404]   150,016 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[0.98, 0.6, 0.0]  13s
+[fixed s303] 1,750,016 steps  task=(4, 3)  target greedy=0.77 stoch=0.89  stages=[0.85, 0.66, 0.91]  117s
+[fixed s303] 1,800,192 steps  task=(4, 3)  target greedy=0.75 stoch=0.91  stages=[0.97, 0.76, 0.95]  120s
+[fixed s404]   200,192 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.6, 0.0]  17s
+[fixed s303] 1,850,368 steps  task=(4, 3)  target greedy=0.84 stoch=0.95  stages=[0.96, 0.78, 0.96]  123s
+[fixed s404]   250,368 steps  task=(1, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.63, 0.0]  21s
+[fixed s303] 1,900,032 steps  task=(4, 3)  target greedy=0.86 stoch=0.94  stages=[0.96, 0.76, 0.94]  126s
+[fixed s404]   300,032 steps  task=(2, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.79, 0.0]  24s
+[fixed s303] 1,950,208 steps  task=(4, 3)  target greedy=0.76 stoch=0.94  stages=[0.99, 0.74, 0.92]  129s
+[fixed s303] 2,000,384 steps  task=(4, 3)  target greedy=0.89 stoch=0.91  stages=[0.92, 0.76, 0.95]  131s
+done: results/main/fixed_s303.json
+[fixed s404]   350,208 steps  task=(2, 1)  target greedy=0.00 stoch=0.01  stages=[1.0, 0.83, 0.0]  29s
+[threshold s42]    50,176 steps  task=(3, 0)  target greedy=0.00 stoch=0.09  stages=[0.93, 0.39, 0.01]  2s
+[fixed s404]   400,384 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.9, 0.0]  33s
+[threshold s42]   100,352 steps  task=(4, 1)  target greedy=0.03 stoch=0.33  stages=[0.66, 0.41, 0.09]  5s
+[threshold s42]   150,016 steps  task=(4, 3)  target greedy=0.06 stoch=0.37  stages=[0.76, 0.43, 0.19]  8s
+[fixed s404]   450,048 steps  task=(2, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.92, 0.0]  37s
+[threshold s42]   200,192 steps  task=(4, 3)  target greedy=0.10 stoch=0.62  stages=[0.9, 0.62, 0.26]  11s
+[fixed s404]   500,224 steps  task=(2, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.93, 0.0]  40s
+[threshold s42]   250,368 steps  task=(4, 3)  target greedy=0.18 stoch=0.78  stages=[0.65, 0.51, 0.44]  14s
+[fixed s404]   550,400 steps  task=(3, 0)  target greedy=0.00 stoch=0.01  stages=[0.96, 0.89, 0.0]  44s
+[threshold s42]   300,032 steps  task=(4, 3)  target greedy=0.28 stoch=0.74  stages=[0.75, 0.68, 0.52]  16s
+[fixed s404]   600,064 steps  task=(3, 0)  target greedy=0.00 stoch=0.12  stages=[0.75, 0.66, 0.0]  47s
+[threshold s42]   350,208 steps  task=(4, 3)  target greedy=0.37 stoch=0.83  stages=[0.73, 0.73, 0.66]  19s
+[fixed s404]   650,240 steps  task=(3, 1)  target greedy=0.03 stoch=0.21  stages=[0.87, 0.64, 0.08]  49s
+[threshold s42]   400,384 steps  task=(4, 3)  target greedy=0.57 stoch=0.87  stages=[0.78, 0.63, 0.76]  22s
+[fixed s404]   700,416 steps  task=(3, 2)  target greedy=0.10 stoch=0.31  stages=[0.91, 0.7, 0.27]  52s
+[threshold s42]   450,048 steps  task=(4, 3)  target greedy=0.54 stoch=0.88  stages=[0.81, 0.62, 0.68]  25s
+[threshold s42]   500,224 steps  task=(4, 3)  target greedy=0.63 stoch=0.88  stages=[0.88, 0.69, 0.81]  28s
+[fixed s404]   750,080 steps  task=(3, 3)  target greedy=0.28 stoch=0.68  stages=[0.91, 0.78, 0.66]  57s
+[threshold s42]   550,400 steps  task=(4, 3)  target greedy=0.60 stoch=0.86  stages=[0.96, 0.68, 0.79]  31s
+[fixed s404]   800,256 steps  task=(3, 3)  target greedy=0.38 stoch=0.72  stages=[0.93, 0.79, 0.76]  61s
+[threshold s42]   600,064 steps  task=(4, 3)  target greedy=0.57 stoch=0.87  stages=[0.82, 0.6, 0.68]  34s
+[fixed s404]   850,432 steps  task=(4, 0)  target greedy=0.38 stoch=0.83  stages=[0.9, 0.77, 0.8]  64s
+[threshold s42]   650,240 steps  task=(4, 3)  target greedy=0.49 stoch=0.86  stages=[0.74, 0.67, 0.7]  37s
+[fixed s404]   900,096 steps  task=(4, 1)  target greedy=0.48 stoch=0.82  stages=[0.99, 0.84, 0.9]  67s
+[threshold s42]   700,416 steps  task=(4, 3)  target greedy=0.56 stoch=0.86  stages=[0.94, 0.74, 0.81]  41s
+[fixed s404]   950,272 steps  task=(4, 2)  target greedy=0.55 stoch=0.87  stages=[0.91, 0.81, 0.76]  70s
+[threshold s42]   750,080 steps  task=(4, 3)  target greedy=0.62 stoch=0.94  stages=[0.88, 0.69, 0.81]  45s
+[fixed s404] 1,000,448 steps  task=(4, 2)  target greedy=0.57 stoch=0.86  stages=[0.92, 0.82, 0.82]  74s
+[threshold s42]   800,256 steps  task=(4, 3)  target greedy=0.61 stoch=0.91  stages=[0.8, 0.7, 0.89]  48s
+[fixed s404] 1,050,112 steps  task=(4, 3)  target greedy=0.69 stoch=0.91  stages=[0.95, 0.72, 0.85]  78s
+[threshold s42]   850,432 steps  task=(4, 3)  target greedy=0.72 stoch=0.92  stages=[0.92, 0.73, 0.84]  51s
+[fixed s404] 1,100,288 steps  task=(4, 3)  target greedy=0.64 stoch=0.87  stages=[0.98, 0.81, 0.9]  82s
+[threshold s42]   900,096 steps  task=(4, 3)  target greedy=0.72 stoch=0.91  stages=[0.91, 0.7, 0.89]  55s
+[fixed s404] 1,150,464 steps  task=(4, 3)  target greedy=0.59 stoch=0.89  stages=[0.92, 0.7, 0.87]  84s
+[threshold s42]   950,272 steps  task=(4, 3)  target greedy=0.67 stoch=0.95  stages=[0.89, 0.69, 0.93]  58s
+[fixed s404] 1,200,128 steps  task=(4, 3)  target greedy=0.70 stoch=0.91  stages=[0.93, 0.79, 0.92]  87s
+[threshold s42] 1,000,448 steps  task=(4, 3)  target greedy=0.66 stoch=0.89  stages=[0.84, 0.7, 0.84]  61s
+[fixed s404] 1,250,304 steps  task=(4, 3)  target greedy=0.66 stoch=0.91  stages=[0.89, 0.69, 0.87]  90s
+[threshold s42] 1,050,112 steps  task=(4, 3)  target greedy=0.59 stoch=0.89  stages=[0.95, 0.77, 0.85]  64s
+[fixed s404] 1,300,480 steps  task=(4, 3)  target greedy=0.61 stoch=0.86  stages=[0.92, 0.67, 0.87]  93s
+[threshold s42] 1,100,288 steps  task=(4, 3)  target greedy=0.76 stoch=0.90  stages=[0.96, 0.76, 0.85]  67s
+[fixed s404] 1,350,144 steps  task=(4, 3)  target greedy=0.70 stoch=0.87  stages=[1.0, 0.74, 0.93]  96s
+[fixed s404] 1,400,320 steps  task=(4, 3)  target greedy=0.73 stoch=0.90  stages=[0.94, 0.75, 0.89]  100s
+[threshold s42] 1,150,464 steps  task=(4, 3)  target greedy=0.67 stoch=0.93  stages=[0.94, 0.7, 0.91]  72s
+[fixed s404] 1,450,496 steps  task=(4, 3)  target greedy=0.74 stoch=0.90  stages=[0.95, 0.77, 0.92]  103s
+[threshold s42] 1,200,128 steps  task=(4, 3)  target greedy=0.67 stoch=0.91  stages=[0.84, 0.71, 0.81]  75s
+[fixed s404] 1,500,160 steps  task=(4, 3)  target greedy=0.76 stoch=0.93  stages=[0.92, 0.74, 0.9]  105s
+[threshold s42] 1,250,304 steps  task=(4, 3)  target greedy=0.74 stoch=0.94  stages=[0.82, 0.67, 0.84]  78s
+[fixed s404] 1,550,336 steps  task=(4, 3)  target greedy=0.71 stoch=0.95  stages=[0.99, 0.74, 0.92]  108s
+[threshold s42] 1,300,480 steps  task=(4, 3)  target greedy=0.68 stoch=0.93  stages=[0.89, 0.65, 0.9]  82s
+[fixed s404] 1,600,000 steps  task=(4, 3)  target greedy=0.76 stoch=0.96  stages=[0.96, 0.73, 0.96]  111s
+[fixed s404] 1,650,176 steps  task=(4, 3)  target greedy=0.75 stoch=0.93  stages=[0.82, 0.7, 0.89]  114s
+[threshold s42] 1,350,144 steps  task=(4, 3)  target greedy=0.70 stoch=0.96  stages=[0.89, 0.7, 0.87]  86s
+[threshold s42] 1,400,320 steps  task=(4, 3)  target greedy=0.71 stoch=0.91  stages=[0.95, 0.7, 0.88]  89s
+[fixed s404] 1,700,352 steps  task=(4, 3)  target greedy=0.72 stoch=0.94  stages=[0.99, 0.75, 0.89]  117s
+[fixed s404] 1,750,016 steps  task=(4, 3)  target greedy=0.71 stoch=0.92  stages=[0.89, 0.74, 0.93]  121s
+[threshold s42] 1,450,496 steps  task=(4, 3)  target greedy=0.75 stoch=0.94  stages=[0.88, 0.73, 0.93]  93s
+[fixed s404] 1,800,192 steps  task=(4, 3)  target greedy=0.78 stoch=0.94  stages=[0.93, 0.69, 0.92]  124s
+[threshold s42] 1,500,160 steps  task=(4, 3)  target greedy=0.80 stoch=0.96  stages=[0.85, 0.7, 0.94]  96s
+[fixed s404] 1,850,368 steps  task=(4, 3)  target greedy=0.76 stoch=0.91  stages=[0.99, 0.74, 0.88]  127s
+[threshold s42] 1,550,336 steps  task=(4, 3)  target greedy=0.77 stoch=0.93  stages=[0.99, 0.77, 0.92]  100s
+[fixed s404] 1,900,032 steps  task=(4, 3)  target greedy=0.78 stoch=0.94  stages=[0.95, 0.76, 0.93]  131s
+[threshold s42] 1,600,000 steps  task=(4, 3)  target greedy=0.74 stoch=0.96  stages=[0.91, 0.71, 0.94]  102s
+[threshold s42] 1,650,176 steps  task=(4, 3)  target greedy=0.80 stoch=0.94  stages=[0.9, 0.67, 0.93]  105s
+[fixed s404] 1,950,208 steps  task=(4, 3)  target greedy=0.81 stoch=0.95  stages=[0.97, 0.76, 0.92]  134s
+[fixed s404] 2,000,384 steps  task=(4, 3)  target greedy=0.77 stoch=0.92  stages=[0.81, 0.7, 0.94]  137s
+[threshold s42] 1,700,352 steps  task=(4, 3)  target greedy=0.81 stoch=0.92  stages=[0.81, 0.57, 0.92]  109s
+done: results/main/fixed_s404.json
+[threshold s42] 1,750,016 steps  task=(4, 3)  target greedy=0.73 stoch=0.96  stages=[0.98, 0.81, 0.93]  112s
+[threshold s101]    50,176 steps  task=(3, 0)  target greedy=0.00 stoch=0.08  stages=[0.44, 0.26, 0.0]  3s
+[threshold s42] 1,800,192 steps  task=(4, 3)  target greedy=0.74 stoch=0.92  stages=[0.87, 0.71, 0.91]  115s
+[threshold s101]   100,352 steps  task=(4, 1)  target greedy=0.00 stoch=0.25  stages=[0.58, 0.38, 0.02]  6s
+[threshold s42] 1,850,368 steps  task=(4, 3)  target greedy=0.80 stoch=0.94  stages=[0.94, 0.79, 0.93]  117s
+[threshold s101]   150,016 steps  task=(4, 3)  target greedy=0.03 stoch=0.48  stages=[0.69, 0.47, 0.07]  8s
+[threshold s42] 1,900,032 steps  task=(4, 3)  target greedy=0.75 stoch=0.92  stages=[0.95, 0.72, 0.92]  120s
+[threshold s101]   200,192 steps  task=(4, 3)  target greedy=0.08 stoch=0.66  stages=[0.65, 0.48, 0.32]  11s
+[threshold s42] 1,950,208 steps  task=(4, 3)  target greedy=0.85 stoch=0.95  stages=[0.83, 0.69, 0.96]  124s
+[threshold s101]   250,368 steps  task=(4, 3)  target greedy=0.15 stoch=0.66  stages=[0.66, 0.51, 0.47]  15s
+[threshold s42] 2,000,384 steps  task=(4, 3)  target greedy=0.81 stoch=0.93  stages=[0.95, 0.77, 0.93]  127s
+[threshold s101]   300,032 steps  task=(4, 3)  target greedy=0.39 stoch=0.80  stages=[0.64, 0.53, 0.64]  18s
+done: results/main/threshold_s42.json
+[threshold s101]   350,208 steps  task=(4, 3)  target greedy=0.36 stoch=0.86  stages=[0.7, 0.51, 0.66]  21s
+[threshold s202]    50,176 steps  task=(3, 0)  target greedy=0.01 stoch=0.05  stages=[0.63, 0.37, 0.0]  3s
+[threshold s202]   100,352 steps  task=(4, 1)  target greedy=0.00 stoch=0.27  stages=[0.79, 0.41, 0.04]  6s
+[threshold s101]   400,384 steps  task=(4, 3)  target greedy=0.57 stoch=0.89  stages=[0.7, 0.59, 0.82]  25s
+[threshold s202]   150,016 steps  task=(4, 2)  target greedy=0.03 stoch=0.52  stages=[0.65, 0.42, 0.05]  9s
+[threshold s101]   450,048 steps  task=(4, 3)  target greedy=0.47 stoch=0.88  stages=[0.78, 0.64, 0.78]  28s
+[threshold s202]   200,192 steps  task=(4, 3)  target greedy=0.11 stoch=0.58  stages=[0.84, 0.47, 0.31]  12s
+[threshold s101]   500,224 steps  task=(4, 3)  target greedy=0.55 stoch=0.87  stages=[0.68, 0.66, 0.71]  31s
+[threshold s202]   250,368 steps  task=(4, 3)  target greedy=0.19 stoch=0.75  stages=[0.83, 0.66, 0.52]  14s
+[threshold s101]   550,400 steps  task=(4, 3)  target greedy=0.48 stoch=0.91  stages=[0.8, 0.69, 0.75]  34s
+[threshold s202]   300,032 steps  task=(4, 3)  target greedy=0.45 stoch=0.87  stages=[0.78, 0.68, 0.67]  17s
+[threshold s101]   600,064 steps  task=(4, 3)  target greedy=0.68 stoch=0.90  stages=[0.68, 0.55, 0.86]  37s
+[threshold s202]   350,208 steps  task=(4, 3)  target greedy=0.42 stoch=0.79  stages=[0.9, 0.67, 0.66]  20s
+[threshold s101]   650,240 steps  task=(4, 3)  target greedy=0.62 stoch=0.88  stages=[0.81, 0.68, 0.82]  40s
+[threshold s202]   400,384 steps  task=(4, 3)  target greedy=0.54 stoch=0.90  stages=[0.96, 0.7, 0.77]  22s
+[threshold s101]   700,416 steps  task=(4, 3)  target greedy=0.64 stoch=0.91  stages=[0.97, 0.71, 0.9]  43s
+[threshold s202]   450,048 steps  task=(4, 3)  target greedy=0.47 stoch=0.85  stages=[1.0, 0.76, 0.77]  24s
+[threshold s101]   750,080 steps  task=(4, 3)  target greedy=0.60 stoch=0.86  stages=[0.76, 0.7, 0.79]  45s
+[threshold s202]   500,224 steps  task=(4, 3)  target greedy=0.55 stoch=0.90  stages=[0.87, 0.74, 0.75]  28s
+[threshold s101]   800,256 steps  task=(4, 3)  target greedy=0.70 stoch=0.87  stages=[0.63, 0.48, 0.83]  48s
+[threshold s202]   550,400 steps  task=(4, 3)  target greedy=0.63 stoch=0.89  stages=[0.98, 0.77, 0.76]  31s
+[threshold s101]   850,432 steps  task=(4, 3)  target greedy=0.56 stoch=0.92  stages=[0.84, 0.6, 0.88]  51s
+[threshold s202]   600,064 steps  task=(4, 3)  target greedy=0.49 stoch=0.88  stages=[0.84, 0.68, 0.72]  35s
+[threshold s101]   900,096 steps  task=(4, 3)  target greedy=0.71 stoch=0.88  stages=[0.79, 0.7, 0.89]  54s
+[threshold s202]   650,240 steps  task=(4, 3)  target greedy=0.64 stoch=0.90  stages=[0.97, 0.79, 0.89]  38s
+[threshold s101]   950,272 steps  task=(4, 3)  target greedy=0.73 stoch=0.92  stages=[0.8, 0.62, 0.96]  57s
+[threshold s202]   700,416 steps  task=(4, 3)  target greedy=0.59 stoch=0.92  stages=[0.92, 0.69, 0.84]  41s
+[threshold s101] 1,000,448 steps  task=(4, 3)  target greedy=0.67 stoch=0.92  stages=[0.89, 0.66, 0.89]  61s
+[threshold s202]   750,080 steps  task=(4, 3)  target greedy=0.67 stoch=0.92  stages=[0.87, 0.7, 0.83]  45s
+[threshold s101] 1,050,112 steps  task=(4, 3)  target greedy=0.65 stoch=0.89  stages=[0.9, 0.68, 0.89]  64s
+[threshold s202]   800,256 steps  task=(4, 3)  target greedy=0.55 stoch=0.87  stages=[0.87, 0.71, 0.83]  48s
+[threshold s101] 1,100,288 steps  task=(4, 3)  target greedy=0.62 stoch=0.92  stages=[0.89, 0.62, 0.91]  67s
+[threshold s202]   850,432 steps  task=(4, 3)  target greedy=0.56 stoch=0.88  stages=[0.88, 0.71, 0.86]  51s
+[threshold s101] 1,150,464 steps  task=(4, 3)  target greedy=0.66 stoch=0.93  stages=[0.79, 0.66, 0.92]  70s
+[threshold s202]   900,096 steps  task=(4, 3)  target greedy=0.65 stoch=0.90  stages=[0.98, 0.78, 0.89]  54s
+[threshold s101] 1,200,128 steps  task=(4, 3)  target greedy=0.78 stoch=0.93  stages=[0.91, 0.69, 0.92]  74s
+[threshold s202]   950,272 steps  task=(4, 3)  target greedy=0.65 stoch=0.91  stages=[0.82, 0.7, 0.9]  58s
+[threshold s101] 1,250,304 steps  task=(4, 3)  target greedy=0.60 stoch=0.94  stages=[0.94, 0.68, 0.91]  78s
+[threshold s202] 1,000,448 steps  task=(4, 3)  target greedy=0.71 stoch=0.92  stages=[0.99, 0.77, 0.86]  62s
+[threshold s101] 1,300,480 steps  task=(4, 3)  target greedy=0.74 stoch=0.94  stages=[0.94, 0.68, 0.87]  82s
+[threshold s202] 1,050,112 steps  task=(4, 3)  target greedy=0.71 stoch=0.90  stages=[0.8, 0.65, 0.85]  65s
+[threshold s101] 1,350,144 steps  task=(4, 3)  target greedy=0.77 stoch=0.94  stages=[0.97, 0.77, 0.88]  85s
+[threshold s202] 1,100,288 steps  task=(4, 3)  target greedy=0.78 stoch=0.93  stages=[1.0, 0.74, 0.9]  68s
+[threshold s101] 1,400,320 steps  task=(4, 3)  target greedy=0.75 stoch=0.96  stages=[0.94, 0.71, 0.97]  89s
+[threshold s202] 1,150,464 steps  task=(4, 3)  target greedy=0.73 stoch=0.89  stages=[0.83, 0.68, 0.87]  72s
+[threshold s101] 1,450,496 steps  task=(4, 3)  target greedy=0.66 stoch=0.93  stages=[0.93, 0.75, 0.88]  93s
+[threshold s202] 1,200,128 steps  task=(4, 3)  target greedy=0.71 stoch=0.92  stages=[0.84, 0.66, 0.9]  77s
+[threshold s101] 1,500,160 steps  task=(4, 3)  target greedy=0.79 stoch=0.94  stages=[0.83, 0.56, 0.97]  96s
+[threshold s202] 1,250,304 steps  task=(4, 3)  target greedy=0.64 stoch=0.91  stages=[0.9, 0.73, 0.89]  80s
+[threshold s101] 1,550,336 steps  task=(4, 3)  target greedy=0.78 stoch=0.94  stages=[0.89, 0.61, 0.96]  100s
+[threshold s202] 1,300,480 steps  task=(4, 3)  target greedy=0.75 stoch=0.92  stages=[0.81, 0.69, 0.9]  83s
+[threshold s101] 1,600,000 steps  task=(4, 3)  target greedy=0.77 stoch=0.95  stages=[0.9, 0.59, 0.97]  103s
+[threshold s202] 1,350,144 steps  task=(4, 3)  target greedy=0.68 stoch=0.94  stages=[0.92, 0.63, 0.83]  86s
+[threshold s101] 1,650,176 steps  task=(4, 3)  target greedy=0.77 stoch=0.97  stages=[0.96, 0.68, 0.95]  105s
+[threshold s202] 1,400,320 steps  task=(4, 3)  target greedy=0.77 stoch=0.90  stages=[0.93, 0.73, 0.9]  90s
+[threshold s101] 1,700,352 steps  task=(4, 3)  target greedy=0.72 stoch=0.94  stages=[0.97, 0.73, 0.93]  109s
+[threshold s202] 1,450,496 steps  task=(4, 3)  target greedy=0.74 stoch=0.91  stages=[0.96, 0.7, 0.9]  92s
+[threshold s101] 1,750,016 steps  task=(4, 3)  target greedy=0.72 stoch=0.93  stages=[0.86, 0.58, 0.8]  113s
+[threshold s202] 1,500,160 steps  task=(4, 3)  target greedy=0.73 stoch=0.94  stages=[0.87, 0.71, 0.87]  95s
+[threshold s101] 1,800,192 steps  task=(4, 3)  target greedy=0.81 stoch=0.94  stages=[0.91, 0.68, 0.89]  117s
+[threshold s202] 1,550,336 steps  task=(4, 3)  target greedy=0.81 stoch=0.94  stages=[0.92, 0.73, 0.91]  99s
+[threshold s202] 1,600,000 steps  task=(4, 3)  target greedy=0.79 stoch=0.94  stages=[0.99, 0.75, 0.96]  102s
+[threshold s101] 1,850,368 steps  task=(4, 3)  target greedy=0.81 stoch=0.95  stages=[0.8, 0.57, 0.92]  121s
+[threshold s202] 1,650,176 steps  task=(4, 3)  target greedy=0.71 stoch=0.95  stages=[0.98, 0.8, 0.93]  105s
+[threshold s101] 1,900,032 steps  task=(4, 3)  target greedy=0.82 stoch=0.96  stages=[0.96, 0.64, 0.91]  124s
+[threshold s202] 1,700,352 steps  task=(4, 3)  target greedy=0.75 stoch=0.93  stages=[0.95, 0.71, 0.95]  109s
+[threshold s101] 1,950,208 steps  task=(4, 3)  target greedy=0.84 stoch=0.97  stages=[0.78, 0.6, 0.93]  128s
+[threshold s202] 1,750,016 steps  task=(4, 3)  target greedy=0.75 stoch=0.95  stages=[0.92, 0.71, 0.92]  113s
+[threshold s101] 2,000,384 steps  task=(4, 3)  target greedy=0.81 stoch=0.97  stages=[0.7, 0.47, 0.91]  131s
+done: results/main/threshold_s101.json
+[threshold s202] 1,800,192 steps  task=(4, 3)  target greedy=0.80 stoch=0.92  stages=[0.96, 0.7, 0.89]  116s
+[threshold s303]    50,176 steps  task=(3, 0)  target greedy=0.00 stoch=0.10  stages=[0.47, 0.27, 0.01]  3s
+[threshold s202] 1,850,368 steps  task=(4, 3)  target greedy=0.80 stoch=0.94  stages=[0.99, 0.69, 0.94]  120s
+[threshold s303]   100,352 steps  task=(4, 1)  target greedy=0.01 stoch=0.25  stages=[0.5, 0.37, 0.07]  7s
+[threshold s202] 1,900,032 steps  task=(4, 3)  target greedy=0.77 stoch=0.94  stages=[0.9, 0.68, 0.92]  123s
+[threshold s303]   150,016 steps  task=(4, 3)  target greedy=0.00 stoch=0.39  stages=[0.75, 0.41, 0.04]  10s
+[threshold s202] 1,950,208 steps  task=(4, 3)  target greedy=0.81 stoch=0.93  stages=[0.8, 0.65, 0.96]  127s
+[threshold s303]   200,192 steps  task=(4, 3)  target greedy=0.16 stoch=0.71  stages=[0.66, 0.48, 0.34]  14s
+[threshold s202] 2,000,384 steps  task=(4, 3)  target greedy=0.77 stoch=0.93  stages=[0.89, 0.75, 0.95]  130s
+[threshold s303]   250,368 steps  task=(4, 3)  target greedy=0.25 stoch=0.82  stages=[0.96, 0.62, 0.58]  17s
+done: results/main/threshold_s202.json
+[threshold s404]    50,176 steps  task=(3, 0)  target greedy=0.00 stoch=0.06  stages=[0.55, 0.26, 0.0]  3s
+[threshold s303]   300,032 steps  task=(4, 3)  target greedy=0.33 stoch=0.85  stages=[0.82, 0.6, 0.69]  20s
+[threshold s404]   100,352 steps  task=(4, 1)  target greedy=0.03 stoch=0.31  stages=[0.85, 0.46, 0.05]  7s
+[threshold s303]   350,208 steps  task=(4, 3)  target greedy=0.50 stoch=0.88  stages=[0.89, 0.64, 0.69]  24s
+[threshold s404]   150,016 steps  task=(4, 3)  target greedy=0.03 stoch=0.45  stages=[0.76, 0.4, 0.16]  9s
+[threshold s303]   400,384 steps  task=(4, 3)  target greedy=0.50 stoch=0.85  stages=[0.78, 0.63, 0.75]  28s
+[threshold s404]   200,192 steps  task=(4, 3)  target greedy=0.27 stoch=0.70  stages=[0.9, 0.49, 0.39]  12s
+[threshold s303]   450,048 steps  task=(4, 3)  target greedy=0.59 stoch=0.89  stages=[0.76, 0.58, 0.81]  31s
+[threshold s404]   250,368 steps  task=(4, 3)  target greedy=0.29 stoch=0.76  stages=[0.89, 0.61, 0.48]  15s
+[threshold s303]   500,224 steps  task=(4, 3)  target greedy=0.64 stoch=0.88  stages=[0.86, 0.65, 0.89]  34s
+[threshold s404]   300,032 steps  task=(4, 3)  target greedy=0.40 stoch=0.82  stages=[0.98, 0.65, 0.73]  18s
+[threshold s303]   550,400 steps  task=(4, 3)  target greedy=0.61 stoch=0.85  stages=[0.71, 0.58, 0.77]  37s
+[threshold s404]   350,208 steps  task=(4, 3)  target greedy=0.44 stoch=0.79  stages=[0.84, 0.7, 0.7]  22s
+[threshold s303]   600,064 steps  task=(4, 3)  target greedy=0.54 stoch=0.85  stages=[0.83, 0.66, 0.86]  41s
+[threshold s404]   400,384 steps  task=(4, 3)  target greedy=0.56 stoch=0.84  stages=[0.7, 0.55, 0.78]  25s
+[threshold s303]   650,240 steps  task=(4, 3)  target greedy=0.51 stoch=0.90  stages=[0.9, 0.7, 0.82]  44s
+[threshold s404]   450,048 steps  task=(4, 3)  target greedy=0.58 stoch=0.89  stages=[0.84, 0.73, 0.82]  28s
+[threshold s303]   700,416 steps  task=(4, 3)  target greedy=0.64 stoch=0.86  stages=[1.0, 0.75, 0.91]  47s
+[threshold s404]   500,224 steps  task=(4, 3)  target greedy=0.53 stoch=0.80  stages=[0.96, 0.8, 0.74]  32s
+[threshold s303]   750,080 steps  task=(4, 3)  target greedy=0.52 stoch=0.91  stages=[0.85, 0.71, 0.83]  50s
+[threshold s404]   550,400 steps  task=(4, 3)  target greedy=0.57 stoch=0.83  stages=[0.88, 0.67, 0.9]  35s
+[threshold s303]   800,256 steps  task=(4, 3)  target greedy=0.58 stoch=0.90  stages=[0.97, 0.76, 0.89]  53s
+[threshold s404]   600,064 steps  task=(4, 3)  target greedy=0.61 stoch=0.88  stages=[0.82, 0.76, 0.81]  38s
+[threshold s303]   850,432 steps  task=(4, 3)  target greedy=0.60 stoch=0.88  stages=[0.69, 0.65, 0.73]  56s
+[threshold s404]   650,240 steps  task=(4, 3)  target greedy=0.62 stoch=0.87  stages=[0.87, 0.73, 0.93]  41s
+[threshold s303]   900,096 steps  task=(4, 3)  target greedy=0.57 stoch=0.90  stages=[0.96, 0.65, 0.82]  58s
+[threshold s303]   950,272 steps  task=(4, 3)  target greedy=0.65 stoch=0.88  stages=[0.76, 0.63, 0.8]  62s
+[threshold s404]   700,416 steps  task=(4, 3)  target greedy=0.56 stoch=0.87  stages=[0.9, 0.65, 0.89]  45s
+[threshold s303] 1,000,448 steps  task=(4, 3)  target greedy=0.73 stoch=0.90  stages=[0.97, 0.76, 0.88]  64s
+[threshold s404]   750,080 steps  task=(4, 3)  target greedy=0.66 stoch=0.89  stages=[0.88, 0.7, 0.86]  49s
+[threshold s303] 1,050,112 steps  task=(4, 3)  target greedy=0.71 stoch=0.90  stages=[0.91, 0.69, 0.93]  68s
+[threshold s404]   800,256 steps  task=(4, 3)  target greedy=0.73 stoch=0.92  stages=[0.94, 0.75, 0.93]  53s
+[threshold s303] 1,100,288 steps  task=(4, 3)  target greedy=0.75 stoch=0.92  stages=[0.91, 0.71, 0.94]  71s
+[threshold s404]   850,432 steps  task=(4, 3)  target greedy=0.71 stoch=0.91  stages=[0.91, 0.77, 0.9]  56s
+[threshold s303] 1,150,464 steps  task=(4, 3)  target greedy=0.67 stoch=0.89  stages=[0.83, 0.69, 0.91]  75s
+[threshold s404]   900,096 steps  task=(4, 3)  target greedy=0.65 stoch=0.92  stages=[0.95, 0.78, 0.92]  59s
+[threshold s303] 1,200,128 steps  task=(4, 3)  target greedy=0.69 stoch=0.91  stages=[0.89, 0.68, 0.92]  78s
+[threshold s404]   950,272 steps  task=(4, 3)  target greedy=0.68 stoch=0.93  stages=[0.89, 0.67, 0.9]  62s
+[threshold s303] 1,250,304 steps  task=(4, 3)  target greedy=0.59 stoch=0.93  stages=[0.64, 0.58, 0.75]  81s
+[threshold s404] 1,000,448 steps  task=(4, 3)  target greedy=0.65 stoch=0.88  stages=[0.76, 0.73, 0.86]  65s
+[threshold s303] 1,300,480 steps  task=(4, 3)  target greedy=0.66 stoch=0.92  stages=[0.88, 0.69, 0.94]  84s
+[threshold s404] 1,050,112 steps  task=(4, 3)  target greedy=0.71 stoch=0.90  stages=[0.91, 0.77, 0.92]  68s
+[threshold s303] 1,350,144 steps  task=(4, 3)  target greedy=0.78 stoch=0.89  stages=[0.69, 0.64, 0.95]  87s
+[threshold s404] 1,100,288 steps  task=(4, 3)  target greedy=0.70 stoch=0.95  stages=[0.9, 0.74, 0.93]  72s
+[threshold s303] 1,400,320 steps  task=(4, 3)  target greedy=0.74 stoch=0.93  stages=[0.93, 0.75, 0.91]  90s
+[threshold s404] 1,150,464 steps  task=(4, 3)  target greedy=0.79 stoch=0.94  stages=[0.88, 0.66, 0.92]  75s
+[threshold s303] 1,450,496 steps  task=(4, 3)  target greedy=0.77 stoch=0.93  stages=[0.73, 0.57, 0.82]  93s
+[threshold s404] 1,200,128 steps  task=(4, 3)  target greedy=0.65 stoch=0.90  stages=[0.85, 0.69, 0.85]  79s
+[threshold s303] 1,500,160 steps  task=(4, 3)  target greedy=0.71 stoch=0.94  stages=[0.84, 0.65, 0.96]  97s
+[threshold s404] 1,250,304 steps  task=(4, 3)  target greedy=0.64 stoch=0.90  stages=[0.83, 0.66, 0.89]  82s
+[threshold s303] 1,550,336 steps  task=(4, 3)  target greedy=0.75 stoch=0.90  stages=[0.93, 0.73, 0.96]  100s
+[threshold s404] 1,300,480 steps  task=(4, 3)  target greedy=0.75 stoch=0.94  stages=[0.96, 0.73, 0.95]  86s
+[threshold s303] 1,600,000 steps  task=(4, 3)  target greedy=0.79 stoch=0.92  stages=[0.88, 0.69, 0.9]  104s
+[threshold s404] 1,350,144 steps  task=(4, 3)  target greedy=0.66 stoch=0.89  stages=[0.84, 0.67, 0.9]  89s
+[threshold s303] 1,650,176 steps  task=(4, 3)  target greedy=0.68 stoch=0.94  stages=[0.84, 0.66, 0.95]  107s
+[threshold s404] 1,400,320 steps  task=(4, 3)  target greedy=0.71 stoch=0.92  stages=[0.9, 0.62, 0.95]  93s
+[threshold s303] 1,700,352 steps  task=(4, 3)  target greedy=0.73 stoch=0.92  stages=[0.8, 0.66, 0.91]  111s
+[threshold s404] 1,450,496 steps  task=(4, 3)  target greedy=0.75 stoch=0.93  stages=[0.94, 0.67, 0.95]  97s
+[threshold s303] 1,750,016 steps  task=(4, 3)  target greedy=0.81 stoch=0.94  stages=[0.91, 0.68, 0.91]  114s
+[threshold s404] 1,500,160 steps  task=(4, 3)  target greedy=0.77 stoch=0.93  stages=[0.69, 0.62, 0.94]  100s
+[threshold s303] 1,800,192 steps  task=(4, 3)  target greedy=0.80 stoch=0.95  stages=[0.92, 0.7, 0.95]  117s
+[threshold s404] 1,550,336 steps  task=(4, 3)  target greedy=0.82 stoch=0.93  stages=[0.92, 0.71, 0.96]  103s
+[threshold s303] 1,850,368 steps  task=(4, 3)  target greedy=0.75 stoch=0.93  stages=[0.87, 0.67, 0.9]  121s
+[threshold s404] 1,600,000 steps  task=(4, 3)  target greedy=0.83 stoch=0.94  stages=[0.81, 0.63, 0.93]  106s
+[threshold s303] 1,900,032 steps  task=(4, 3)  target greedy=0.80 stoch=0.96  stages=[0.91, 0.71, 0.94]  124s
+[threshold s404] 1,650,176 steps  task=(4, 3)  target greedy=0.81 stoch=0.93  stages=[0.83, 0.64, 0.92]  109s
+[threshold s303] 1,950,208 steps  task=(4, 3)  target greedy=0.79 stoch=0.95  stages=[0.98, 0.79, 0.96]  128s
+[threshold s404] 1,700,352 steps  task=(4, 3)  target greedy=0.67 stoch=0.92  stages=[0.82, 0.69, 0.9]  112s
+[threshold s303] 2,000,384 steps  task=(4, 3)  target greedy=0.75 stoch=0.96  stages=[0.81, 0.71, 0.96]  131s
+done: results/main/threshold_s303.json
+[threshold s404] 1,750,016 steps  task=(4, 3)  target greedy=0.78 stoch=0.94  stages=[0.79, 0.59, 0.91]  115s
+[mixed s42]    50,176 steps  task=mixed  target greedy=0.00 stoch=0.00  stages=[0.02, 0.04, 0.0]  3s
+[threshold s404] 1,800,192 steps  task=(4, 3)  target greedy=0.74 stoch=0.92  stages=[0.61, 0.53, 0.91]  119s
+[mixed s42]   100,352 steps  task=mixed  target greedy=0.00 stoch=0.00  stages=[0.12, 0.06, 0.0]  7s
+[threshold s404] 1,850,368 steps  task=(4, 3)  target greedy=0.86 stoch=0.96  stages=[0.83, 0.67, 0.93]  122s
+[mixed s42]   150,016 steps  task=mixed  target greedy=0.00 stoch=0.02  stages=[0.36, 0.15, 0.0]  10s
+[threshold s404] 1,900,032 steps  task=(4, 3)  target greedy=0.88 stoch=0.94  stages=[0.63, 0.46, 0.93]  126s
+[mixed s42]   200,192 steps  task=mixed  target greedy=0.01 stoch=0.16  stages=[0.76, 0.33, 0.06]  12s
+[mixed s42]   250,368 steps  task=mixed  target greedy=0.06 stoch=0.31  stages=[0.61, 0.48, 0.12]  15s
+[threshold s404] 1,950,208 steps  task=(4, 3)  target greedy=0.84 stoch=0.95  stages=[0.84, 0.59, 0.96]  130s
+[mixed s42]   300,032 steps  task=mixed  target greedy=0.10 stoch=0.45  stages=[0.86, 0.58, 0.2]  18s
+[threshold s404] 2,000,384 steps  task=(4, 3)  target greedy=0.83 stoch=0.94  stages=[0.83, 0.66, 0.96]  133s
+done: results/main/threshold_s404.json
+[mixed s42]   350,208 steps  task=mixed  target greedy=0.06 stoch=0.62  stages=[0.91, 0.61, 0.28]  22s
+[mixed s101]    50,176 steps  task=mixed  target greedy=0.00 stoch=0.02  stages=[0.48, 0.16, 0.0]  3s
+[mixed s42]   400,384 steps  task=mixed  target greedy=0.29 stoch=0.74  stages=[0.97, 0.62, 0.53]  25s
+[mixed s101]   100,352 steps  task=mixed  target greedy=0.01 stoch=0.06  stages=[0.41, 0.21, 0.0]  7s
+[mixed s42]   450,048 steps  task=mixed  target greedy=0.36 stoch=0.80  stages=[0.91, 0.7, 0.7]  28s
+[mixed s101]   150,016 steps  task=mixed  target greedy=0.00 stoch=0.06  stages=[0.71, 0.33, 0.0]  9s
+[mixed s101]   200,192 steps  task=mixed  target greedy=0.00 stoch=0.26  stages=[0.78, 0.37, 0.03]  12s
+[mixed s42]   500,224 steps  task=mixed  target greedy=0.44 stoch=0.78  stages=[0.91, 0.66, 0.63]  32s
+[mixed s101]   250,368 steps  task=mixed  target greedy=0.01 stoch=0.31  stages=[0.74, 0.39, 0.09]  15s
+[mixed s42]   550,400 steps  task=mixed  target greedy=0.47 stoch=0.86  stages=[0.93, 0.74, 0.75]  36s
+[mixed s101]   300,032 steps  task=mixed  target greedy=0.06 stoch=0.60  stages=[0.88, 0.58, 0.31]  18s
+[mixed s42]   600,064 steps  task=mixed  target greedy=0.50 stoch=0.86  stages=[0.91, 0.8, 0.84]  39s
+[mixed s101]   350,208 steps  task=mixed  target greedy=0.17 stoch=0.70  stages=[0.92, 0.63, 0.4]  20s
+[mixed s42]   650,240 steps  task=mixed  target greedy=0.52 stoch=0.90  stages=[0.96, 0.77, 0.82]  42s
+[mixed s101]   400,384 steps  task=mixed  target greedy=0.28 stoch=0.82  stages=[0.98, 0.61, 0.64]  23s
+[mixed s42]   700,416 steps  task=mixed  target greedy=0.51 stoch=0.91  stages=[0.94, 0.77, 0.81]  45s
+[mixed s101]   450,048 steps  task=mixed  target greedy=0.30 stoch=0.88  stages=[0.94, 0.77, 0.72]  26s
+[mixed s42]   750,080 steps  task=mixed  target greedy=0.64 stoch=0.84  stages=[0.98, 0.78, 0.8]  48s
+[mixed s101]   500,224 steps  task=mixed  target greedy=0.44 stoch=0.88  stages=[0.92, 0.69, 0.72]  30s
+[mixed s42]   800,256 steps  task=mixed  target greedy=0.51 stoch=0.86  stages=[0.99, 0.74, 0.83]  52s
+[mixed s101]   550,400 steps  task=mixed  target greedy=0.41 stoch=0.86  stages=[0.88, 0.73, 0.68]  33s
+[mixed s42]   850,432 steps  task=mixed  target greedy=0.57 stoch=0.94  stages=[0.97, 0.79, 0.87]  55s
+[mixed s101]   600,064 steps  task=mixed  target greedy=0.55 stoch=0.85  stages=[0.95, 0.83, 0.85]  37s
+[mixed s42]   900,096 steps  task=mixed  target greedy=0.62 stoch=0.83  stages=[0.96, 0.81, 0.83]  57s
+[mixed s101]   650,240 steps  task=mixed  target greedy=0.56 stoch=0.87  stages=[0.86, 0.77, 0.84]  40s
+[mixed s42]   950,272 steps  task=mixed  target greedy=0.52 stoch=0.83  stages=[0.96, 0.75, 0.89]  60s
+[mixed s101]   700,416 steps  task=mixed  target greedy=0.55 stoch=0.90  stages=[0.97, 0.73, 0.88]  43s
+[mixed s42] 1,000,448 steps  task=mixed  target greedy=0.61 stoch=0.89  stages=[1.0, 0.81, 0.94]  63s
+[mixed s101]   750,080 steps  task=mixed  target greedy=0.62 stoch=0.92  stages=[0.81, 0.65, 0.89]  47s
+[mixed s42] 1,050,112 steps  task=mixed  target greedy=0.68 stoch=0.92  stages=[1.0, 0.78, 0.94]  66s
+[mixed s101]   800,256 steps  task=mixed  target greedy=0.44 stoch=0.89  stages=[0.9, 0.76, 0.83]  50s
+[mixed s42] 1,100,288 steps  task=mixed  target greedy=0.63 stoch=0.89  stages=[0.97, 0.81, 0.9]  69s
+[mixed s101]   850,432 steps  task=mixed  target greedy=0.61 stoch=0.90  stages=[0.91, 0.73, 0.89]  53s
+[mixed s42] 1,150,464 steps  task=mixed  target greedy=0.70 stoch=0.92  stages=[0.93, 0.79, 0.93]  72s
+[mixed s101]   900,096 steps  task=mixed  target greedy=0.56 stoch=0.87  stages=[0.92, 0.67, 0.87]  56s
+[mixed s42] 1,200,128 steps  task=mixed  target greedy=0.70 stoch=0.92  stages=[0.98, 0.77, 0.93]  76s
+[mixed s101]   950,272 steps  task=mixed  target greedy=0.67 stoch=0.92  stages=[1.0, 0.8, 0.94]  59s
+[mixed s42] 1,250,304 steps  task=mixed  target greedy=0.68 stoch=0.91  stages=[0.97, 0.79, 0.91]  80s
+[mixed s101] 1,000,448 steps  task=mixed  target greedy=0.62 stoch=0.89  stages=[0.9, 0.81, 0.88]  62s
+[mixed s42] 1,300,480 steps  task=mixed  target greedy=0.62 stoch=0.89  stages=[1.0, 0.78, 0.9]  83s
+[mixed s101] 1,050,112 steps  task=mixed  target greedy=0.66 stoch=0.89  stages=[0.97, 0.74, 0.91]  65s
+[mixed s42] 1,350,144 steps  task=mixed  target greedy=0.59 stoch=0.90  stages=[0.96, 0.73, 0.84]  86s
+[mixed s101] 1,100,288 steps  task=mixed  target greedy=0.67 stoch=0.92  stages=[0.99, 0.83, 0.94]  68s
+[mixed s42] 1,400,320 steps  task=mixed  target greedy=0.73 stoch=0.93  stages=[1.0, 0.75, 0.95]  89s
+[mixed s101] 1,150,464 steps  task=mixed  target greedy=0.71 stoch=0.93  stages=[1.0, 0.78, 0.95]  71s
+[mixed s42] 1,450,496 steps  task=mixed  target greedy=0.76 stoch=0.91  stages=[0.83, 0.73, 0.86]  92s
+[mixed s101] 1,200,128 steps  task=mixed  target greedy=0.67 stoch=0.93  stages=[0.98, 0.81, 0.9]  75s
+[mixed s42] 1,500,160 steps  task=mixed  target greedy=0.75 stoch=0.95  stages=[1.0, 0.73, 0.9]  95s
+[mixed s101] 1,250,304 steps  task=mixed  target greedy=0.65 stoch=0.88  stages=[1.0, 0.8, 0.89]  78s
+[mixed s42] 1,550,336 steps  task=mixed  target greedy=0.69 stoch=0.93  stages=[0.98, 0.72, 0.87]  98s
+[mixed s42] 1,600,000 steps  task=mixed  target greedy=0.79 stoch=0.93  stages=[0.94, 0.75, 0.94]  101s
+[mixed s101] 1,300,480 steps  task=mixed  target greedy=0.67 stoch=0.89  stages=[0.88, 0.77, 0.87]  82s
+[mixed s101] 1,350,144 steps  task=mixed  target greedy=0.72 stoch=0.89  stages=[0.97, 0.86, 0.92]  85s
+[mixed s42] 1,650,176 steps  task=mixed  target greedy=0.65 stoch=0.90  stages=[0.98, 0.75, 0.94]  105s
+[mixed s101] 1,400,320 steps  task=mixed  target greedy=0.68 stoch=0.93  stages=[0.97, 0.81, 0.96]  88s
+[mixed s42] 1,700,352 steps  task=mixed  target greedy=0.74 stoch=0.94  stages=[0.99, 0.81, 0.96]  108s
+[mixed s101] 1,450,496 steps  task=mixed  target greedy=0.74 stoch=0.93  stages=[1.0, 0.82, 0.98]  92s
+[mixed s42] 1,750,016 steps  task=mixed  target greedy=0.74 stoch=0.93  stages=[0.98, 0.77, 0.97]  112s
+[mixed s42] 1,800,192 steps  task=mixed  target greedy=0.74 stoch=0.89  stages=[1.0, 0.83, 0.96]  115s
+[mixed s101] 1,500,160 steps  task=mixed  target greedy=0.69 stoch=0.90  stages=[0.86, 0.72, 0.94]  96s
+[mixed s42] 1,850,368 steps  task=mixed  target greedy=0.80 stoch=0.94  stages=[0.99, 0.8, 0.92]  118s
+[mixed s101] 1,550,336 steps  task=mixed  target greedy=0.76 stoch=0.91  stages=[0.99, 0.81, 0.95]  98s
+[mixed s101] 1,600,000 steps  task=mixed  target greedy=0.70 stoch=0.95  stages=[0.99, 0.86, 0.94]  101s
+[mixed s42] 1,900,032 steps  task=mixed  target greedy=0.77 stoch=0.93  stages=[0.94, 0.79, 0.97]  121s
+[mixed s101] 1,650,176 steps  task=mixed  target greedy=0.75 stoch=0.95  stages=[0.95, 0.82, 0.96]  104s
+[mixed s42] 1,950,208 steps  task=mixed  target greedy=0.79 stoch=0.94  stages=[0.96, 0.78, 0.91]  124s
+[mixed s42] 2,000,384 steps  task=mixed  target greedy=0.80 stoch=0.92  stages=[0.98, 0.77, 0.94]  127s
+[mixed s101] 1,700,352 steps  task=mixed  target greedy=0.60 stoch=0.89  stages=[0.99, 0.81, 0.86]  108s
+done: results/main/mixed_s42.json
+[mixed s202]    50,176 steps  task=mixed  target greedy=0.00 stoch=0.04  stages=[0.12, 0.1, 0.0]  3s
+[mixed s101] 1,750,016 steps  task=mixed  target greedy=0.74 stoch=0.93  stages=[0.97, 0.85, 0.94]  112s
+[mixed s202]   100,352 steps  task=mixed  target greedy=0.00 stoch=0.09  stages=[0.57, 0.28, 0.0]  6s
+[mixed s101] 1,800,192 steps  task=mixed  target greedy=0.81 stoch=0.94  stages=[1.0, 0.76, 0.94]  115s
+[mixed s202]   150,016 steps  task=mixed  target greedy=0.01 stoch=0.17  stages=[0.72, 0.32, 0.03]  9s
+[mixed s101] 1,850,368 steps  task=mixed  target greedy=0.73 stoch=0.92  stages=[0.99, 0.83, 0.93]  118s
+[mixed s202]   200,192 steps  task=mixed  target greedy=0.00 stoch=0.24  stages=[0.67, 0.42, 0.04]  12s
+[mixed s101] 1,900,032 steps  task=mixed  target greedy=0.71 stoch=0.91  stages=[0.98, 0.72, 0.95]  122s
+[mixed s202]   250,368 steps  task=mixed  target greedy=0.03 stoch=0.46  stages=[0.72, 0.45, 0.15]  14s
+[mixed s101] 1,950,208 steps  task=mixed  target greedy=0.62 stoch=0.91  stages=[0.99, 0.83, 0.86]  125s
+[mixed s202]   300,032 steps  task=mixed  target greedy=0.11 stoch=0.51  stages=[0.75, 0.52, 0.28]  18s
+[mixed s101] 2,000,384 steps  task=mixed  target greedy=0.76 stoch=0.94  stages=[0.99, 0.8, 0.9]  127s
+done: results/main/mixed_s101.json
+[mixed s202]   350,208 steps  task=mixed  target greedy=0.21 stoch=0.68  stages=[0.88, 0.57, 0.49]  21s
+[mixed s303]    50,176 steps  task=mixed  target greedy=0.00 stoch=0.01  stages=[0.11, 0.11, 0.0]  3s
+[mixed s202]   400,384 steps  task=mixed  target greedy=0.31 stoch=0.77  stages=[0.83, 0.68, 0.73]  24s
+[mixed s303]   100,352 steps  task=mixed  target greedy=0.00 stoch=0.03  stages=[0.49, 0.23, 0.0]  5s
+[mixed s202]   450,048 steps  task=mixed  target greedy=0.43 stoch=0.89  stages=[0.84, 0.73, 0.67]  26s
+[mixed s303]   150,016 steps  task=mixed  target greedy=0.01 stoch=0.15  stages=[0.64, 0.29, 0.0]  8s
+[mixed s202]   500,224 steps  task=mixed  target greedy=0.40 stoch=0.87  stages=[0.93, 0.7, 0.73]  30s
+[mixed s303]   200,192 steps  task=mixed  target greedy=0.00 stoch=0.23  stages=[0.83, 0.38, 0.04]  11s
+[mixed s202]   550,400 steps  task=mixed  target greedy=0.52 stoch=0.89  stages=[0.95, 0.74, 0.88]  33s
+[mixed s303]   250,368 steps  task=mixed  target greedy=0.06 stoch=0.32  stages=[0.84, 0.43, 0.16]  14s
+[mixed s202]   600,064 steps  task=mixed  target greedy=0.56 stoch=0.89  stages=[0.94, 0.81, 0.83]  36s
+[mixed s303]   300,032 steps  task=mixed  target greedy=0.12 stoch=0.45  stages=[0.93, 0.5, 0.28]  17s
+[mixed s202]   650,240 steps  task=mixed  target greedy=0.62 stoch=0.88  stages=[0.95, 0.78, 0.9]  40s
+[mixed s303]   350,208 steps  task=mixed  target greedy=0.14 stoch=0.72  stages=[0.85, 0.59, 0.52]  20s
+[mixed s202]   700,416 steps  task=mixed  target greedy=0.59 stoch=0.87  stages=[0.96, 0.71, 0.82]  43s
+[mixed s303]   400,384 steps  task=mixed  target greedy=0.25 stoch=0.75  stages=[0.93, 0.65, 0.56]  24s
+[mixed s202]   750,080 steps  task=mixed  target greedy=0.62 stoch=0.88  stages=[0.96, 0.79, 0.87]  46s
+[mixed s303]   450,048 steps  task=mixed  target greedy=0.42 stoch=0.81  stages=[0.9, 0.83, 0.77]  27s
+[mixed s202]   800,256 steps  task=mixed  target greedy=0.57 stoch=0.87  stages=[0.95, 0.71, 0.9]  50s
+[mixed s303]   500,224 steps  task=mixed  target greedy=0.46 stoch=0.82  stages=[0.9, 0.75, 0.79]  31s
+[mixed s202]   850,432 steps  task=mixed  target greedy=0.66 stoch=0.89  stages=[0.88, 0.78, 0.72]  53s
+[mixed s303]   550,400 steps  task=mixed  target greedy=0.53 stoch=0.84  stages=[0.95, 0.8, 0.82]  34s
+[mixed s202]   900,096 steps  task=mixed  target greedy=0.64 stoch=0.88  stages=[0.99, 0.85, 0.93]  56s
+[mixed s303]   600,064 steps  task=mixed  target greedy=0.50 stoch=0.82  stages=[0.86, 0.69, 0.77]  37s
+[mixed s202]   950,272 steps  task=mixed  target greedy=0.63 stoch=0.91  stages=[0.95, 0.8, 0.86]  60s
+[mixed s303]   650,240 steps  task=mixed  target greedy=0.61 stoch=0.84  stages=[0.95, 0.78, 0.88]  40s
+[mixed s303]   700,416 steps  task=mixed  target greedy=0.51 stoch=0.88  stages=[0.83, 0.65, 0.81]  43s
+[mixed s202] 1,000,448 steps  task=mixed  target greedy=0.70 stoch=0.90  stages=[0.99, 0.77, 0.91]  63s
+[mixed s303]   750,080 steps  task=mixed  target greedy=0.56 stoch=0.89  stages=[0.93, 0.84, 0.88]  47s
+[mixed s202] 1,050,112 steps  task=mixed  target greedy=0.62 stoch=0.92  stages=[0.98, 0.82, 0.87]  66s
+[mixed s303]   800,256 steps  task=mixed  target greedy=0.54 stoch=0.91  stages=[0.96, 0.86, 0.88]  50s
+[mixed s202] 1,100,288 steps  task=mixed  target greedy=0.64 stoch=0.87  stages=[0.87, 0.82, 0.91]  70s
+[mixed s303]   850,432 steps  task=mixed  target greedy=0.59 stoch=0.86  stages=[0.99, 0.88, 0.95]  53s
+[mixed s202] 1,150,464 steps  task=mixed  target greedy=0.69 stoch=0.92  stages=[0.93, 0.75, 0.93]  73s
+[mixed s303]   900,096 steps  task=mixed  target greedy=0.61 stoch=0.88  stages=[0.99, 0.87, 0.91]  56s
+[mixed s202] 1,200,128 steps  task=mixed  target greedy=0.61 stoch=0.87  stages=[0.98, 0.82, 0.91]  76s
+[mixed s202] 1,250,304 steps  task=mixed  target greedy=0.63 stoch=0.94  stages=[0.98, 0.81, 0.89]  79s
+[mixed s303]   950,272 steps  task=mixed  target greedy=0.67 stoch=0.89  stages=[0.98, 0.9, 0.92]  60s
+[mixed s202] 1,300,480 steps  task=mixed  target greedy=0.69 stoch=0.95  stages=[0.91, 0.8, 0.92]  83s
+[mixed s303] 1,000,448 steps  task=mixed  target greedy=0.71 stoch=0.90  stages=[1.0, 0.92, 0.93]  63s
+[mixed s202] 1,350,144 steps  task=mixed  target greedy=0.63 stoch=0.87  stages=[0.96, 0.79, 0.84]  86s
+[mixed s303] 1,050,112 steps  task=mixed  target greedy=0.71 stoch=0.91  stages=[0.99, 0.8, 0.93]  67s
+[mixed s202] 1,400,320 steps  task=mixed  target greedy=0.76 stoch=0.92  stages=[0.99, 0.85, 0.97]  89s
+[mixed s303] 1,100,288 steps  task=mixed  target greedy=0.73 stoch=0.94  stages=[0.95, 0.83, 0.93]  70s
+[mixed s202] 1,450,496 steps  task=mixed  target greedy=0.69 stoch=0.91  stages=[0.89, 0.89, 0.92]  92s
+[mixed s303] 1,150,464 steps  task=mixed  target greedy=0.72 stoch=0.91  stages=[1.0, 0.82, 0.91]  73s
+[mixed s202] 1,500,160 steps  task=mixed  target greedy=0.74 stoch=0.89  stages=[0.97, 0.82, 0.94]  95s
+[mixed s303] 1,200,128 steps  task=mixed  target greedy=0.68 stoch=0.90  stages=[0.98, 0.84, 0.89]  76s
+[mixed s303] 1,250,304 steps  task=mixed  target greedy=0.64 stoch=0.91  stages=[0.97, 0.74, 0.82]  79s
+[mixed s202] 1,550,336 steps  task=mixed  target greedy=0.68 stoch=0.93  stages=[0.99, 0.81, 0.87]  99s
+[mixed s303] 1,300,480 steps  task=mixed  target greedy=0.74 stoch=0.93  stages=[1.0, 0.81, 0.94]  83s
+[mixed s202] 1,600,000 steps  task=mixed  target greedy=0.68 stoch=0.90  stages=[1.0, 0.86, 0.95]  103s
+[mixed s303] 1,350,144 steps  task=mixed  target greedy=0.76 stoch=0.92  stages=[0.89, 0.71, 0.87]  86s
+[mixed s202] 1,650,176 steps  task=mixed  target greedy=0.70 stoch=0.95  stages=[0.96, 0.86, 0.94]  106s
+[mixed s303] 1,400,320 steps  task=mixed  target greedy=0.69 stoch=0.92  stages=[0.96, 0.86, 0.94]  90s
+[mixed s202] 1,700,352 steps  task=mixed  target greedy=0.74 stoch=0.94  stages=[0.99, 0.81, 0.96]  111s
+[mixed s303] 1,450,496 steps  task=mixed  target greedy=0.73 stoch=0.90  stages=[0.99, 0.85, 0.93]  94s
+[mixed s202] 1,750,016 steps  task=mixed  target greedy=0.80 stoch=0.96  stages=[0.96, 0.78, 0.93]  114s
+[mixed s303] 1,500,160 steps  task=mixed  target greedy=0.74 stoch=0.96  stages=[0.99, 0.79, 0.93]  97s
+[mixed s202] 1,800,192 steps  task=mixed  target greedy=0.66 stoch=0.92  stages=[0.88, 0.73, 0.83]  118s
+[mixed s303] 1,550,336 steps  task=mixed  target greedy=0.69 stoch=0.94  stages=[0.95, 0.71, 0.95]  100s
+[mixed s202] 1,850,368 steps  task=mixed  target greedy=0.70 stoch=0.94  stages=[1.0, 0.87, 0.88]  122s
+[mixed s303] 1,600,000 steps  task=mixed  target greedy=0.70 stoch=0.93  stages=[0.9, 0.74, 0.92]  103s
+[mixed s202] 1,900,032 steps  task=mixed  target greedy=0.80 stoch=0.93  stages=[0.98, 0.84, 0.96]  125s
+[mixed s303] 1,650,176 steps  task=mixed  target greedy=0.77 stoch=0.90  stages=[0.97, 0.74, 0.93]  106s
+[mixed s202] 1,950,208 steps  task=mixed  target greedy=0.81 stoch=0.96  stages=[0.92, 0.82, 0.93]  128s
+[mixed s303] 1,700,352 steps  task=mixed  target greedy=0.61 stoch=0.93  stages=[0.9, 0.78, 0.9]  109s
+[mixed s202] 2,000,384 steps  task=mixed  target greedy=0.76 stoch=0.93  stages=[0.92, 0.84, 0.97]  132s
+[mixed s303] 1,750,016 steps  task=mixed  target greedy=0.72 stoch=0.92  stages=[0.99, 0.83, 0.96]  112s
+done: results/main/mixed_s202.json
+[mixed s404]    50,176 steps  task=mixed  target greedy=0.00 stoch=0.02  stages=[0.15, 0.02, 0.0]  3s
+[mixed s303] 1,800,192 steps  task=mixed  target greedy=0.75 stoch=0.90  stages=[0.98, 0.85, 0.97]  116s
+[mixed s404]   100,352 steps  task=mixed  target greedy=0.00 stoch=0.10  stages=[0.62, 0.25, 0.0]  6s
+[mixed s303] 1,850,368 steps  task=mixed  target greedy=0.77 stoch=0.95  stages=[0.94, 0.79, 0.97]  120s
+[mixed s404]   150,016 steps  task=mixed  target greedy=0.00 stoch=0.10  stages=[0.68, 0.31, 0.0]  9s
+[mixed s303] 1,900,032 steps  task=mixed  target greedy=0.69 stoch=0.93  stages=[0.96, 0.78, 0.97]  123s
+[mixed s404]   200,192 steps  task=mixed  target greedy=0.00 stoch=0.12  stages=[0.71, 0.33, 0.01]  12s
+[mixed s303] 1,950,208 steps  task=mixed  target greedy=0.75 stoch=0.92  stages=[1.0, 0.84, 0.94]  126s
+[mixed s404]   250,368 steps  task=mixed  target greedy=0.02 stoch=0.27  stages=[0.8, 0.42, 0.08]  14s
+[mixed s303] 2,000,384 steps  task=mixed  target greedy=0.81 stoch=0.94  stages=[0.97, 0.83, 0.94]  129s
+done: results/main/mixed_s303.json
+[mixed s404]   300,032 steps  task=mixed  target greedy=0.03 stoch=0.38  stages=[0.92, 0.46, 0.29]  17s
+[fixed_rho0.25 s42]    50,176 steps  task=(1, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.54, 0.0]  3s
+[mixed s404]   350,208 steps  task=mixed  target greedy=0.15 stoch=0.51  stages=[0.82, 0.53, 0.41]  20s
+[mixed s404]   400,384 steps  task=mixed  target greedy=0.27 stoch=0.77  stages=[0.92, 0.63, 0.57]  22s
+[fixed_rho0.25 s42]   100,352 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.57, 0.0]  7s
+[mixed s404]   450,048 steps  task=mixed  target greedy=0.30 stoch=0.74  stages=[0.97, 0.71, 0.62]  25s
+[fixed_rho0.25 s42]   150,016 steps  task=(2, 0)  target greedy=0.00 stoch=0.00  stages=[0.99, 0.71, 0.0]  10s
+[mixed s404]   500,224 steps  task=mixed  target greedy=0.39 stoch=0.81  stages=[0.99, 0.76, 0.7]  29s
+[fixed_rho0.25 s42]   200,192 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.86, 0.0]  14s
+[mixed s404]   550,400 steps  task=mixed  target greedy=0.41 stoch=0.78  stages=[0.87, 0.66, 0.74]  32s
+[fixed_rho0.25 s42]   250,368 steps  task=(2, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.95, 0.0]  17s
+[mixed s404]   600,064 steps  task=mixed  target greedy=0.44 stoch=0.85  stages=[0.93, 0.69, 0.74]  36s
+[fixed_rho0.25 s42]   300,032 steps  task=(3, 0)  target greedy=0.00 stoch=0.05  stages=[0.9, 0.84, 0.01]  21s
+[mixed s404]   650,240 steps  task=mixed  target greedy=0.57 stoch=0.88  stages=[0.93, 0.76, 0.84]  39s
+[fixed_rho0.25 s42]   350,208 steps  task=(3, 2)  target greedy=0.07 stoch=0.21  stages=[0.79, 0.64, 0.15]  25s
+[mixed s404]   700,416 steps  task=mixed  target greedy=0.57 stoch=0.83  stages=[1.0, 0.77, 0.87]  42s
+[fixed_rho0.25 s42]   400,384 steps  task=(3, 3)  target greedy=0.21 stoch=0.55  stages=[0.92, 0.66, 0.36]  28s
+[mixed s404]   750,080 steps  task=mixed  target greedy=0.60 stoch=0.88  stages=[0.97, 0.76, 0.87]  45s
+[fixed_rho0.25 s42]   450,048 steps  task=(4, 1)  target greedy=0.23 stoch=0.69  stages=[0.85, 0.64, 0.58]  31s
+[mixed s404]   800,256 steps  task=mixed  target greedy=0.56 stoch=0.84  stages=[0.96, 0.76, 0.77]  48s
+[fixed_rho0.25 s42]   500,224 steps  task=(4, 2)  target greedy=0.40 stoch=0.81  stages=[0.93, 0.75, 0.77]  35s
+[mixed s404]   850,432 steps  task=mixed  target greedy=0.67 stoch=0.88  stages=[1.0, 0.84, 0.87]  52s
+[fixed_rho0.25 s42]   550,400 steps  task=(4, 3)  target greedy=0.45 stoch=0.81  stages=[0.82, 0.54, 0.64]  38s
+[mixed s404]   900,096 steps  task=mixed  target greedy=0.65 stoch=0.90  stages=[0.92, 0.79, 0.91]  55s
+[mixed s404]   950,272 steps  task=mixed  target greedy=0.62 stoch=0.87  stages=[0.82, 0.75, 0.87]  58s
+[fixed_rho0.25 s42]   600,064 steps  task=(4, 3)  target greedy=0.41 stoch=0.90  stages=[0.61, 0.55, 0.56]  42s
+[mixed s404] 1,000,448 steps  task=mixed  target greedy=0.67 stoch=0.86  stages=[0.94, 0.84, 0.95]  61s
+[fixed_rho0.25 s42]   650,240 steps  task=(4, 3)  target greedy=0.50 stoch=0.90  stages=[0.84, 0.58, 0.72]  45s
+[mixed s404] 1,050,112 steps  task=mixed  target greedy=0.72 stoch=0.89  stages=[1.0, 0.86, 0.96]  64s
+[fixed_rho0.25 s42]   700,416 steps  task=(4, 3)  target greedy=0.63 stoch=0.91  stages=[0.85, 0.65, 0.85]  48s
+[mixed s404] 1,100,288 steps  task=mixed  target greedy=0.54 stoch=0.90  stages=[0.95, 0.78, 0.82]  67s
+[fixed_rho0.25 s42]   750,080 steps  task=(4, 3)  target greedy=0.48 stoch=0.90  stages=[0.9, 0.65, 0.84]  50s
+[mixed s404] 1,150,464 steps  task=mixed  target greedy=0.66 stoch=0.87  stages=[0.91, 0.74, 0.88]  69s
+[fixed_rho0.25 s42]   800,256 steps  task=(4, 3)  target greedy=0.55 stoch=0.91  stages=[0.71, 0.58, 0.69]  54s
+[mixed s404] 1,200,128 steps  task=mixed  target greedy=0.65 stoch=0.86  stages=[0.84, 0.77, 0.87]  72s
+[fixed_rho0.25 s42]   850,432 steps  task=(4, 3)  target greedy=0.70 stoch=0.91  stages=[0.72, 0.57, 0.91]  57s
+[mixed s404] 1,250,304 steps  task=mixed  target greedy=0.57 stoch=0.85  stages=[1.0, 0.78, 0.9]  75s
+[fixed_rho0.25 s42]   900,096 steps  task=(4, 3)  target greedy=0.67 stoch=0.90  stages=[0.86, 0.8, 0.85]  61s
+[mixed s404] 1,300,480 steps  task=mixed  target greedy=0.68 stoch=0.91  stages=[0.97, 0.79, 0.93]  78s
+[fixed_rho0.25 s42]   950,272 steps  task=(4, 3)  target greedy=0.68 stoch=0.92  stages=[0.87, 0.7, 0.92]  64s
+[mixed s404] 1,350,144 steps  task=mixed  target greedy=0.65 stoch=0.90  stages=[0.93, 0.74, 0.86]  82s
+[fixed_rho0.25 s42] 1,000,448 steps  task=(4, 3)  target greedy=0.71 stoch=0.91  stages=[0.88, 0.73, 0.9]  67s
+[mixed s404] 1,400,320 steps  task=mixed  target greedy=0.76 stoch=0.90  stages=[0.95, 0.82, 0.94]  85s
+[fixed_rho0.25 s42] 1,050,112 steps  task=(4, 3)  target greedy=0.66 stoch=0.91  stages=[0.82, 0.66, 0.85]  70s
+[mixed s404] 1,450,496 steps  task=mixed  target greedy=0.67 stoch=0.93  stages=[1.0, 0.85, 0.98]  87s
+[fixed_rho0.25 s42] 1,100,288 steps  task=(4, 3)  target greedy=0.68 stoch=0.94  stages=[0.95, 0.75, 0.83]  73s
+[mixed s404] 1,500,160 steps  task=mixed  target greedy=0.71 stoch=0.90  stages=[0.96, 0.79, 0.96]  91s
+[fixed_rho0.25 s42] 1,150,464 steps  task=(4, 3)  target greedy=0.75 stoch=0.92  stages=[0.88, 0.76, 0.88]  76s
+[mixed s404] 1,550,336 steps  task=mixed  target greedy=0.72 stoch=0.93  stages=[1.0, 0.78, 0.95]  94s
+[fixed_rho0.25 s42] 1,200,128 steps  task=(4, 3)  target greedy=0.77 stoch=0.97  stages=[0.69, 0.61, 0.9]  81s
+[mixed s404] 1,600,000 steps  task=mixed  target greedy=0.72 stoch=0.87  stages=[0.97, 0.77, 0.95]  98s
+[mixed s404] 1,650,176 steps  task=mixed  target greedy=0.67 stoch=0.92  stages=[0.87, 0.8, 0.95]  101s
+[fixed_rho0.25 s42] 1,250,304 steps  task=(4, 3)  target greedy=0.73 stoch=0.95  stages=[0.9, 0.7, 0.86]  85s
+[fixed_rho0.25 s42] 1,300,480 steps  task=(4, 3)  target greedy=0.77 stoch=0.93  stages=[0.81, 0.67, 0.93]  89s
+[mixed s404] 1,700,352 steps  task=mixed  target greedy=0.72 stoch=0.94  stages=[0.69, 0.65, 0.91]  105s
+[mixed s404] 1,750,016 steps  task=mixed  target greedy=0.65 stoch=0.91  stages=[1.0, 0.78, 0.94]  108s
+[fixed_rho0.25 s42] 1,350,144 steps  task=(4, 3)  target greedy=0.69 stoch=0.96  stages=[0.93, 0.68, 0.9]  92s
+[mixed s404] 1,800,192 steps  task=mixed  target greedy=0.70 stoch=0.91  stages=[1.0, 0.77, 0.96]  111s
+[fixed_rho0.25 s42] 1,400,320 steps  task=(4, 3)  target greedy=0.79 stoch=0.94  stages=[0.97, 0.74, 0.93]  96s
+[mixed s404] 1,850,368 steps  task=mixed  target greedy=0.82 stoch=0.92  stages=[0.98, 0.85, 0.93]  114s
+[fixed_rho0.25 s42] 1,450,496 steps  task=(4, 3)  target greedy=0.72 stoch=0.94  stages=[0.89, 0.75, 0.93]  98s
+[mixed s404] 1,900,032 steps  task=mixed  target greedy=0.71 stoch=0.90  stages=[0.91, 0.79, 0.92]  117s
+[fixed_rho0.25 s42] 1,500,160 steps  task=(4, 3)  target greedy=0.85 stoch=0.97  stages=[0.94, 0.75, 0.96]  101s
+[mixed s404] 1,950,208 steps  task=mixed  target greedy=0.70 stoch=0.94  stages=[0.91, 0.78, 0.94]  120s
+[fixed_rho0.25 s42] 1,550,336 steps  task=(4, 3)  target greedy=0.85 stoch=0.94  stages=[0.97, 0.75, 0.94]  104s
+[mixed s404] 2,000,384 steps  task=mixed  target greedy=0.76 stoch=0.96  stages=[0.98, 0.83, 0.96]  123s
+[fixed_rho0.25 s42] 1,600,000 steps  task=(4, 3)  target greedy=0.79 stoch=0.96  stages=[0.78, 0.67, 0.89]  107s
+done: results/main/mixed_s404.json
+[fixed_rho0.25 s42] 1,650,176 steps  task=(4, 3)  target greedy=0.81 stoch=0.96  stages=[0.87, 0.71, 0.94]  110s
+[fixed_rho0.25 s101]    50,176 steps  task=(1, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.59, 0.0]  3s
+[fixed_rho0.25 s42] 1,700,352 steps  task=(4, 3)  target greedy=0.79 stoch=0.97  stages=[0.81, 0.66, 0.92]  114s
+[fixed_rho0.25 s101]   100,352 steps  task=(1, 2)  target greedy=0.00 stoch=0.01  stages=[0.98, 0.57, 0.0]  8s
+[fixed_rho0.25 s42] 1,750,016 steps  task=(4, 3)  target greedy=0.81 stoch=0.96  stages=[0.93, 0.72, 0.9]  117s
+[fixed_rho0.25 s101]   150,016 steps  task=(2, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.72, 0.0]  11s
+[fixed_rho0.25 s42] 1,800,192 steps  task=(4, 3)  target greedy=0.81 stoch=0.96  stages=[0.88, 0.77, 0.91]  121s
+[fixed_rho0.25 s101]   200,192 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.89, 0.0]  15s
+[fixed_rho0.25 s42] 1,850,368 steps  task=(4, 3)  target greedy=0.85 stoch=0.96  stages=[0.88, 0.71, 0.95]  124s
+[fixed_rho0.25 s101]   250,368 steps  task=(2, 3)  target greedy=0.00 stoch=0.01  stages=[1.0, 0.93, 0.0]  18s
+[fixed_rho0.25 s42] 1,900,032 steps  task=(4, 3)  target greedy=0.81 stoch=0.98  stages=[0.92, 0.7, 0.91]  128s
+[fixed_rho0.25 s101]   300,032 steps  task=(3, 0)  target greedy=0.00 stoch=0.01  stages=[0.82, 0.75, 0.0]  22s
+[fixed_rho0.25 s42] 1,950,208 steps  task=(4, 3)  target greedy=0.86 stoch=0.97  stages=[0.78, 0.62, 0.94]  131s
+[fixed_rho0.25 s101]   350,208 steps  task=(3, 2)  target greedy=0.00 stoch=0.15  stages=[0.76, 0.68, 0.01]  25s
+[fixed_rho0.25 s42] 2,000,384 steps  task=(4, 3)  target greedy=0.70 stoch=0.94  stages=[0.88, 0.69, 0.77]  134s
+done: results/sensitivity/fixed_rho0.25_s42.json
+[fixed_rho0.25 s101]   400,384 steps  task=(3, 3)  target greedy=0.09 stoch=0.40  stages=[0.98, 0.72, 0.25]  28s
+[fixed_rho0.25 s101]   450,048 steps  task=(4, 1)  target greedy=0.22 stoch=0.74  stages=[0.84, 0.58, 0.56]  32s
+[fixed_rho0.25 s202]    50,176 steps  task=(1, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.57, 0.0]  4s
+[fixed_rho0.25 s101]   500,224 steps  task=(4, 2)  target greedy=0.39 stoch=0.82  stages=[0.82, 0.61, 0.66]  35s
+[fixed_rho0.25 s202]   100,352 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.61, 0.0]  9s
+[fixed_rho0.25 s101]   550,400 steps  task=(4, 3)  target greedy=0.51 stoch=0.87  stages=[0.89, 0.71, 0.73]  37s
+[fixed_rho0.25 s101]   600,064 steps  task=(4, 3)  target greedy=0.59 stoch=0.85  stages=[0.92, 0.8, 0.77]  40s
+[fixed_rho0.25 s202]   150,016 steps  task=(2, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.72, 0.0]  13s
+[fixed_rho0.25 s101]   650,240 steps  task=(4, 3)  target greedy=0.46 stoch=0.88  stages=[0.84, 0.66, 0.65]  43s
+[fixed_rho0.25 s202]   200,192 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.8, 0.0]  16s
+[fixed_rho0.25 s101]   700,416 steps  task=(4, 3)  target greedy=0.41 stoch=0.92  stages=[0.91, 0.74, 0.67]  46s
+[fixed_rho0.25 s202]   250,368 steps  task=(2, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.89, 0.0]  20s
+[fixed_rho0.25 s101]   750,080 steps  task=(4, 3)  target greedy=0.66 stoch=0.96  stages=[0.84, 0.67, 0.81]  49s
+[fixed_rho0.25 s202]   300,032 steps  task=(3, 0)  target greedy=0.00 stoch=0.01  stages=[1.0, 0.83, 0.0]  23s
+[fixed_rho0.25 s101]   800,256 steps  task=(4, 3)  target greedy=0.51 stoch=0.92  stages=[0.94, 0.74, 0.8]  52s
+[fixed_rho0.25 s202]   350,208 steps  task=(3, 2)  target greedy=0.01 stoch=0.16  stages=[0.68, 0.56, 0.01]  26s
+[fixed_rho0.25 s101]   850,432 steps  task=(4, 3)  target greedy=0.56 stoch=0.93  stages=[0.92, 0.73, 0.8]  55s
+[fixed_rho0.25 s202]   400,384 steps  task=(3, 3)  target greedy=0.09 stoch=0.41  stages=[0.75, 0.65, 0.24]  29s
+[fixed_rho0.25 s101]   900,096 steps  task=(4, 3)  target greedy=0.63 stoch=0.90  stages=[0.91, 0.74, 0.86]  59s
+[fixed_rho0.25 s202]   450,048 steps  task=(4, 1)  target greedy=0.29 stoch=0.65  stages=[0.95, 0.71, 0.5]  33s
+[fixed_rho0.25 s101]   950,272 steps  task=(4, 3)  target greedy=0.63 stoch=0.93  stages=[0.95, 0.69, 0.87]  63s
+[fixed_rho0.25 s202]   500,224 steps  task=(4, 2)  target greedy=0.36 stoch=0.77  stages=[0.92, 0.65, 0.71]  35s
+[fixed_rho0.25 s101] 1,000,448 steps  task=(4, 3)  target greedy=0.75 stoch=0.92  stages=[0.9, 0.74, 0.87]  66s
+[fixed_rho0.25 s202]   550,400 steps  task=(4, 3)  target greedy=0.38 stoch=0.83  stages=[0.69, 0.58, 0.58]  38s
+[fixed_rho0.25 s101] 1,050,112 steps  task=(4, 3)  target greedy=0.57 stoch=0.91  stages=[0.87, 0.68, 0.85]  69s
+[fixed_rho0.25 s202]   600,064 steps  task=(4, 3)  target greedy=0.43 stoch=0.85  stages=[0.74, 0.57, 0.64]  41s
+[fixed_rho0.25 s101] 1,100,288 steps  task=(4, 3)  target greedy=0.69 stoch=0.95  stages=[0.82, 0.64, 0.86]  72s
+[fixed_rho0.25 s202]   650,240 steps  task=(4, 3)  target greedy=0.55 stoch=0.88  stages=[0.97, 0.76, 0.75]  44s
+[fixed_rho0.25 s101] 1,150,464 steps  task=(4, 3)  target greedy=0.76 stoch=0.96  stages=[0.93, 0.65, 0.86]  75s
+[fixed_rho0.25 s202]   700,416 steps  task=(4, 3)  target greedy=0.51 stoch=0.86  stages=[0.79, 0.7, 0.75]  47s
+[fixed_rho0.25 s101] 1,200,128 steps  task=(4, 3)  target greedy=0.72 stoch=0.94  stages=[0.88, 0.64, 0.87]  78s
+[fixed_rho0.25 s202]   750,080 steps  task=(4, 3)  target greedy=0.48 stoch=0.92  stages=[0.67, 0.59, 0.58]  51s
+[fixed_rho0.25 s101] 1,250,304 steps  task=(4, 3)  target greedy=0.71 stoch=0.97  stages=[0.87, 0.64, 0.79]  82s
+[fixed_rho0.25 s202]   800,256 steps  task=(4, 3)  target greedy=0.59 stoch=0.87  stages=[0.78, 0.71, 0.82]  54s
+[fixed_rho0.25 s202]   850,432 steps  task=(4, 3)  target greedy=0.59 stoch=0.93  stages=[0.96, 0.69, 0.87]  58s
+[fixed_rho0.25 s101] 1,300,480 steps  task=(4, 3)  target greedy=0.84 stoch=0.92  stages=[0.86, 0.64, 0.88]  86s
+[fixed_rho0.25 s202]   900,096 steps  task=(4, 3)  target greedy=0.71 stoch=0.90  stages=[0.96, 0.74, 0.82]  61s
+[fixed_rho0.25 s101] 1,350,144 steps  task=(4, 3)  target greedy=0.77 stoch=0.97  stages=[0.94, 0.72, 0.93]  89s
+[fixed_rho0.25 s202]   950,272 steps  task=(4, 3)  target greedy=0.58 stoch=0.87  stages=[0.64, 0.61, 0.8]  64s
+[fixed_rho0.25 s101] 1,400,320 steps  task=(4, 3)  target greedy=0.70 stoch=0.93  stages=[0.87, 0.63, 0.93]  93s
+[fixed_rho0.25 s202] 1,000,448 steps  task=(4, 3)  target greedy=0.65 stoch=0.93  stages=[0.93, 0.78, 0.8]  67s
+[fixed_rho0.25 s101] 1,450,496 steps  task=(4, 3)  target greedy=0.66 stoch=0.94  stages=[0.85, 0.71, 0.77]  96s
+[fixed_rho0.25 s202] 1,050,112 steps  task=(4, 3)  target greedy=0.60 stoch=0.89  stages=[0.72, 0.62, 0.77]  69s
+[fixed_rho0.25 s101] 1,500,160 steps  task=(4, 3)  target greedy=0.81 stoch=0.95  stages=[0.95, 0.78, 0.96]  99s
+[fixed_rho0.25 s202] 1,100,288 steps  task=(4, 3)  target greedy=0.74 stoch=0.87  stages=[0.91, 0.8, 0.97]  73s
+[fixed_rho0.25 s202] 1,150,464 steps  task=(4, 3)  target greedy=0.73 stoch=0.94  stages=[0.98, 0.79, 0.96]  75s
+[fixed_rho0.25 s101] 1,550,336 steps  task=(4, 3)  target greedy=0.81 stoch=0.97  stages=[0.9, 0.74, 0.9]  103s
+[fixed_rho0.25 s202] 1,200,128 steps  task=(4, 3)  target greedy=0.68 stoch=0.91  stages=[0.89, 0.68, 0.88]  78s
+[fixed_rho0.25 s101] 1,600,000 steps  task=(4, 3)  target greedy=0.77 stoch=0.97  stages=[0.86, 0.7, 0.91]  108s
+[fixed_rho0.25 s202] 1,250,304 steps  task=(4, 3)  target greedy=0.81 stoch=0.93  stages=[0.98, 0.76, 0.91]  81s
+[fixed_rho0.25 s101] 1,650,176 steps  task=(4, 3)  target greedy=0.83 stoch=0.97  stages=[0.83, 0.68, 0.86]  112s
+[fixed_rho0.25 s202] 1,300,480 steps  task=(4, 3)  target greedy=0.80 stoch=0.94  stages=[0.95, 0.69, 0.93]  84s
+[fixed_rho0.25 s202] 1,350,144 steps  task=(4, 3)  target greedy=0.73 stoch=0.94  stages=[0.96, 0.74, 0.95]  88s
+[fixed_rho0.25 s101] 1,700,352 steps  task=(4, 3)  target greedy=0.82 stoch=0.97  stages=[0.93, 0.68, 0.96]  116s
+[fixed_rho0.25 s202] 1,400,320 steps  task=(4, 3)  target greedy=0.73 stoch=0.94  stages=[0.86, 0.73, 0.91]  91s
+[fixed_rho0.25 s101] 1,750,016 steps  task=(4, 3)  target greedy=0.84 stoch=0.96  stages=[0.86, 0.61, 0.93]  120s
+[fixed_rho0.25 s202] 1,450,496 steps  task=(4, 3)  target greedy=0.76 stoch=0.92  stages=[0.88, 0.7, 0.87]  95s
+[fixed_rho0.25 s101] 1,800,192 steps  task=(4, 3)  target greedy=0.85 stoch=0.96  stages=[0.76, 0.59, 0.97]  124s
+[fixed_rho0.25 s202] 1,500,160 steps  task=(4, 3)  target greedy=0.73 stoch=0.95  stages=[0.94, 0.75, 0.94]  99s
+[fixed_rho0.25 s101] 1,850,368 steps  task=(4, 3)  target greedy=0.86 stoch=0.95  stages=[0.94, 0.76, 0.93]  127s
+[fixed_rho0.25 s202] 1,550,336 steps  task=(4, 3)  target greedy=0.76 stoch=0.91  stages=[0.87, 0.74, 0.93]  103s
+[fixed_rho0.25 s101] 1,900,032 steps  task=(4, 3)  target greedy=0.83 stoch=0.96  stages=[0.98, 0.67, 0.95]  131s
+[fixed_rho0.25 s101] 1,950,208 steps  task=(4, 3)  target greedy=0.85 stoch=0.97  stages=[0.85, 0.6, 0.97]  134s
+[fixed_rho0.25 s202] 1,600,000 steps  task=(4, 3)  target greedy=0.77 stoch=0.93  stages=[0.92, 0.72, 0.9]  107s
+[fixed_rho0.25 s101] 2,000,384 steps  task=(4, 3)  target greedy=0.83 stoch=0.94  stages=[0.99, 0.75, 0.91]  138s
+[fixed_rho0.25 s202] 1,650,176 steps  task=(4, 3)  target greedy=0.83 stoch=0.97  stages=[0.89, 0.68, 0.94]  110s
+done: results/sensitivity/fixed_rho0.25_s101.json
+[fixed_rho0.25 s202] 1,700,352 steps  task=(4, 3)  target greedy=0.83 stoch=0.92  stages=[0.97, 0.78, 0.95]  113s
+[fixed_rho0.75 s42]    50,176 steps  task=(1, 0)  target greedy=0.00 stoch=0.01  stages=[0.99, 0.57, 0.0]  5s
+[fixed_rho0.25 s202] 1,750,016 steps  task=(4, 3)  target greedy=0.85 stoch=0.94  stages=[0.97, 0.67, 0.92]  117s
+[fixed_rho0.75 s42]   100,352 steps  task=(1, 1)  target greedy=0.00 stoch=0.01  stages=[1.0, 0.56, 0.0]  9s
+[fixed_rho0.25 s202] 1,800,192 steps  task=(4, 3)  target greedy=0.77 stoch=0.94  stages=[0.89, 0.68, 0.95]  120s
+[fixed_rho0.25 s202] 1,850,368 steps  task=(4, 3)  target greedy=0.81 stoch=0.95  stages=[0.88, 0.7, 0.94]  124s
+[fixed_rho0.75 s42]   150,016 steps  task=(1, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.57, 0.0]  14s
+[fixed_rho0.25 s202] 1,900,032 steps  task=(4, 3)  target greedy=0.76 stoch=0.93  stages=[0.94, 0.74, 0.98]  128s
+[fixed_rho0.75 s42]   200,192 steps  task=(1, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.55, 0.0]  19s
+[fixed_rho0.25 s202] 1,950,208 steps  task=(4, 3)  target greedy=0.88 stoch=0.94  stages=[0.99, 0.77, 0.96]  132s
+[fixed_rho0.75 s42]   250,368 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.53, 0.0]  24s
+[fixed_rho0.25 s202] 2,000,384 steps  task=(4, 3)  target greedy=0.84 stoch=0.94  stages=[0.94, 0.76, 0.96]  136s
+done: results/sensitivity/fixed_rho0.25_s202.json
+[fixed_rho0.75 s42]   300,032 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.59, 0.0]  29s
+[fixed_rho0.75 s101]    50,176 steps  task=(1, 0)  target greedy=0.00 stoch=0.01  stages=[0.97, 0.55, 0.0]  4s
+[fixed_rho0.75 s42]   350,208 steps  task=(1, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.63, 0.0]  34s
+[fixed_rho0.75 s101]   100,352 steps  task=(1, 1)  target greedy=0.00 stoch=0.00  stages=[0.99, 0.55, 0.0]  10s
+[fixed_rho0.75 s42]   400,384 steps  task=(1, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.57, 0.0]  38s
+[fixed_rho0.75 s101]   150,016 steps  task=(1, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.56, 0.0]  14s
+[fixed_rho0.75 s42]   450,048 steps  task=(2, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.83, 0.0]  43s
+[fixed_rho0.75 s101]   200,192 steps  task=(1, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.59, 0.0]  18s
+[fixed_rho0.75 s42]   500,224 steps  task=(2, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.81, 0.0]  47s
+[fixed_rho0.75 s101]   250,368 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.6, 0.0]  23s
+[fixed_rho0.75 s42]   550,400 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.89, 0.0]  51s
+[fixed_rho0.75 s101]   300,032 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[0.99, 0.62, 0.0]  28s
+[fixed_rho0.75 s42]   600,064 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.9, 0.0]  57s
+[fixed_rho0.75 s101]   350,208 steps  task=(1, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.64, 0.0]  32s
+[fixed_rho0.75 s42]   650,240 steps  task=(2, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.87, 0.0]  62s
+[fixed_rho0.75 s101]   400,384 steps  task=(1, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.55, 0.0]  37s
+[fixed_rho0.75 s42]   700,416 steps  task=(2, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.93, 0.0]  66s
+[fixed_rho0.75 s101]   450,048 steps  task=(2, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.8, 0.0]  42s
+[fixed_rho0.75 s42]   750,080 steps  task=(2, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.94, 0.0]  70s
+[fixed_rho0.75 s101]   500,224 steps  task=(2, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.8, 0.0]  46s
+[fixed_rho0.75 s42]   800,256 steps  task=(2, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.94, 0.0]  74s
+[fixed_rho0.75 s101]   550,400 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.85, 0.0]  50s
+[fixed_rho0.75 s42]   850,432 steps  task=(3, 0)  target greedy=0.00 stoch=0.02  stages=[0.94, 0.8, 0.0]  77s
+[fixed_rho0.75 s101]   600,064 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.87, 0.0]  54s
+[fixed_rho0.75 s42]   900,096 steps  task=(3, 0)  target greedy=0.01 stoch=0.13  stages=[0.63, 0.58, 0.03]  80s
+[fixed_rho0.75 s42]   950,272 steps  task=(3, 1)  target greedy=0.02 stoch=0.20  stages=[0.67, 0.55, 0.06]  83s
+[fixed_rho0.75 s101]   650,240 steps  task=(2, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.93, 0.0]  58s
+[fixed_rho0.75 s42] 1,000,448 steps  task=(3, 1)  target greedy=0.13 stoch=0.35  stages=[0.79, 0.48, 0.26]  86s
+[fixed_rho0.75 s101]   700,416 steps  task=(2, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.91, 0.0]  62s
+[fixed_rho0.75 s42] 1,050,112 steps  task=(3, 2)  target greedy=0.15 stoch=0.34  stages=[0.78, 0.51, 0.39]  89s
+[fixed_rho0.75 s42] 1,100,288 steps  task=(3, 2)  target greedy=0.19 stoch=0.39  stages=[0.87, 0.6, 0.42]  92s
+[fixed_rho0.75 s101]   750,080 steps  task=(2, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.92, 0.0]  66s
+[fixed_rho0.75 s42] 1,150,464 steps  task=(3, 3)  target greedy=0.22 stoch=0.45  stages=[0.91, 0.63, 0.53]  95s
+[fixed_rho0.75 s101]   800,256 steps  task=(2, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.96, 0.0]  70s
+[fixed_rho0.75 s42] 1,200,128 steps  task=(3, 3)  target greedy=0.24 stoch=0.48  stages=[0.8, 0.64, 0.56]  98s
+[fixed_rho0.75 s101]   850,432 steps  task=(3, 0)  target greedy=0.00 stoch=0.07  stages=[0.89, 0.85, 0.0]  73s
+[fixed_rho0.75 s101]   900,096 steps  task=(3, 0)  target greedy=0.00 stoch=0.15  stages=[0.78, 0.69, 0.01]  75s
+[fixed_rho0.75 s42] 1,250,304 steps  task=(4, 0)  target greedy=0.33 stoch=0.64  stages=[0.83, 0.7, 0.59]  101s
+[fixed_rho0.75 s101]   950,272 steps  task=(3, 1)  target greedy=0.05 stoch=0.19  stages=[0.96, 0.83, 0.08]  78s
+[fixed_rho0.75 s42] 1,300,480 steps  task=(4, 0)  target greedy=0.39 stoch=0.79  stages=[0.92, 0.82, 0.76]  104s
+[fixed_rho0.75 s101] 1,000,448 steps  task=(3, 1)  target greedy=0.11 stoch=0.45  stages=[0.91, 0.75, 0.31]  80s
+[fixed_rho0.75 s42] 1,350,144 steps  task=(4, 1)  target greedy=0.55 stoch=0.79  stages=[0.85, 0.66, 0.88]  107s
+[fixed_rho0.75 s101] 1,050,112 steps  task=(3, 2)  target greedy=0.23 stoch=0.64  stages=[0.95, 0.79, 0.67]  84s
+[fixed_rho0.75 s42] 1,400,320 steps  task=(4, 1)  target greedy=0.59 stoch=0.84  stages=[0.88, 0.69, 0.9]  110s
+[fixed_rho0.75 s101] 1,100,288 steps  task=(3, 2)  target greedy=0.35 stoch=0.70  stages=[0.97, 0.78, 0.65]  87s
+[fixed_rho0.75 s42] 1,450,496 steps  task=(4, 2)  target greedy=0.60 stoch=0.84  stages=[0.87, 0.74, 0.92]  113s
+[fixed_rho0.75 s42] 1,500,160 steps  task=(4, 2)  target greedy=0.55 stoch=0.88  stages=[0.88, 0.75, 0.91]  116s
+[fixed_rho0.75 s101] 1,150,464 steps  task=(3, 3)  target greedy=0.44 stoch=0.79  stages=[0.97, 0.82, 0.85]  90s
+[fixed_rho0.75 s42] 1,550,336 steps  task=(4, 3)  target greedy=0.60 stoch=0.91  stages=[0.86, 0.65, 0.85]  119s
+[fixed_rho0.75 s101] 1,200,128 steps  task=(3, 3)  target greedy=0.52 stoch=0.78  stages=[0.98, 0.9, 0.9]  93s
+[fixed_rho0.75 s42] 1,600,000 steps  task=(4, 3)  target greedy=0.60 stoch=0.88  stages=[0.95, 0.76, 0.93]  121s
+[fixed_rho0.75 s101] 1,250,304 steps  task=(4, 0)  target greedy=0.54 stoch=0.82  stages=[0.96, 0.8, 0.9]  96s
+[fixed_rho0.75 s101] 1,300,480 steps  task=(4, 0)  target greedy=0.56 stoch=0.83  stages=[0.97, 0.8, 0.93]  98s
+[fixed_rho0.75 s42] 1,650,176 steps  task=(4, 3)  target greedy=0.65 stoch=0.89  stages=[0.85, 0.65, 0.86]  124s
+[fixed_rho0.75 s42] 1,700,352 steps  task=(4, 3)  target greedy=0.69 stoch=0.89  stages=[0.91, 0.72, 0.91]  127s
+[fixed_rho0.75 s101] 1,350,144 steps  task=(4, 1)  target greedy=0.60 stoch=0.88  stages=[0.97, 0.82, 0.81]  101s
+[fixed_rho0.75 s42] 1,750,016 steps  task=(4, 3)  target greedy=0.75 stoch=0.96  stages=[0.68, 0.57, 0.91]  130s
+[fixed_rho0.75 s101] 1,400,320 steps  task=(4, 1)  target greedy=0.65 stoch=0.88  stages=[1.0, 0.87, 0.95]  104s
+[fixed_rho0.75 s101] 1,450,496 steps  task=(4, 2)  target greedy=0.66 stoch=0.88  stages=[0.97, 0.85, 0.92]  107s
+[fixed_rho0.75 s42] 1,800,192 steps  task=(4, 3)  target greedy=0.78 stoch=0.94  stages=[0.85, 0.65, 0.89]  133s
+[fixed_rho0.75 s101] 1,500,160 steps  task=(4, 2)  target greedy=0.53 stoch=0.87  stages=[0.8, 0.63, 0.79]  110s
+[fixed_rho0.75 s42] 1,850,368 steps  task=(4, 3)  target greedy=0.72 stoch=0.92  stages=[0.9, 0.68, 0.89]  136s
+[fixed_rho0.75 s101] 1,550,336 steps  task=(4, 3)  target greedy=0.59 stoch=0.89  stages=[0.83, 0.7, 0.9]  112s
+[fixed_rho0.75 s42] 1,900,032 steps  task=(4, 3)  target greedy=0.77 stoch=0.92  stages=[0.97, 0.73, 0.86]  139s
+[fixed_rho0.75 s101] 1,600,000 steps  task=(4, 3)  target greedy=0.72 stoch=0.93  stages=[0.95, 0.8, 0.92]  115s
+[fixed_rho0.75 s42] 1,950,208 steps  task=(4, 3)  target greedy=0.79 stoch=0.94  stages=[0.92, 0.73, 0.91]  141s
+[fixed_rho0.75 s101] 1,650,176 steps  task=(4, 3)  target greedy=0.71 stoch=0.93  stages=[0.97, 0.8, 0.88]  117s
+[fixed_rho0.75 s42] 2,000,384 steps  task=(4, 3)  target greedy=0.73 stoch=0.94  stages=[0.97, 0.75, 0.93]  144s
+done: results/sensitivity/fixed_rho0.75_s42.json
+[fixed_rho0.75 s101] 1,700,352 steps  task=(4, 3)  target greedy=0.73 stoch=0.95  stages=[0.94, 0.77, 0.94]  120s
+[fixed_rho0.75 s202]    50,176 steps  task=(1, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.58, 0.0]  4s
+[fixed_rho0.75 s101] 1,750,016 steps  task=(4, 3)  target greedy=0.73 stoch=0.91  stages=[0.89, 0.76, 0.92]  123s
+[fixed_rho0.75 s101] 1,800,192 steps  task=(4, 3)  target greedy=0.63 stoch=0.93  stages=[0.95, 0.67, 0.87]  125s
+[fixed_rho0.75 s202]   100,352 steps  task=(1, 1)  target greedy=0.00 stoch=0.00  stages=[0.97, 0.57, 0.0]  8s
+[fixed_rho0.75 s101] 1,850,368 steps  task=(4, 3)  target greedy=0.78 stoch=0.94  stages=[0.93, 0.81, 0.95]  128s
+[fixed_rho0.75 s101] 1,900,032 steps  task=(4, 3)  target greedy=0.67 stoch=0.92  stages=[0.84, 0.69, 0.9]  130s
+[fixed_rho0.75 s202]   150,016 steps  task=(1, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.59, 0.0]  12s
+[fixed_rho0.75 s101] 1,950,208 steps  task=(4, 3)  target greedy=0.76 stoch=0.91  stages=[0.85, 0.72, 0.91]  133s
+[fixed_rho0.75 s202]   200,192 steps  task=(1, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.53, 0.0]  16s
+[fixed_rho0.75 s101] 2,000,384 steps  task=(4, 3)  target greedy=0.71 stoch=0.92  stages=[0.94, 0.72, 0.9]  136s
+done: results/sensitivity/fixed_rho0.75_s101.json
+[fixed_rho0.75 s202]   250,368 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.6, 0.0]  19s
+[threshold_tau0.5 s42]    50,176 steps  task=(3, 1)  target greedy=0.00 stoch=0.06  stages=[0.59, 0.37, 0.0]  3s
+[fixed_rho0.75 s202]   300,032 steps  task=(1, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.59, 0.0]  25s
+[threshold_tau0.5 s42]   100,352 steps  task=(4, 3)  target greedy=0.03 stoch=0.29  stages=[0.66, 0.42, 0.09]  9s
+[threshold_tau0.5 s42]   150,016 steps  task=(4, 3)  target greedy=0.09 stoch=0.41  stages=[0.64, 0.41, 0.18]  14s
+[fixed_rho0.75 s202]   350,208 steps  task=(1, 3)  target greedy=0.00 stoch=0.00  stages=[0.99, 0.58, 0.0]  33s
+[threshold_tau0.5 s42]   200,192 steps  task=(4, 3)  target greedy=0.13 stoch=0.64  stages=[0.67, 0.4, 0.29]  18s
+[fixed_rho0.75 s202]   400,384 steps  task=(1, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.61, 0.0]  37s
+[threshold_tau0.5 s42]   250,368 steps  task=(4, 3)  target greedy=0.32 stoch=0.73  stages=[0.75, 0.49, 0.55]  21s
+[fixed_rho0.75 s202]   450,048 steps  task=(2, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.79, 0.0]  40s
+[threshold_tau0.5 s42]   300,032 steps  task=(4, 3)  target greedy=0.43 stoch=0.82  stages=[0.75, 0.64, 0.61]  24s
+[threshold_tau0.5 s42]   350,208 steps  task=(4, 3)  target greedy=0.45 stoch=0.87  stages=[0.74, 0.58, 0.64]  27s
+[fixed_rho0.75 s202]   500,224 steps  task=(2, 0)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.83, 0.0]  45s
+[threshold_tau0.5 s42]   400,384 steps  task=(4, 3)  target greedy=0.54 stoch=0.86  stages=[0.74, 0.62, 0.75]  29s
+[threshold_tau0.5 s42]   450,048 steps  task=(4, 3)  target greedy=0.51 stoch=0.80  stages=[0.8, 0.66, 0.65]  32s
+[fixed_rho0.75 s202]   550,400 steps  task=(2, 1)  target greedy=0.00 stoch=0.01  stages=[1.0, 0.88, 0.0]  50s
+[threshold_tau0.5 s42]   500,224 steps  task=(4, 3)  target greedy=0.49 stoch=0.87  stages=[0.9, 0.71, 0.72]  35s
+[fixed_rho0.75 s202]   600,064 steps  task=(2, 1)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.88, 0.0]  58s
+[threshold_tau0.5 s42]   550,400 steps  task=(4, 3)  target greedy=0.52 stoch=0.89  stages=[0.86, 0.68, 0.76]  43s
+[fixed_rho0.75 s202]   650,240 steps  task=(2, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.92, 0.0]  65s
+[threshold_tau0.5 s42]   600,064 steps  task=(4, 3)  target greedy=0.58 stoch=0.86  stages=[0.97, 0.68, 0.86]  48s
+[fixed_rho0.75 s202]   700,416 steps  task=(2, 2)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.93, 0.0]  69s
+[threshold_tau0.5 s42]   650,240 steps  task=(4, 3)  target greedy=0.63 stoch=0.87  stages=[0.78, 0.58, 0.75]  51s
+[fixed_rho0.75 s202]   750,080 steps  task=(2, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.94, 0.0]  72s
+[threshold_tau0.5 s42]   700,416 steps  task=(4, 3)  target greedy=0.68 stoch=0.85  stages=[0.89, 0.69, 0.9]  54s
+[threshold_tau0.5 s42]   750,080 steps  task=(4, 3)  target greedy=0.63 stoch=0.90  stages=[0.76, 0.64, 0.77]  57s
+[fixed_rho0.75 s202]   800,256 steps  task=(2, 3)  target greedy=0.00 stoch=0.00  stages=[1.0, 0.95, 0.0]  76s
+[fixed_rho0.75 s202]   850,432 steps  task=(3, 0)  target greedy=0.01 stoch=0.04  stages=[0.79, 0.76, 0.0]  79s
+[threshold_tau0.5 s42]   800,256 steps  task=(4, 3)  target greedy=0.55 stoch=0.91  stages=[0.74, 0.57, 0.83]  61s
+[fixed_rho0.75 s202]   900,096 steps  task=(3, 0)  target greedy=0.01 stoch=0.15  stages=[0.64, 0.66, 0.03]  82s
+[threshold_tau0.5 s42]   850,432 steps  task=(4, 3)  target greedy=0.67 stoch=0.91  stages=[0.93, 0.78, 0.9]  64s
+[fixed_rho0.75 s202]   950,272 steps  task=(3, 1)  target greedy=0.01 stoch=0.24  stages=[0.68, 0.58, 0.06]  85s
+[threshold_tau0.5 s42]   900,096 steps  task=(4, 3)  target greedy=0.65 stoch=0.89  stages=[0.91, 0.76, 0.92]  68s
+[fixed_rho0.75 s202] 1,000,448 steps  task=(3, 1)  target greedy=0.08 stoch=0.35  stages=[0.8, 0.64, 0.32]  88s
+[threshold_tau0.5 s42]   950,272 steps  task=(4, 3)  target greedy=0.59 stoch=0.90  stages=[0.73, 0.6, 0.88]  71s
+[fixed_rho0.75 s202] 1,050,112 steps  task=(3, 2)  target greedy=0.15 stoch=0.41  stages=[0.94, 0.59, 0.34]  90s
+[threshold_tau0.5 s42] 1,000,448 steps  task=(4, 3)  target greedy=0.54 stoch=0.93  stages=[0.64, 0.52, 0.74]  74s
+[fixed_rho0.75 s202] 1,100,288 steps  task=(3, 2)  target greedy=0.20 stoch=0.48  stages=[0.98, 0.6, 0.53]  93s
+[threshold_tau0.5 s42] 1,050,112 steps  task=(4, 3)  target greedy=0.61 stoch=0.89  stages=[0.96, 0.73, 0.85]  76s
+[fixed_rho0.75 s202] 1,150,464 steps  task=(3, 3)  target greedy=0.29 stoch=0.69  stages=[0.97, 0.69, 0.7]  96s
+[threshold_tau0.5 s42] 1,100,288 steps  task=(4, 3)  target greedy=0.48 stoch=0.90  stages=[0.99, 0.76, 0.73]  79s
+[fixed_rho0.75 s202] 1,200,128 steps  task=(3, 3)  target greedy=0.47 stoch=0.73  stages=[0.95, 0.8, 0.91]  100s
+[threshold_tau0.5 s42] 1,150,464 steps  task=(4, 3)  target greedy=0.64 stoch=0.90  stages=[0.92, 0.75, 0.88]  82s
+[fixed_rho0.75 s202] 1,250,304 steps  task=(4, 0)  target greedy=0.42 stoch=0.81  stages=[1.0, 0.76, 0.83]  103s
+[threshold_tau0.5 s42] 1,200,128 steps  task=(4, 3)  target greedy=0.68 stoch=0.94  stages=[0.92, 0.68, 0.92]  85s
+[fixed_rho0.75 s202] 1,300,480 steps  task=(4, 0)  target greedy=0.60 stoch=0.88  stages=[0.94, 0.75, 0.95]  106s
+[threshold_tau0.5 s42] 1,250,304 steps  task=(4, 3)  target greedy=0.69 stoch=0.94  stages=[0.88, 0.73, 0.9]  89s
+[fixed_rho0.75 s202] 1,350,144 steps  task=(4, 1)  target greedy=0.60 stoch=0.85  stages=[0.92, 0.79, 0.88]  109s
+[threshold_tau0.5 s42] 1,300,480 steps  task=(4, 3)  target greedy=0.74 stoch=0.93  stages=[0.83, 0.71, 0.91]  93s
+[fixed_rho0.75 s202] 1,400,320 steps  task=(4, 1)  target greedy=0.58 stoch=0.88  stages=[0.91, 0.73, 0.91]  112s
+[threshold_tau0.5 s42] 1,350,144 steps  task=(4, 3)  target greedy=0.67 stoch=0.91  stages=[0.87, 0.63, 0.9]  96s
+[fixed_rho0.75 s202] 1,450,496 steps  task=(4, 2)  target greedy=0.63 stoch=0.87  stages=[0.9, 0.79, 0.96]  115s
+[threshold_tau0.5 s42] 1,400,320 steps  task=(4, 3)  target greedy=0.78 stoch=0.93  stages=[0.92, 0.79, 0.91]  99s
+[fixed_rho0.75 s202] 1,500,160 steps  task=(4, 2)  target greedy=0.66 stoch=0.87  stages=[0.91, 0.75, 0.92]  118s
+[threshold_tau0.5 s42] 1,450,496 steps  task=(4, 3)  target greedy=0.68 stoch=0.94  stages=[0.9, 0.69, 0.89]  103s
+[fixed_rho0.75 s202] 1,550,336 steps  task=(4, 3)  target greedy=0.63 stoch=0.91  stages=[0.83, 0.77, 0.77]  121s
+[threshold_tau0.5 s42] 1,500,160 steps  task=(4, 3)  target greedy=0.74 stoch=0.94  stages=[0.92, 0.72, 0.94]  105s
+[fixed_rho0.75 s202] 1,600,000 steps  task=(4, 3)  target greedy=0.63 stoch=0.88  stages=[0.8, 0.67, 0.84]  124s
+[threshold_tau0.5 s42] 1,550,336 steps  task=(4, 3)  target greedy=0.78 stoch=0.94  stages=[0.89, 0.68, 0.94]  108s
+[fixed_rho0.75 s202] 1,650,176 steps  task=(4, 3)  target greedy=0.67 stoch=0.88  stages=[0.92, 0.7, 0.88]  128s
+[threshold_tau0.5 s42] 1,600,000 steps  task=(4, 3)  target greedy=0.77 stoch=0.94  stages=[0.95, 0.78, 0.9]  112s
+[fixed_rho0.75 s202] 1,700,352 steps  task=(4, 3)  target greedy=0.67 stoch=0.94  stages=[0.91, 0.7, 0.9]  133s
+[threshold_tau0.5 s42] 1,650,176 steps  task=(4, 3)  target greedy=0.76 stoch=0.91  stages=[0.65, 0.56, 0.88]  116s
+[fixed_rho0.75 s202] 1,750,016 steps  task=(4, 3)  target greedy=0.74 stoch=0.95  stages=[1.0, 0.78, 0.89]  137s
+[threshold_tau0.5 s42] 1,700,352 steps  task=(4, 3)  target greedy=0.78 stoch=0.93  stages=[0.64, 0.49, 0.86]  120s
+[fixed_rho0.75 s202] 1,800,192 steps  task=(4, 3)  target greedy=0.78 stoch=0.94  stages=[0.91, 0.74, 0.9]  140s
+[threshold_tau0.5 s42] 1,750,016 steps  task=(4, 3)  target greedy=0.80 stoch=0.92  stages=[0.79, 0.54, 0.91]  124s
+[fixed_rho0.75 s202] 1,850,368 steps  task=(4, 3)  target greedy=0.73 stoch=0.91  stages=[0.89, 0.75, 0.9]  143s
+[threshold_tau0.5 s42] 1,800,192 steps  task=(4, 3)  target greedy=0.81 stoch=0.97  stages=[0.73, 0.6, 0.88]  128s
+[fixed_rho0.75 s202] 1,900,032 steps  task=(4, 3)  target greedy=0.73 stoch=0.92  stages=[0.78, 0.72, 0.91]  147s
+[threshold_tau0.5 s42] 1,850,368 steps  task=(4, 3)  target greedy=0.74 stoch=0.94  stages=[0.86, 0.72, 0.94]  131s
+[fixed_rho0.75 s202] 1,950,208 steps  task=(4, 3)  target greedy=0.76 stoch=0.93  stages=[0.92, 0.77, 0.93]  150s
+[threshold_tau0.5 s42] 1,900,032 steps  task=(4, 3)  target greedy=0.75 stoch=0.95  stages=[0.82, 0.65, 0.92]  134s
+[fixed_rho0.75 s202] 2,000,384 steps  task=(4, 3)  target greedy=0.77 stoch=0.94  stages=[0.84, 0.71, 0.91]  153s
+done: results/sensitivity/fixed_rho0.75_s202.json
+[threshold_tau0.5 s42] 1,950,208 steps  task=(4, 3)  target greedy=0.87 stoch=0.97  stages=[0.88, 0.65, 0.95]  136s
+[threshold_tau0.5 s101]    50,176 steps  task=(3, 3)  target greedy=0.00 stoch=0.04  stages=[0.56, 0.38, 0.03]  3s
+[threshold_tau0.5 s42] 2,000,384 steps  task=(4, 3)  target greedy=0.87 stoch=0.96  stages=[0.84, 0.73, 0.94]  139s
+done: results/sensitivity/threshold_tau0.5_s42.json
+[threshold_tau0.5 s101]   100,352 steps  task=(4, 2)  target greedy=0.00 stoch=0.36  stages=[0.59, 0.41, 0.05]  6s
+[threshold_tau0.5 s202]    50,176 steps  task=(3, 0)  target greedy=0.00 stoch=0.06  stages=[0.84, 0.35, 0.0]  3s
+[threshold_tau0.5 s101]   150,016 steps  task=(4, 3)  target greedy=0.01 stoch=0.38  stages=[0.84, 0.35, 0.06]  8s
+[threshold_tau0.5 s101]   200,192 steps  task=(4, 3)  target greedy=0.08 stoch=0.62  stages=[0.87, 0.46, 0.28]  11s
+[threshold_tau0.5 s202]   100,352 steps  task=(4, 2)  target greedy=0.00 stoch=0.16  stages=[0.52, 0.32, 0.0]  7s
+[threshold_tau0.5 s101]   250,368 steps  task=(4, 3)  target greedy=0.21 stoch=0.64  stages=[0.69, 0.41, 0.33]  14s
+[threshold_tau0.5 s202]   150,016 steps  task=(4, 3)  target greedy=0.00 stoch=0.48  stages=[0.58, 0.44, 0.1]  10s
+[threshold_tau0.5 s101]   300,032 steps  task=(4, 3)  target greedy=0.40 stoch=0.76  stages=[0.78, 0.62, 0.6]  18s
+[threshold_tau0.5 s202]   200,192 steps  task=(4, 3)  target greedy=0.13 stoch=0.69  stages=[0.67, 0.6, 0.24]  13s
+[threshold_tau0.5 s202]   250,368 steps  task=(4, 3)  target greedy=0.32 stoch=0.83  stages=[0.74, 0.56, 0.52]  16s
+[threshold_tau0.5 s101]   350,208 steps  task=(4, 3)  target greedy=0.52 stoch=0.87  stages=[0.8, 0.6, 0.71]  21s
+[threshold_tau0.5 s202]   300,032 steps  task=(4, 3)  target greedy=0.27 stoch=0.80  stages=[0.78, 0.62, 0.64]  19s
+[threshold_tau0.5 s101]   400,384 steps  task=(4, 3)  target greedy=0.42 stoch=0.81  stages=[0.93, 0.78, 0.71]  24s
+[threshold_tau0.5 s202]   350,208 steps  task=(4, 3)  target greedy=0.28 stoch=0.83  stages=[0.8, 0.69, 0.56]  22s
+[threshold_tau0.5 s101]   450,048 steps  task=(4, 3)  target greedy=0.61 stoch=0.90  stages=[0.9, 0.72, 0.82]  27s
+[threshold_tau0.5 s202]   400,384 steps  task=(4, 3)  target greedy=0.51 stoch=0.82  stages=[0.87, 0.69, 0.76]  25s
+[threshold_tau0.5 s101]   500,224 steps  task=(4, 3)  target greedy=0.61 stoch=0.87  stages=[0.91, 0.64, 0.78]  30s
+[threshold_tau0.5 s101]   550,400 steps  task=(4, 3)  target greedy=0.49 stoch=0.87  stages=[0.82, 0.67, 0.89]  33s
+[threshold_tau0.5 s202]   450,048 steps  task=(4, 3)  target greedy=0.47 stoch=0.85  stages=[0.69, 0.69, 0.75]  28s
+[threshold_tau0.5 s101]   600,064 steps  task=(4, 3)  target greedy=0.61 stoch=0.88  stages=[0.8, 0.62, 0.82]  35s
+[threshold_tau0.5 s202]   500,224 steps  task=(4, 3)  target greedy=0.49 stoch=0.83  stages=[0.82, 0.6, 0.75]  31s
+[threshold_tau0.5 s101]   650,240 steps  task=(4, 3)  target greedy=0.63 stoch=0.90  stages=[0.81, 0.63, 0.85]  38s
+[threshold_tau0.5 s202]   550,400 steps  task=(4, 3)  target greedy=0.56 stoch=0.86  stages=[0.9, 0.74, 0.7]  34s
+[threshold_tau0.5 s101]   700,416 steps  task=(4, 3)  target greedy=0.57 stoch=0.88  stages=[0.76, 0.61, 0.75]  41s
+[threshold_tau0.5 s202]   600,064 steps  task=(4, 3)  target greedy=0.63 stoch=0.88  stages=[0.93, 0.75, 0.84]  37s
+[threshold_tau0.5 s101]   750,080 steps  task=(4, 3)  target greedy=0.57 stoch=0.88  stages=[0.89, 0.72, 0.8]  44s
+[threshold_tau0.5 s202]   650,240 steps  task=(4, 3)  target greedy=0.66 stoch=0.84  stages=[0.9, 0.78, 0.86]  41s
+[threshold_tau0.5 s101]   800,256 steps  task=(4, 3)  target greedy=0.71 stoch=0.90  stages=[0.88, 0.7, 0.91]  47s
+[threshold_tau0.5 s202]   700,416 steps  task=(4, 3)  target greedy=0.59 stoch=0.88  stages=[0.82, 0.72, 0.85]  44s
+[threshold_tau0.5 s101]   850,432 steps  task=(4, 3)  target greedy=0.56 stoch=0.91  stages=[0.91, 0.7, 0.72]  50s
+[threshold_tau0.5 s202]   750,080 steps  task=(4, 3)  target greedy=0.59 stoch=0.85  stages=[0.88, 0.74, 0.88]  47s
+[threshold_tau0.5 s101]   900,096 steps  task=(4, 3)  target greedy=0.66 stoch=0.93  stages=[0.74, 0.59, 0.88]  53s
+[threshold_tau0.5 s202]   800,256 steps  task=(4, 3)  target greedy=0.68 stoch=0.91  stages=[0.75, 0.65, 0.82]  50s
+[threshold_tau0.5 s101]   950,272 steps  task=(4, 3)  target greedy=0.70 stoch=0.93  stages=[0.7, 0.57, 0.87]  56s
+[threshold_tau0.5 s202]   850,432 steps  task=(4, 3)  target greedy=0.46 stoch=0.84  stages=[0.7, 0.53, 0.69]  53s
+[threshold_tau0.5 s101] 1,000,448 steps  task=(4, 3)  target greedy=0.52 stoch=0.88  stages=[0.81, 0.57, 0.81]  59s
+[threshold_tau0.5 s202]   900,096 steps  task=(4, 3)  target greedy=0.70 stoch=0.92  stages=[0.83, 0.71, 0.81]  55s
+[threshold_tau0.5 s101] 1,050,112 steps  task=(4, 3)  target greedy=0.73 stoch=0.90  stages=[0.76, 0.59, 0.91]  62s
+[threshold_tau0.5 s202]   950,272 steps  task=(4, 3)  target greedy=0.64 stoch=0.91  stages=[0.95, 0.76, 0.9]  58s
+[threshold_tau0.5 s101] 1,100,288 steps  task=(4, 3)  target greedy=0.72 stoch=0.92  stages=[0.84, 0.68, 0.91]  65s
+[threshold_tau0.5 s202] 1,000,448 steps  task=(4, 3)  target greedy=0.70 stoch=0.90  stages=[0.96, 0.69, 0.91]  62s
+[threshold_tau0.5 s101] 1,150,464 steps  task=(4, 3)  target greedy=0.66 stoch=0.88  stages=[0.97, 0.68, 0.84]  67s
+[threshold_tau0.5 s202] 1,050,112 steps  task=(4, 3)  target greedy=0.44 stoch=0.92  stages=[0.78, 0.68, 0.59]  65s
+[threshold_tau0.5 s101] 1,200,128 steps  task=(4, 3)  target greedy=0.60 stoch=0.89  stages=[0.88, 0.59, 0.87]  70s
+[threshold_tau0.5 s202] 1,100,288 steps  task=(4, 3)  target greedy=0.63 stoch=0.90  stages=[0.84, 0.68, 0.9]  68s
+[threshold_tau0.5 s101] 1,250,304 steps  task=(4, 3)  target greedy=0.81 stoch=0.88  stages=[0.91, 0.61, 0.89]  73s
+[threshold_tau0.5 s202] 1,150,464 steps  task=(4, 3)  target greedy=0.70 stoch=0.92  stages=[0.88, 0.73, 0.9]  71s
+[threshold_tau0.5 s101] 1,300,480 steps  task=(4, 3)  target greedy=0.69 stoch=0.88  stages=[0.86, 0.66, 0.88]  76s
+[threshold_tau0.5 s202] 1,200,128 steps  task=(4, 3)  target greedy=0.68 stoch=0.92  stages=[0.92, 0.72, 0.95]  74s
+[threshold_tau0.5 s101] 1,350,144 steps  task=(4, 3)  target greedy=0.71 stoch=0.90  stages=[0.87, 0.61, 0.87]  79s
+[threshold_tau0.5 s202] 1,250,304 steps  task=(4, 3)  target greedy=0.71 stoch=0.91  stages=[0.71, 0.68, 0.88]  76s
+[threshold_tau0.5 s101] 1,400,320 steps  task=(4, 3)  target greedy=0.77 stoch=0.90  stages=[0.86, 0.61, 0.95]  81s
+[threshold_tau0.5 s202] 1,300,480 steps  task=(4, 3)  target greedy=0.65 stoch=0.91  stages=[0.75, 0.66, 0.85]  79s
+[threshold_tau0.5 s101] 1,450,496 steps  task=(4, 3)  target greedy=0.77 stoch=0.92  stages=[0.86, 0.62, 0.94]  85s
+[threshold_tau0.5 s202] 1,350,144 steps  task=(4, 3)  target greedy=0.69 stoch=0.90  stages=[0.78, 0.68, 0.91]  82s
+[threshold_tau0.5 s101] 1,500,160 steps  task=(4, 3)  target greedy=0.74 stoch=0.92  stages=[0.85, 0.71, 0.93]  88s
+[threshold_tau0.5 s202] 1,400,320 steps  task=(4, 3)  target greedy=0.68 stoch=0.95  stages=[0.87, 0.7, 0.87]  85s
+[threshold_tau0.5 s101] 1,550,336 steps  task=(4, 3)  target greedy=0.73 stoch=0.92  stages=[0.79, 0.65, 0.92]  92s
+[threshold_tau0.5 s202] 1,450,496 steps  task=(4, 3)  target greedy=0.70 stoch=0.93  stages=[0.81, 0.72, 0.92]  88s
+[threshold_tau0.5 s202] 1,500,160 steps  task=(4, 3)  target greedy=0.78 stoch=0.96  stages=[0.92, 0.75, 0.95]  90s
+[threshold_tau0.5 s101] 1,600,000 steps  task=(4, 3)  target greedy=0.75 stoch=0.94  stages=[0.91, 0.75, 0.9]  95s
+[threshold_tau0.5 s202] 1,550,336 steps  task=(4, 3)  target greedy=0.75 stoch=0.93  stages=[0.85, 0.65, 0.9]  93s
+[threshold_tau0.5 s101] 1,650,176 steps  task=(4, 3)  target greedy=0.84 stoch=0.93  stages=[0.8, 0.58, 0.9]  98s
+[threshold_tau0.5 s202] 1,600,000 steps  task=(4, 3)  target greedy=0.64 stoch=0.93  stages=[0.73, 0.64, 0.84]  96s
+[threshold_tau0.5 s101] 1,700,352 steps  task=(4, 3)  target greedy=0.73 stoch=0.94  stages=[0.98, 0.74, 0.9]  101s
+[threshold_tau0.5 s202] 1,650,176 steps  task=(4, 3)  target greedy=0.79 stoch=0.94  stages=[0.95, 0.77, 0.89]  99s
+[threshold_tau0.5 s101] 1,750,016 steps  task=(4, 3)  target greedy=0.73 stoch=0.96  stages=[0.94, 0.66, 0.87]  105s
+[threshold_tau0.5 s202] 1,700,352 steps  task=(4, 3)  target greedy=0.77 stoch=0.95  stages=[0.95, 0.82, 0.92]  101s
+[threshold_tau0.5 s101] 1,800,192 steps  task=(4, 3)  target greedy=0.81 stoch=0.93  stages=[0.82, 0.62, 0.92]  108s
+[threshold_tau0.5 s202] 1,750,016 steps  task=(4, 3)  target greedy=0.62 stoch=0.93  stages=[0.65, 0.58, 0.82]  104s
+[threshold_tau0.5 s101] 1,850,368 steps  task=(4, 3)  target greedy=0.78 stoch=0.95  stages=[0.9, 0.6, 0.92]  111s
+[threshold_tau0.5 s202] 1,800,192 steps  task=(4, 3)  target greedy=0.71 stoch=0.92  stages=[0.84, 0.71, 0.9]  108s
+[threshold_tau0.5 s101] 1,900,032 steps  task=(4, 3)  target greedy=0.81 stoch=0.96  stages=[0.95, 0.62, 0.9]  114s
+[threshold_tau0.5 s202] 1,850,368 steps  task=(4, 3)  target greedy=0.77 stoch=0.93  stages=[0.87, 0.75, 0.92]  111s
+[threshold_tau0.5 s101] 1,950,208 steps  task=(4, 3)  target greedy=0.83 stoch=0.96  stages=[0.89, 0.65, 0.92]  117s
+[threshold_tau0.5 s202] 1,900,032 steps  task=(4, 3)  target greedy=0.78 stoch=0.96  stages=[0.96, 0.7, 0.95]  114s
+[threshold_tau0.5 s101] 2,000,384 steps  task=(4, 3)  target greedy=0.84 stoch=0.94  stages=[0.91, 0.56, 0.9]  120s
+done: results/sensitivity/threshold_tau0.5_s101.json
+[threshold_tau0.5 s202] 1,950,208 steps  task=(4, 3)  target greedy=0.73 stoch=0.94  stages=[0.89, 0.8, 0.86]  117s
+[threshold_tau0.8 s42]    50,176 steps  task=(3, 0)  target greedy=0.00 stoch=0.11  stages=[0.79, 0.44, 0.0]  3s
+[threshold_tau0.5 s202] 2,000,384 steps  task=(4, 3)  target greedy=0.83 stoch=0.94  stages=[0.86, 0.74, 0.95]  120s
+done: results/sensitivity/threshold_tau0.5_s202.json
+[threshold_tau0.8 s42]   100,352 steps  task=(4, 0)  target greedy=0.03 stoch=0.34  stages=[0.86, 0.46, 0.15]  6s
+[threshold_tau0.8 s101]    50,176 steps  task=(3, 0)  target greedy=0.00 stoch=0.11  stages=[0.76, 0.62, 0.0]  3s
+[threshold_tau0.8 s42]   150,016 steps  task=(4, 3)  target greedy=0.09 stoch=0.61  stages=[0.82, 0.57, 0.28]  8s
+[threshold_tau0.8 s101]   100,352 steps  task=(3, 3)  target greedy=0.03 stoch=0.35  stages=[0.96, 0.5, 0.11]  5s
+[threshold_tau0.8 s42]   200,192 steps  task=(4, 3)  target greedy=0.28 stoch=0.81  stages=[0.75, 0.53, 0.46]  12s
+[threshold_tau0.8 s101]   150,016 steps  task=(4, 3)  target greedy=0.09 stoch=0.59  stages=[0.79, 0.56, 0.35]  8s
+[threshold_tau0.8 s42]   250,368 steps  task=(4, 3)  target greedy=0.41 stoch=0.73  stages=[0.75, 0.64, 0.66]  14s
+[threshold_tau0.8 s101]   200,192 steps  task=(4, 3)  target greedy=0.12 stoch=0.70  stages=[0.93, 0.71, 0.52]  11s
+[threshold_tau0.8 s42]   300,032 steps  task=(4, 3)  target greedy=0.44 stoch=0.88  stages=[0.79, 0.58, 0.73]  18s
+[threshold_tau0.8 s101]   250,368 steps  task=(4, 3)  target greedy=0.33 stoch=0.83  stages=[0.89, 0.69, 0.54]  14s
+[threshold_tau0.8 s42]   350,208 steps  task=(4, 3)  target greedy=0.49 stoch=0.87  stages=[0.72, 0.53, 0.72]  21s
+[threshold_tau0.8 s101]   300,032 steps  task=(4, 3)  target greedy=0.43 stoch=0.83  stages=[0.86, 0.7, 0.71]  17s
+[threshold_tau0.8 s42]   400,384 steps  task=(4, 3)  target greedy=0.59 stoch=0.91  stages=[0.8, 0.64, 0.71]  24s
+[threshold_tau0.8 s101]   350,208 steps  task=(4, 3)  target greedy=0.46 stoch=0.85  stages=[0.91, 0.69, 0.72]  20s
+[threshold_tau0.8 s42]   450,048 steps  task=(4, 3)  target greedy=0.53 stoch=0.90  stages=[0.75, 0.69, 0.82]  27s
+[threshold_tau0.8 s101]   400,384 steps  task=(4, 3)  target greedy=0.43 stoch=0.89  stages=[0.75, 0.68, 0.64]  23s
+[threshold_tau0.8 s101]   450,048 steps  task=(4, 3)  target greedy=0.56 stoch=0.90  stages=[0.72, 0.61, 0.73]  25s
+[threshold_tau0.8 s42]   500,224 steps  task=(4, 3)  target greedy=0.52 stoch=0.89  stages=[0.79, 0.7, 0.8]  30s
+[threshold_tau0.8 s101]   500,224 steps  task=(4, 3)  target greedy=0.59 stoch=0.87  stages=[0.86, 0.82, 0.81]  28s
+[threshold_tau0.8 s42]   550,400 steps  task=(4, 3)  target greedy=0.53 stoch=0.92  stages=[0.92, 0.75, 0.83]  33s
+[threshold_tau0.8 s101]   550,400 steps  task=(4, 3)  target greedy=0.68 stoch=0.87  stages=[0.85, 0.79, 0.9]  31s
+[threshold_tau0.8 s42]   600,064 steps  task=(4, 3)  target greedy=0.64 stoch=0.91  stages=[0.91, 0.67, 0.85]  36s
+[threshold_tau0.8 s101]   600,064 steps  task=(4, 3)  target greedy=0.56 stoch=0.92  stages=[0.92, 0.77, 0.83]  33s
+[threshold_tau0.8 s42]   650,240 steps  task=(4, 3)  target greedy=0.61 stoch=0.90  stages=[0.99, 0.71, 0.89]  39s
+[threshold_tau0.8 s101]   650,240 steps  task=(4, 3)  target greedy=0.50 stoch=0.89  stages=[0.94, 0.68, 0.88]  36s
+[threshold_tau0.8 s42]   700,416 steps  task=(4, 3)  target greedy=0.67 stoch=0.93  stages=[0.9, 0.68, 0.81]  42s
+[threshold_tau0.8 s101]   700,416 steps  task=(4, 3)  target greedy=0.66 stoch=0.91  stages=[0.93, 0.69, 0.88]  39s
+[threshold_tau0.8 s42]   750,080 steps  task=(4, 3)  target greedy=0.60 stoch=0.95  stages=[0.83, 0.65, 0.86]  45s
+[threshold_tau0.8 s101]   750,080 steps  task=(4, 3)  target greedy=0.60 stoch=0.93  stages=[0.9, 0.61, 0.89]  42s
+[threshold_tau0.8 s42]   800,256 steps  task=(4, 3)  target greedy=0.66 stoch=0.91  stages=[0.78, 0.63, 0.9]  48s
+[threshold_tau0.8 s101]   800,256 steps  task=(4, 3)  target greedy=0.53 stoch=0.90  stages=[0.82, 0.61, 0.71]  45s
+[threshold_tau0.8 s42]   850,432 steps  task=(4, 3)  target greedy=0.64 stoch=0.89  stages=[0.81, 0.62, 0.88]  51s
+[threshold_tau0.8 s101]   850,432 steps  task=(4, 3)  target greedy=0.61 stoch=0.92  stages=[0.91, 0.72, 0.84]  47s
+[threshold_tau0.8 s42]   900,096 steps  task=(4, 3)  target greedy=0.69 stoch=0.94  stages=[0.86, 0.75, 0.85]  53s
+[threshold_tau0.8 s101]   900,096 steps  task=(4, 3)  target greedy=0.64 stoch=0.90  stages=[0.76, 0.62, 0.84]  50s
+[threshold_tau0.8 s42]   950,272 steps  task=(4, 3)  target greedy=0.69 stoch=0.92  stages=[0.8, 0.72, 0.86]  56s
+[threshold_tau0.8 s101]   950,272 steps  task=(4, 3)  target greedy=0.72 stoch=0.88  stages=[0.95, 0.66, 0.89]  53s
+[threshold_tau0.8 s42] 1,000,448 steps  task=(4, 3)  target greedy=0.66 stoch=0.93  stages=[0.81, 0.69, 0.93]  59s
+[threshold_tau0.8 s101] 1,000,448 steps  task=(4, 3)  target greedy=0.63 stoch=0.88  stages=[0.89, 0.61, 0.9]  56s
+[threshold_tau0.8 s42] 1,050,112 steps  task=(4, 3)  target greedy=0.64 stoch=0.90  stages=[0.82, 0.63, 0.85]  62s
+[threshold_tau0.8 s101] 1,050,112 steps  task=(4, 3)  target greedy=0.66 stoch=0.94  stages=[0.91, 0.71, 0.92]  59s
+[threshold_tau0.8 s42] 1,100,288 steps  task=(4, 3)  target greedy=0.68 stoch=0.95  stages=[0.91, 0.8, 0.9]  65s
+[threshold_tau0.8 s101] 1,100,288 steps  task=(4, 3)  target greedy=0.60 stoch=0.90  stages=[0.73, 0.51, 0.84]  62s
+[threshold_tau0.8 s42] 1,150,464 steps  task=(4, 3)  target greedy=0.76 stoch=0.95  stages=[0.84, 0.67, 0.91]  68s
+[threshold_tau0.8 s101] 1,150,464 steps  task=(4, 3)  target greedy=0.69 stoch=0.89  stages=[0.75, 0.65, 0.93]  65s
+[threshold_tau0.8 s42] 1,200,128 steps  task=(4, 3)  target greedy=0.73 stoch=0.92  stages=[0.95, 0.78, 0.91]  71s
+[threshold_tau0.8 s101] 1,200,128 steps  task=(4, 3)  target greedy=0.70 stoch=0.95  stages=[0.9, 0.73, 0.93]  68s
+[threshold_tau0.8 s42] 1,250,304 steps  task=(4, 3)  target greedy=0.66 stoch=0.92  stages=[0.92, 0.74, 0.93]  74s
+[threshold_tau0.8 s101] 1,250,304 steps  task=(4, 3)  target greedy=0.71 stoch=0.95  stages=[0.77, 0.61, 0.94]  71s
+[threshold_tau0.8 s42] 1,300,480 steps  task=(4, 3)  target greedy=0.79 stoch=0.91  stages=[0.94, 0.72, 0.93]  77s
+[threshold_tau0.8 s101] 1,300,480 steps  task=(4, 3)  target greedy=0.75 stoch=0.94  stages=[0.7, 0.61, 0.92]  74s
+[threshold_tau0.8 s42] 1,350,144 steps  task=(4, 3)  target greedy=0.68 stoch=0.94  stages=[0.81, 0.66, 0.92]  80s
+[threshold_tau0.8 s101] 1,350,144 steps  task=(4, 3)  target greedy=0.75 stoch=0.95  stages=[0.89, 0.7, 0.97]  76s
+[threshold_tau0.8 s42] 1,400,320 steps  task=(4, 3)  target greedy=0.81 stoch=0.93  stages=[0.74, 0.68, 0.99]  83s
+[threshold_tau0.8 s101] 1,400,320 steps  task=(4, 3)  target greedy=0.77 stoch=0.92  stages=[0.61, 0.6, 0.92]  79s
+[threshold_tau0.8 s42] 1,450,496 steps  task=(4, 3)  target greedy=0.72 stoch=0.92  stages=[0.92, 0.7, 0.93]  86s
+[threshold_tau0.8 s101] 1,450,496 steps  task=(4, 3)  target greedy=0.75 stoch=0.97  stages=[0.58, 0.6, 0.93]  82s
+[threshold_tau0.8 s42] 1,500,160 steps  task=(4, 3)  target greedy=0.80 stoch=0.94  stages=[0.73, 0.68, 0.93]  88s
+[threshold_tau0.8 s101] 1,500,160 steps  task=(4, 3)  target greedy=0.72 stoch=0.94  stages=[0.74, 0.67, 0.91]  85s
+[threshold_tau0.8 s42] 1,550,336 steps  task=(4, 3)  target greedy=0.84 stoch=0.97  stages=[0.94, 0.72, 0.98]  91s
+[threshold_tau0.8 s101] 1,550,336 steps  task=(4, 3)  target greedy=0.77 stoch=0.93  stages=[0.62, 0.55, 0.89]  88s
+[threshold_tau0.8 s42] 1,600,000 steps  task=(4, 3)  target greedy=0.75 stoch=0.93  stages=[0.84, 0.69, 0.96]  94s
+[threshold_tau0.8 s101] 1,600,000 steps  task=(4, 3)  target greedy=0.78 stoch=0.95  stages=[0.91, 0.73, 0.94]  91s
+[threshold_tau0.8 s42] 1,650,176 steps  task=(4, 3)  target greedy=0.78 stoch=0.93  stages=[0.93, 0.69, 0.92]  97s
+[threshold_tau0.8 s101] 1,650,176 steps  task=(4, 3)  target greedy=0.78 stoch=0.95  stages=[0.85, 0.7, 0.89]  94s
+[threshold_tau0.8 s42] 1,700,352 steps  task=(4, 3)  target greedy=0.84 stoch=0.95  stages=[0.83, 0.63, 0.97]  100s
+[threshold_tau0.8 s101] 1,700,352 steps  task=(4, 3)  target greedy=0.81 stoch=0.95  stages=[0.71, 0.6, 0.9]  97s
+[threshold_tau0.8 s42] 1,750,016 steps  task=(4, 3)  target greedy=0.86 stoch=0.94  stages=[0.71, 0.63, 0.96]  103s
+[threshold_tau0.8 s101] 1,750,016 steps  task=(4, 3)  target greedy=0.83 stoch=0.95  stages=[0.78, 0.65, 0.95]  100s
+[threshold_tau0.8 s42] 1,800,192 steps  task=(4, 3)  target greedy=0.81 stoch=0.95  stages=[0.77, 0.58, 0.95]  106s
+[threshold_tau0.8 s101] 1,800,192 steps  task=(4, 3)  target greedy=0.83 stoch=0.94  stages=[0.74, 0.63, 0.92]  103s
+[threshold_tau0.8 s42] 1,850,368 steps  task=(4, 3)  target greedy=0.76 stoch=0.95  stages=[0.96, 0.7, 0.96]  109s
+[threshold_tau0.8 s101] 1,850,368 steps  task=(4, 3)  target greedy=0.78 stoch=0.97  stages=[0.76, 0.66, 0.94]  106s
+[threshold_tau0.8 s42] 1,900,032 steps  task=(4, 3)  target greedy=0.81 stoch=0.93  stages=[0.97, 0.69, 0.91]  111s
+[threshold_tau0.8 s101] 1,900,032 steps  task=(4, 3)  target greedy=0.81 stoch=0.95  stages=[0.71, 0.66, 0.93]  109s
+[threshold_tau0.8 s42] 1,950,208 steps  task=(4, 3)  target greedy=0.81 stoch=0.92  stages=[0.88, 0.63, 0.93]  114s
+[threshold_tau0.8 s101] 1,950,208 steps  task=(4, 3)  target greedy=0.78 stoch=0.94  stages=[0.71, 0.59, 0.91]  112s
+[threshold_tau0.8 s42] 2,000,384 steps  task=(4, 3)  target greedy=0.76 stoch=0.95  stages=[0.89, 0.59, 0.89]  117s
+done: results/sensitivity/threshold_tau0.8_s42.json
+[threshold_tau0.8 s101] 2,000,384 steps  task=(4, 3)  target greedy=0.84 stoch=0.95  stages=[0.83, 0.65, 0.94]  115s
+done: results/sensitivity/threshold_tau0.8_s101.json
+[threshold_tau0.8 s202]    50,176 steps  task=(3, 0)  target greedy=0.00 stoch=0.07  stages=[1.0, 0.57, 0.0]  3s
+[threshold_tau0.8 s202]   100,352 steps  task=(4, 0)  target greedy=0.02 stoch=0.37  stages=[0.94, 0.48, 0.09]  5s
+[threshold_tau0.8 s202]   150,016 steps  task=(4, 3)  target greedy=0.08 stoch=0.54  stages=[0.88, 0.58, 0.16]  8s
+[threshold_tau0.8 s202]   200,192 steps  task=(4, 3)  target greedy=0.23 stoch=0.66  stages=[0.72, 0.58, 0.46]  11s
+[threshold_tau0.8 s202]   250,368 steps  task=(4, 3)  target greedy=0.34 stoch=0.79  stages=[0.83, 0.62, 0.59]  14s
+[threshold_tau0.8 s202]   300,032 steps  task=(4, 3)  target greedy=0.39 stoch=0.87  stages=[0.76, 0.62, 0.72]  16s
+[threshold_tau0.8 s202]   350,208 steps  task=(4, 3)  target greedy=0.49 stoch=0.85  stages=[0.88, 0.68, 0.73]  19s
+[threshold_tau0.8 s202]   400,384 steps  task=(4, 3)  target greedy=0.51 stoch=0.87  stages=[0.89, 0.72, 0.83]  22s
+[threshold_tau0.8 s202]   450,048 steps  task=(4, 3)  target greedy=0.55 stoch=0.88  stages=[0.77, 0.66, 0.77]  25s
+[threshold_tau0.8 s202]   500,224 steps  task=(4, 3)  target greedy=0.45 stoch=0.81  stages=[0.77, 0.68, 0.71]  27s
+[threshold_tau0.8 s202]   550,400 steps  task=(4, 3)  target greedy=0.52 stoch=0.91  stages=[0.85, 0.67, 0.81]  30s
+[threshold_tau0.8 s202]   600,064 steps  task=(4, 3)  target greedy=0.56 stoch=0.90  stages=[0.85, 0.7, 0.85]  33s
+[threshold_tau0.8 s202]   650,240 steps  task=(4, 3)  target greedy=0.58 stoch=0.86  stages=[0.82, 0.68, 0.89]  36s
+[threshold_tau0.8 s202]   700,416 steps  task=(4, 3)  target greedy=0.51 stoch=0.88  stages=[0.74, 0.64, 0.81]  39s
+[threshold_tau0.8 s202]   750,080 steps  task=(4, 3)  target greedy=0.53 stoch=0.87  stages=[0.74, 0.8, 0.8]  42s
+[threshold_tau0.8 s202]   800,256 steps  task=(4, 3)  target greedy=0.61 stoch=0.91  stages=[0.84, 0.78, 0.91]  45s
+[threshold_tau0.8 s202]   850,432 steps  task=(4, 3)  target greedy=0.49 stoch=0.87  stages=[0.91, 0.77, 0.86]  48s
+[threshold_tau0.8 s202]   900,096 steps  task=(4, 3)  target greedy=0.52 stoch=0.92  stages=[0.84, 0.65, 0.77]  51s
+[threshold_tau0.8 s202]   950,272 steps  task=(4, 3)  target greedy=0.64 stoch=0.93  stages=[0.93, 0.65, 0.81]  54s
+[threshold_tau0.8 s202] 1,000,448 steps  task=(4, 3)  target greedy=0.60 stoch=0.88  stages=[0.89, 0.69, 0.74]  58s
+[threshold_tau0.8 s202] 1,050,112 steps  task=(4, 3)  target greedy=0.66 stoch=0.91  stages=[0.75, 0.71, 0.92]  61s
+[threshold_tau0.8 s202] 1,100,288 steps  task=(4, 3)  target greedy=0.63 stoch=0.90  stages=[0.74, 0.72, 0.9]  64s
+[threshold_tau0.8 s202] 1,150,464 steps  task=(4, 3)  target greedy=0.72 stoch=0.88  stages=[0.96, 0.77, 0.93]  67s
+[threshold_tau0.8 s202] 1,200,128 steps  task=(4, 3)  target greedy=0.74 stoch=0.89  stages=[0.83, 0.71, 0.89]  69s
+[threshold_tau0.8 s202] 1,250,304 steps  task=(4, 3)  target greedy=0.67 stoch=0.93  stages=[0.89, 0.7, 0.92]  72s
+[threshold_tau0.8 s202] 1,300,480 steps  task=(4, 3)  target greedy=0.75 stoch=0.93  stages=[0.99, 0.78, 0.93]  75s
+[threshold_tau0.8 s202] 1,350,144 steps  task=(4, 3)  target greedy=0.71 stoch=0.93  stages=[0.93, 0.73, 0.94]  78s
+[threshold_tau0.8 s202] 1,400,320 steps  task=(4, 3)  target greedy=0.62 stoch=0.91  stages=[1.0, 0.75, 0.93]  81s
+[threshold_tau0.8 s202] 1,450,496 steps  task=(4, 3)  target greedy=0.72 stoch=0.95  stages=[0.82, 0.66, 0.93]  84s
+[threshold_tau0.8 s202] 1,500,160 steps  task=(4, 3)  target greedy=0.74 stoch=0.93  stages=[0.85, 0.69, 0.93]  87s
+[threshold_tau0.8 s202] 1,550,336 steps  task=(4, 3)  target greedy=0.77 stoch=0.95  stages=[0.78, 0.62, 0.9]  90s
+[threshold_tau0.8 s202] 1,600,000 steps  task=(4, 3)  target greedy=0.73 stoch=0.93  stages=[0.82, 0.64, 0.93]  93s
+[threshold_tau0.8 s202] 1,650,176 steps  task=(4, 3)  target greedy=0.75 stoch=0.92  stages=[0.98, 0.72, 0.94]  96s
+[threshold_tau0.8 s202] 1,700,352 steps  task=(4, 3)  target greedy=0.85 stoch=0.94  stages=[0.88, 0.67, 0.99]  99s
+[threshold_tau0.8 s202] 1,750,016 steps  task=(4, 3)  target greedy=0.80 stoch=0.97  stages=[0.79, 0.68, 0.88]  102s
+[threshold_tau0.8 s202] 1,800,192 steps  task=(4, 3)  target greedy=0.87 stoch=0.93  stages=[0.8, 0.65, 0.93]  104s
+[threshold_tau0.8 s202] 1,850,368 steps  task=(4, 3)  target greedy=0.81 stoch=0.91  stages=[0.97, 0.77, 0.98]  108s
+[threshold_tau0.8 s202] 1,900,032 steps  task=(4, 3)  target greedy=0.86 stoch=0.92  stages=[0.95, 0.73, 0.97]  110s
+[threshold_tau0.8 s202] 1,950,208 steps  task=(4, 3)  target greedy=0.83 stoch=0.97  stages=[0.82, 0.71, 0.98]  113s
+[threshold_tau0.8 s202] 2,000,384 steps  task=(4, 3)  target greedy=0.86 stoch=0.98  stages=[0.94, 0.73, 0.96]  116s
+done: results/sensitivity/threshold_tau0.8_s202.json

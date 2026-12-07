@@ -1,0 +1,82 @@
+\begin{table}[t]
+\centering
+\caption{PPO Results on \texttt{LavaCurriculumEnv} (2M Steps per Run, Mean [95\% CI] over Five Seeds). $T_{\text{strong}}$ in Millions of Steps; Runs That Never Reach $\tau^*$ Count as $B$; (Reached/Total).}
+\label{tab:exp_results}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{Configuration} & \textbf{SR$_{\text{final}}$} & \textbf{T$_{\text{strong}}$} & \textbf{$\overline{\text{F}}$} & \textbf{$|\mathcal{J}|$} & \textbf{SR$_{\text{gen}}$} \\
+\midrule
+Direct & 0.75 [0.69, 0.81] & 1.98 [1.94, 2.00] (1/5) & -- & -- & 0.64 [0.59, 0.69] \\
+Progressive-Fixed & 0.81 [0.76, 0.85] & 1.78 [1.63, 1.92] (5/5) & -0.02 [-0.08, 0.03] & 3 & 0.71 [0.66, 0.75] \\
+Progressive-Threshold & 0.82 [0.78, 0.85] & 1.60 [1.38, 1.82] (5/5) & -0.63 [-0.66, -0.57] & 3 & 0.71 [0.67, 0.76] \\
+Mixed-Replay & 0.70 [0.64, 0.75] & 1.89 [1.75, 2.00] (2/5) & -- & -- & 0.65 [0.60, 0.70] \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{End-of-Training Success on the Hardest Task of Each Stage ($R_j$, Greedy, $\Xi_{\text{train}}$). Mean [95\% CI] over Five Seeds.}
+\label{tab:perstage}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Regime} & \textbf{St.\,1} & \textbf{St.\,2} & \textbf{St.\,3} & \textbf{St.\,4 (target)} \\
+\midrule
+Direct & 0.83 [0.76, 0.91] & 0.67 [0.62, 0.72] & 0.87 [0.83, 0.92] & 0.75 [0.69, 0.81] \\
+Prog.-Fixed & 0.92 [0.90, 0.95] & 0.76 [0.72, 0.81] & 0.96 [0.94, 0.98] & 0.81 [0.76, 0.85] \\
+Prog.-Thresh. & 0.89 [0.85, 0.94] & 0.69 [0.63, 0.75] & 0.93 [0.90, 0.96] & 0.82 [0.78, 0.85] \\
+Mixed-Replay & 0.98 [0.95, 1.00] & 0.82 [0.78, 0.86] & 0.93 [0.89, 0.96] & 0.70 [0.64, 0.75] \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{\texttt{Progressive-Threshold}: Environment Steps (Thousands) Spent on Each Stage, per Seed. ``--'' = Stage Not Reached.}
+\label{tab:progress}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{Seed} & \textbf{St.\,1} & \textbf{St.\,2} & \textbf{St.\,3} & \textbf{St.\,4} & \textbf{Final task} \\
+\midrule
+42 & 17 & 19 & 41 & 1923 & $(4,3)$ \\
+101 & 14 & 23 & 37 & 1926 & $(4,3)$ \\
+202 & 16 & 14 & 60 & 1909 & $(4,3)$ \\
+303 & 13 & 24 & 40 & 1923 & $(4,3)$ \\
+404 & 15 & 22 & 48 & 1914 & $(4,3)$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Task Parameters for Each Stage and Difficulty Level. Max.\ Dist.\ Is the Largest Start--Goal Manhattan Distance; Rej.\ Is the Share of Generated Layouts Rejected as Unsolvable.}
+\label{tab:tasks}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}ccccccc@{}}
+\toprule
+\textbf{Stage} & $d$ & \textbf{Grid} & \textbf{Lava} & \textbf{Key/door} & \textbf{Max.\ dist.} & \textbf{Rej.\,(\%)} \\
+\midrule
+1 & 0 & $6\times6$ & 0 & no & 3 & 0.0 \\
+1 & 1 & $6\times6$ & 0 & no & 6 & 0.0 \\
+1 & 2 & $8\times8$ & 0 & no & 10 & 0.0 \\
+1 & 3 & $8\times8$ & 0 & no & -- & 0.0 \\
+2 & 0 & $8\times8$ & 2 & no & -- & 0.0 \\
+2 & 1 & $8\times8$ & 4 & no & -- & 0.2 \\
+2 & 2 & $8\times8$ & 6 & no & -- & 0.2 \\
+2 & 3 & $8\times8$ & 8 & no & -- & 0.6 \\
+3 & 0 & $8\times8$ & 0 & yes & -- & 0.0 \\
+3 & 1 & $8\times8$ & 1 & yes & -- & 3.6 \\
+3 & 2 & $8\times8$ & 2 & yes & -- & 7.6 \\
+3 & 3 & $8\times8$ & 4 & yes & -- & 15.7 \\
+4 & 0 & $8\times8$ & 6 & yes & -- & 24.5 \\
+4 & 1 & $9\times9$ & 10 & yes & -- & 34.6 \\
+4 & 2 & $10\times10$ & 14 & yes & -- & 37.0 \\
+4 & 3 & $12\times12$ & 18 & yes & -- & 31.3 \\
+\bottomrule
+\end{tabular}
+\end{table}
