@@ -8,6 +8,10 @@ Regimes
                 success on the current task reaches tau
     mixed       every episode: target w.p. 0.5, else a uniform non-target task
     warmstart   warm_steps on one easy task (default M_{1,0}), then the target
+    teacher     automatic curriculum, Teacher-Student (Matiisen et al., 2020),
+                "Window" variant: every episode picks one of all 16 tasks,
+                eps-greedy (eps=0.1) on the absolute slope of that task's last
+                W_t=20 episode successes (learning progress); untried tasks first
 
 --order (fixed / threshold only)
     forward     (1,0), (1,1), ..., (4,2), then the target   [paper default]
@@ -33,7 +37,7 @@ from ppo import PPO, gae
 
 N_ENVS = 8
 ROLLOUT = 512                    # total steps per update (64 per env)
-REGIMES = ("direct", "fixed", "threshold", "mixed", "warmstart")
+REGIMES = ("direct", "fixed", "threshold", "mixed", "warmstart", "teacher")
 ORDERS = ("forward", "reverse", "random")
 
 
@@ -88,7 +92,24 @@ def train(regime, seed, budget, rho=0.5, tau=0.6, window=40, e_min=40,
     k = 0
     alloc = warm_steps if regime == "warmstart" else rho * budget / max(1, len(TASKS) - 1)
 
+    lp_hist = {tk: deque(maxlen=20) for tk in TASKS}     # teacher: recent successes per task
+    lp_eps = 0.1
+
+    def learning_progress(tk):
+        h = lp_hist[tk]
+        if len(h) < 2:
+            return np.inf
+        y = np.asarray(h, float); x = np.arange(len(y), dtype=float)
+        x -= x.mean()
+        return abs(float((x * (y - y.mean())).sum() / (x * x).sum()))
+
     def pick_task():
+        if regime == "teacher":
+            if rng.random() < lp_eps:
+                return TASKS[int(rng.integers(len(TASKS)))]
+            v = np.array([learning_progress(tk) for tk in TASKS])
+            best = np.flatnonzero(v == v.max())
+            return TASKS[int(best[int(rng.integers(len(best)))])]
         if regime == "mixed":
             return target if rng.random() < 0.5 else non_target[int(rng.integers(len(non_target)))]
         return sched[k]
@@ -127,6 +148,8 @@ def train(regime, seed, budget, rho=0.5, tau=0.6, window=40, e_min=40,
                     if trunc and not term:   # time limit, not a true end: bootstrap V(final obs)
                         b_rew[s, i] += agent.gamma * agent.net.forward(o[None])[1][0]
                     episodes_by_task[str(e.task)] += 1
+                    if regime == "teacher":
+                        lp_hist[e.task].append(float(info["success"]))
                     if regime == "threshold" and e.task == sched[k]:
                         ep_window.append(info["success"])
                     o, _ = e.reset(options={"task": pick_task()})

@@ -3,6 +3,8 @@ run_all.py - runs the experiments, in parallel, skipping finished runs.
 
     python run_all.py main          # 4 paper regimes x seeds
     python run_all.py controls      # reverse / random order, warm-start only
+    python run_all.py ordering      # main + controls together, interleaved by seed
+    python run_all.py teacher       # automatic curriculum (Teacher-Student) baseline
     python run_all.py difficulty    # Direct on each of the 16 tasks (0.5M steps, 2 seeds)
     python run_all.py sanity        # Direct on M_{1,0} and M_{4,0}
     python run_all.py sensitivity   # rho / tau sweeps (3 seeds)
@@ -42,10 +44,10 @@ def jobs(which, budget, seeds, out):
         groups[i].append(kw)
 
     for i, s in enumerate(seeds):
-        if which in ("main", "all"):
+        if which in ("main", "ordering", "all"):
             for r in ("direct", "fixed", "threshold", "mixed"):
                 add(i, regime=r, seed=s, budget=budget, out_dir=f"{out}/main")
-        if which in ("controls", "all"):
+        if which in ("controls", "ordering", "all"):
             add(i, regime="fixed", order="reverse", seed=s, budget=budget,
                 name="fixed_reverse", out_dir=f"{out}/controls")
             add(i, regime="fixed", order="random", seed=s, budget=budget,
@@ -54,6 +56,9 @@ def jobs(which, budget, seeds, out):
                 name="threshold_random", out_dir=f"{out}/controls")
             add(i, regime="warmstart", seed=s, budget=budget,
                 name="warmstart", out_dir=f"{out}/controls")
+    if which == "teacher":                # automatic-curriculum baseline (Teacher-Student)
+        for i, s in enumerate(seeds):
+            add(i, regime="teacher", seed=s, budget=budget, out_dir=f"{out}/main")
     if which in ("difficulty", "all"):
         for j, s in enumerate(DIFF_SEEDS):
             for (st, d) in TASKS:
@@ -77,7 +82,7 @@ def jobs(which, budget, seeds, out):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("which", choices=["main", "controls", "difficulty", "sanity", "sensitivity", "all"])
+    ap.add_argument("which", choices=["main", "controls", "ordering", "teacher", "difficulty", "sanity", "sensitivity", "all"])
     ap.add_argument("--budget", type=int, default=2_000_000)
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 1))
     ap.add_argument("--seeds", type=int, nargs="+", default=SEEDS)

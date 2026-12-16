@@ -41,6 +41,7 @@ python train.py --regime direct --target 2 3 --budget 500000 --seed 42
 | `threshold` | Moves to the next task once the success rate over the last 40 training episodes reaches τ = 0.6 |
 | `mixed` (Mixed-Tasks; called Mixed-Replay in the first draft) | Each episode: the target with probability 0.5, otherwise one of the 15 easier tasks at random |
 | `warmstart` | M₁,₀ for `--warm-steps` steps, then the target. This control isolates a plain warm-start effect |
+| `teacher` | Automatic curriculum: Teacher-Student (Matiisen et al., 2020), Window variant. Each episode picks one of all 16 tasks, ε-greedy (ε = 0.1) on the absolute slope of that task's last 20 episode successes; untried tasks first |
 
 Every environment step on every task counts toward the budget B = 2M.
 
@@ -53,6 +54,16 @@ Every environment step on every task counts toward the budget B = 2M.
 | `difficulty` | Direct on each of the 16 tasks alone, 0.5M steps, 2 seeds |
 | `sanity` | Direct on M₁,₀ and M₄,₀ |
 | `sensitivity` | ρ ∈ {0.25, 0.75} and τ ∈ {0.5, 0.8}, 3 seeds |
+| `teacher` | Teacher-Student automatic curriculum × 10 seeds (written to `results_v2/main`) |
+
+## Extra checks
+
+* `python ceiling.py` — oracle BFS over (position, key, door) on every evaluation layout; writes
+  `ceiling.csv` with the attainable success rate within T_max = 150 and shortest-solution lengths.
+* `python sb3_check.py --impl {numpy,sb3} --task 4 0 --budget 600000 --eval-every 50000 --seed 42` —
+  reference check of the NumPy PPO against Stable-Baselines3 with matched hyperparameters
+  (needs `pip install torch stable-baselines3 gymnasium`). Uses the paper-v1 code in
+  `reference_v1/` (code at tag paper-v1).
 
 ## Seeds and reproducibility
 

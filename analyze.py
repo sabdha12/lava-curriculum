@@ -24,10 +24,10 @@ N_BOOT = 10_000
 RNG = np.random.default_rng(0)
 
 LABEL = {"direct": "Direct", "fixed": "Progressive-Fixed", "threshold": "Progressive-Threshold",
-         "mixed": "Mixed-Tasks", "fixed_reverse": "Fixed, reverse order",
+         "mixed": "Mixed-Tasks", "teacher": "Teacher-Student (auto)", "fixed_reverse": "Fixed, reverse order",
          "fixed_random": "Fixed, random order", "threshold_random": "Threshold, random order",
          "warmstart": "Warm-start only (M1,0 then target)"}
-MAIN = ["direct", "fixed", "threshold", "mixed"]
+MAIN = ["direct", "fixed", "threshold", "mixed", "teacher"]
 CONTROLS = ["fixed_reverse", "fixed_random", "threshold_random", "warmstart"]
 SEQUENTIAL = {"fixed", "threshold", "fixed_reverse", "fixed_random", "threshold_random"}
 
