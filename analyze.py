@@ -1,61 +1,57 @@
 """
-analyze.py - turns results/*.json into the paper's tables, figures and a summary.
+analyze.py - turns results/*.json into tables, figures and a summary.
 
-    python analyze.py
-Outputs (in ./paper_outputs):
-    results_tables.tex   filled LaTeX tables (same labels as the paper)
-    summary.md           every number needed to write the results text
-    fig_layouts.png, fig_target_curve.png, fig_per_stage.png, fig_forgetting.png
+    python analyze.py                          # reads ./results_v2, writes ./paper_outputs_v2
+    python analyze.py --results ../lava_curriculum/results --out reanalysis_v1
+
+Statistics
+  * Every metric is first averaged within a seed (one number per run), then the
+    95% CI is a percentile bootstrap over seeds only (10,000 resamples). Episodes
+    within a seed are not resampled: the 100 evaluation layouts are fixed, so
+    the seed is the unit of replication.
+  * Differences vs Direct use an independent bootstrap of both groups.
+  * T_strong(tau*) is reported for tau* in {0.6, 0.7, 0.8}: reached/total,
+    median over all seeds (censored runs count as "> B"; the median is only
+    finite when more than half the seeds reach tau*), and the restricted mean
+    with censored runs set to B (a lower bound on the true mean).
 """
-import glob, json, os
+import argparse, glob, json, os
 from collections import defaultdict
 import numpy as np
-import matplotlib
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 
-from lava_env import (make_layout, rejection_rates, SPECS, TASKS, TRAIN_POOL,
-                      EVAL_TEST_SEEDS, LAVA, WALL, GOAL, KEY, DOOR_CLOSED)
-
-OUT = "paper_outputs"
-REGIMES = ["direct", "fixed", "threshold", "mixed"]
-LABEL = {"direct": "Direct", "fixed": "Progressive-Fixed",
-         "threshold": "Progressive-Threshold", "mixed": "Mixed-Replay"}
-SHORT = {"direct": "Direct", "fixed": "Prog.-Fixed",
-         "threshold": "Prog.-Thresh.", "mixed": "Mixed-Replay"}
-COLOR = {"direct": "#257de0", "fixed": "#f47230", "threshold": "#00b894", "mixed": "#f2a600"}
-STYLE = {"direct": "-", "fixed": "--", "threshold": "-.", "mixed": ":"}
-MARK = {"direct": "o", "fixed": "s", "threshold": "^", "mixed": "D"}
-TAU_STAR = 0.80
+TAUS = (0.6, 0.7, 0.8)
+N_BOOT = 10_000
 RNG = np.random.default_rng(0)
+
+LABEL = {"direct": "Direct", "fixed": "Progressive-Fixed", "threshold": "Progressive-Threshold",
+         "mixed": "Mixed-Tasks", "fixed_reverse": "Fixed, reverse order",
+         "fixed_random": "Fixed, random order", "threshold_random": "Threshold, random order",
+         "warmstart": "Warm-start only (M1,0 then target)"}
+MAIN = ["direct", "fixed", "threshold", "mixed"]
+CONTROLS = ["fixed_reverse", "fixed_random", "threshold_random", "warmstart"]
+SEQUENTIAL = {"fixed", "threshold", "fixed_reverse", "fixed_random", "threshold_random"}
 
 
 # --------------------------------------------------------------- stats
-def iqm(x):
-    x = np.sort(np.asarray(x, float).ravel())
-    n = len(x)
-    lo, hi = int(np.floor(0.25 * n)), int(np.ceil(0.75 * n))
-    return float(x[lo:hi].mean()) if hi > lo else float(x.mean())
+def boot_ci(per_seed):
+    x = np.asarray(per_seed, float)
+    if len(x) == 1:
+        return float(x[0]), float("nan"), float("nan")
+    b = x[RNG.integers(0, len(x), (N_BOOT, len(x)))].mean(1)
+    return float(x.mean()), float(np.quantile(b, 0.025)), float(np.quantile(b, 0.975))
 
 
-def iqm_ci(scores, n_boot=5000):
-    """Mean with a 95% stratified bootstrap CI (resample seeds, then episodes
-    within each seed). scores: (n_seeds, n_episodes) or (n_seeds,).
-    (Name kept for compatibility; IQM is unsuitable for 0/1 outcomes.)"""
-    s = np.asarray(scores, float)
-    if s.ndim == 1:
-        s = s[:, None]
-    n_s, n_e = s.shape
-    boots = np.empty(n_boot)
-    for b in range(n_boot):
-        rows = s[RNG.integers(0, n_s, n_s)]
-        if n_e > 1:
-            rows = np.take_along_axis(rows, RNG.integers(0, n_e, rows.shape), 1)
-        boots[b] = rows.mean()
-    return float(s.mean()), float(np.quantile(boots, 0.025)), float(np.quantile(boots, 0.975))
+def boot_diff(a, b):
+    a, b = np.asarray(a, float), np.asarray(b, float)
+    da = a[RNG.integers(0, len(a), (N_BOOT, len(a)))].mean(1)
+    db = b[RNG.integers(0, len(b), (N_BOOT, len(b)))].mean(1)
+    d = da - db
+    return float(a.mean() - b.mean()), float(np.quantile(d, 0.025)), float(np.quantile(d, 0.975))
 
 
 def fmt(m, lo, hi, d=2):
+    if np.isnan(lo):
+        return f"{m:.{d}f}"
     return f"{m:.{d}f} [{lo:.{d}f}, {hi:.{d}f}]"
 
 
@@ -64,324 +60,236 @@ def load(folder):
     runs = defaultdict(list)
     for p in sorted(glob.glob(os.path.join(folder, "*.json"))):
         r = json.load(open(p))
-        name = os.path.basename(p).rsplit("_s", 1)[0]
-        runs[name].append(r)
+        runs[os.path.basename(p).rsplit("_s", 1)[0]].append(r)
     for v in runs.values():
         v.sort(key=lambda r: r["seed"])
     return runs
 
 
-def t_strong(run):
+def target_final(run, mode="greedy"):
+    if "final_target_train" in run:
+        return np.mean(run["final_target_train"][mode])
+    return np.mean(run["final_train"]["4"][mode])
+
+
+def t_strong(run, tau, mode="greedy"):
     for c in run["curve"]:
-        if c["greedy"] >= TAU_STAR:
+        if c[mode] >= tau:
             return c["step"]
     return None
 
 
-def forgetting(run):
-    R = {j: np.mean(run["final_train"][j]["greedy"]) for j in run["final_train"]}
-    F = {j: run["sr_done"][j] - R[j] for j in run["sr_done"]}
-    return F
+def forgetting(run, key="sr_done", mode="greedy"):
+    R = {j: np.mean(run["final_train"][j][mode]) for j in run["final_train"]}
+    return {j: run[key][j] - R[j] for j in run.get(key, {})}
 
 
-def stage_entry(run):
-    """step at which each stage was entered (first task of the stage)."""
-    ent = {}
-    for task, step in run["task_entry_step"].items():
-        st = int(task.strip("()").split(",")[0])
-        ent[st] = min(ent.get(st, step), step)
-    return ent
+def tstrong_cell(R, tau, mode="greedy"):
+    B = R[0]["budget"]
+    ts = [t_strong(x, tau, mode) for x in R]
+    n = sum(t is not None for t in ts)
+    vals = np.array([t if t is not None else np.inf for t in ts], float)
+    med = np.median(vals)
+    med_s = f"{med / 1e6:.2f}" if np.isfinite(med) else f">{B / 1e6:g}"
+    rm = boot_ci(np.minimum(vals, B) / 1e6)
+    return f"{n}/{len(R)}", med_s, fmt(*rm)
 
 
-# ---------------------------------------------------------------- main
-def main():
-    os.makedirs(OUT, exist_ok=True)
-    main_runs = load("results/main")
-    sens = load("results/sensitivity")
-    sanity = load("results/sanity")
-    budget = main_runs["direct"][0]["budget"]
-    n_seeds = len(main_runs["direct"])
-    md, tex = [], []
+def pre_target_breakdown(run):
+    """Steps (k) on stages 1-3, on stage-4 tasks before the target, and on the target."""
+    if "steps_by_task" in run:
+        s = run["steps_by_task"]
+        tgt = str(tuple(run.get("target", (4, 3))))
+        s13 = sum(v for k, v in s.items() if int(k.strip("()").split(",")[0]) < 4)
+        s4pre = sum(v for k, v in s.items() if k.startswith("(4") and k != tgt)
+        return s13 / 1e3, s4pre / 1e3, s.get(tgt, 0) / 1e3
+    ent = run["task_entry_step"]          # v1 logs: derive from entry steps
+    e40, e43 = ent.get("(4, 0)"), ent.get("(4, 3)")
+    if e40 is None or e43 is None:
+        return None
+    return e40 / 1e3, (e43 - e40) / 1e3, (run["budget"] - e43) / 1e3
 
-    # ---- Table: main results
-    md.append(f"# Results summary\n\nBudget {budget:,} steps, {n_seeds} seeds, "
-              f"mean [95% stratified bootstrap CI]. tau* = {TAU_STAR}.\n")
-    md.append("## Main results (greedy evaluation)\n")
-    md.append("| Regime | SR_final | SR_final (stoch.) | T_strong (M steps) | reached | F_bar | |J| | SR_gen | SR_gen (stoch.) |")
-    md.append("|---|---|---|---|---|---|---|---|---|")
-    rows = []
-    for r in REGIMES:
-        R = main_runs[r]
-        srf = iqm_ci([x["final_train"]["4"]["greedy"] for x in R])
-        srf_s = iqm_ci([x["final_train"]["4"]["stochastic"] for x in R])
-        gen = iqm_ci([x["final_test"]["greedy"] for x in R])
-        gen_s = iqm_ci([x["final_test"]["stochastic"] for x in R])
-        ts = [t_strong(x) for x in R]
-        reached = sum(t is not None for t in ts)
-        tsv = [(t if t is not None else budget) / 1e6 for t in ts]
-        tsc = iqm_ci(tsv)
-        ts_cell = (fmt(*tsc) + f" ({reached}/{len(R)})") if reached else f"n.r.\\ (0/{len(R)})"
-        if r in ("fixed", "threshold"):
-            Fs = [forgetting(x) for x in R]
-            fbar = iqm_ci([np.mean(list(f.values())) for f in Fs])
-            js = [len(f) for f in Fs]
-            j_cell = str(js[0]) if min(js) == max(js) else f"{min(js)}--{max(js)}"
-            f_cell = fmt(*fbar)
-        else:
-            f_cell, j_cell = "--", "--"
-        rows.append(f"{LABEL[r]} & {fmt(*srf)} & {ts_cell} & {f_cell} & {j_cell} & {fmt(*gen)} \\\\")
-        md.append(f"| {LABEL[r]} | {fmt(*srf)} | {fmt(*srf_s)} | {ts_cell.replace(chr(92)+' ', ' ')} | "
-                  f"{reached}/{len(R)} | {f_cell} | {j_cell} | {fmt(*gen)} | {fmt(*gen_s)} |")
-    tex.append(r"""\begin{table}[t]
-\centering
-\caption{PPO Results on \texttt{LavaCurriculumEnv} (%s Steps per Run, Mean [95\%% CI] over %s Seeds). $T_{\text{strong}}$ in Millions of Steps; Runs That Never Reach $\tau^*$ Count as $B$; (Reached/Total).}
-\label{tab:exp_results}
-\resizebox{\columnwidth}{!}{%%
-\begin{tabular}{@{}lccccc@{}}
-\toprule
-\textbf{Configuration} & \textbf{SR$_{\text{final}}$} & \textbf{T$_{\text{strong}}$} & \textbf{$\overline{\text{F}}$} & \textbf{$|\mathcal{J}|$} & \textbf{SR$_{\text{gen}}$} \\
-\midrule
-%s
-\bottomrule
-\end{tabular}%%
-}
-\end{table}
-""" % (f"{budget/1e6:g}M", ["Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten"][n_seeds] if n_seeds <= 10 else n_seeds, "\n".join(rows)))
 
-    # ---- Table: per-stage retention
-    md.append("\n## Per-stage end-of-training success R_j (greedy, hardest task of each stage)\n")
-    md.append("| Regime | Stage 1 | Stage 2 | Stage 3 | Stage 4 (target) |\n|---|---|---|---|---|")
-    rows = []
-    for r in REGIMES:
-        cells = [fmt(*iqm_ci([x["final_train"][str(j)]["greedy"] for x in main_runs[r]])) for j in (1, 2, 3, 4)]
-        rows.append(f"{SHORT[r]} & " + " & ".join(cells) + r" \\")
-        md.append(f"| {LABEL[r]} | " + " | ".join(cells) + " |")
-    tex.append(r"""\begin{table}[t]
-\centering
-\caption{End-of-Training Success on the Hardest Task of Each Stage ($R_j$, Greedy, $\Xi_{\text{train}}$). Mean [95\% CI] over Five Seeds.}
-\label{tab:perstage}
-\resizebox{\columnwidth}{!}{%
-\begin{tabular}{@{}lcccc@{}}
-\toprule
-\textbf{Regime} & \textbf{St.\,1} & \textbf{St.\,2} & \textbf{St.\,3} & \textbf{St.\,4 (target)} \\
-\midrule
-""" + "\n".join(rows) + r"""
-\bottomrule
-\end{tabular}%
-}
-\end{table}
-""")
+# ---------------------------------------------------------------- report
+def report(res_dir, out):
+    os.makedirs(out, exist_ok=True)
+    groups = {}
+    for sub in ("main", "controls"):
+        groups.update(load(os.path.join(res_dir, sub)))
+    order = [r for r in MAIN + CONTROLS if r in groups]
+    md = []
+    n = {r: len(groups[r]) for r in order}
+    B = groups[order[0]][0]["budget"]
+    md.append(f"# Results summary ({res_dir})\n")
+    md.append(f"Budget {B:,} steps. Seeds per regime: " + ", ".join(f"{LABEL[r]} {n[r]}" for r in order)
+              + ". Mean [95% CI], percentile bootstrap over seeds only.\n")
 
-    # ---- forgetting detail
-    md.append("\n## Forgetting per stage (SR_done - R_j), per seed\n")
-    for r in ("fixed", "threshold"):
-        for x in main_runs[r]:
-            f = forgetting(x)
-            md.append(f"- {LABEL[r]} seed {x['seed']}: SR_done={ {k: round(v, 2) for k, v in x['sr_done'].items()} }, "
-                      f"F={ {k: round(v, 2) for k, v in f.items()} }")
+    for mode in ("greedy", "stochastic"):
+        md.append(f"\n## Final success, {mode} evaluation\n")
+        md.append("| Regime | SR_final (target, Xi_train) | SR_gen (target, Xi_test) | R_1 | R_2 | R_3 |")
+        md.append("|---|---|---|---|---|---|")
+        for r in order:
+            R = groups[r]
+            cells = [fmt(*boot_ci([target_final(x, mode) for x in R])),
+                     fmt(*boot_ci([np.mean(x["final_test"][mode]) for x in R]))]
+            cells += [fmt(*boot_ci([np.mean(x["final_train"][str(j)][mode]) for x in R])) for j in (1, 2, 3)]
+            md.append(f"| {LABEL[r]} | " + " | ".join(cells) + " |")
 
-    # ---- Table: threshold progression
-    md.append("\n## Progressive-Threshold: steps per stage (thousands)\n")
-    rows = []
-    for x in main_runs["threshold"]:
-        ent = stage_entry(x)
-        cells = []
-        for st in (1, 2, 3, 4):
-            if st not in ent:
-                cells.append("--")
+    md.append("\n## Difference from Direct (greedy), mean [95% CI]\n")
+    md.append("| Regime | dSR_final | dSR_gen | dSR_final (stoch.) |\n|---|---|---|---|")
+    D = groups.get("direct")
+    if D:
+        for r in order:
+            if r == "direct":
                 continue
-            end = ent.get(st + 1, x["budget"])
-            cells.append(f"{(end - ent[st]) / 1e3:.0f}")
-        fin = x["final_task_reached"].replace(" ", "")
-        rows.append(f"{x['seed']} & " + " & ".join(cells) + f" & ${fin}$ \\\\")
-        md.append(f"- seed {x['seed']}: stage steps(k) = {cells}, final task {fin}, "
-                  f"entered target at step {x['task_entry_step'].get('(4, 3)')}")
-    tex.append(r"""\begin{table}[t]
-\centering
-\caption{\texttt{Progressive-Threshold}: Environment Steps (Thousands) Spent on Each Stage, per Seed. ``--'' = Stage Not Reached.}
-\label{tab:progress}
-\footnotesize\setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}lccccc@{}}
-\toprule
-\textbf{Seed} & \textbf{St.\,1} & \textbf{St.\,2} & \textbf{St.\,3} & \textbf{St.\,4} & \textbf{Final task} \\
-\midrule
-""" + "\n".join(rows) + r"""
-\bottomrule
-\end{tabular}
-\end{table}
-""")
+            R = groups[r]
+            c1 = fmt(*boot_diff([target_final(x) for x in R], [target_final(x) for x in D]))
+            c2 = fmt(*boot_diff([np.mean(x["final_test"]["greedy"]) for x in R],
+                                [np.mean(x["final_test"]["greedy"]) for x in D]))
+            c3 = fmt(*boot_diff([target_final(x, "stochastic") for x in R],
+                                [target_final(x, "stochastic") for x in D]))
+            md.append(f"| {LABEL[r]} | {c1} | {c2} | {c3} |")
 
-    # ---- Table: task parameters + rejection rates
-    rej = rejection_rates(np.concatenate([TRAIN_POOL, EVAL_TEST_SEEDS]))
-    rows = []
-    md.append("\n## Task parameters and BFS rejection rates\n")
-    for (i, d) in TASKS:
-        s = SPECS[(i, d)]
-        dist = "--" if s["max_dist"] is None else str(s["max_dist"])
-        rows.append(f"{i} & {d} & ${s['size']}\\times{s['size']}$ & {s['lava']} & "
-                    f"{'yes' if s['keydoor'] else 'no'} & {dist} & {rej[(i, d)]:.1f} \\\\")
-        md.append(f"- ({i},{d}): {s['size']}x{s['size']}, lava {s['lava']}, key/door {s['keydoor']}, "
-                  f"max goal dist {dist}, rejected {rej[(i, d)]:.1f}%")
-    tex.append(r"""\begin{table}[t]
-\centering
-\caption{Task Parameters for Each Stage and Difficulty Level. Max.\ Dist.\ Is the Largest Start--Goal Manhattan Distance; Rej.\ Is the Share of Generated Layouts Rejected as Unsolvable.}
-\label{tab:tasks}
-\footnotesize\setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}ccccccc@{}}
-\toprule
-\textbf{Stage} & $d$ & \textbf{Grid} & \textbf{Lava} & \textbf{Key/door} & \textbf{Max.\ dist.} & \textbf{Rej.\,(\%)} \\
-\midrule
-""" + "\n".join(rows) + r"""
-\bottomrule
-\end{tabular}
-\end{table}
-""")
+    for mode in ("greedy", "stochastic"):
+        md.append(f"\n## T_strong on the target ({mode} evaluation, all steps counted, M steps)\n")
+        md.append("Reached = seeds whose evaluated target success ever hit tau* within the budget. "
+                  "Median over all seeds (\">B\" when half or more never reach it). "
+                  "Restricted mean: censored runs set to B, so it is a lower bound.\n")
+        md.append("| Regime | " + " | ".join(f"tau*={t}: reached / median / restricted mean" for t in TAUS) + " |")
+        md.append("|---|" + "---|" * len(TAUS))
+        for r in order:
+            md.append(f"| {LABEL[r]} | " + " | ".join(" / ".join(tstrong_cell(groups[r], t, mode)) for t in TAUS) + " |")
 
-    # ---- sanity checks
-    md.append("\n## Sanity checks (Direct on an easy target)\n")
-    for name, R in sorted(sanity.items()):
-        x = R[0]
-        ts = t_strong(x)
-        md.append(f"- {name}: first step with greedy SR >= {TAU_STAR}: {ts}; final greedy SR "
-                  f"{np.mean(x['final_test']['greedy']):.2f} (test layouts)")
-
-    # ---- sensitivity
-    md.append("\n## Sensitivity (3 seeds; default rows use seeds 42/101/202 of the main runs)\n")
-    md.append("| Variant | SR_final | T_strong (M) | reached | F_bar |\n|---|---|---|---|---|")
-    variants = [("fixed, rho=0.25", sens.get("fixed_rho0.25")),
-                ("fixed, rho=0.5 (default)", [x for x in main_runs["fixed"] if x["seed"] in (42, 101, 202)]),
-                ("fixed, rho=0.75", sens.get("fixed_rho0.75")),
-                ("threshold, tau=0.5", sens.get("threshold_tau0.5")),
-                ("threshold, tau=0.6 (default)", [x for x in main_runs["threshold"] if x["seed"] in (42, 101, 202)]),
-                ("threshold, tau=0.8", sens.get("threshold_tau0.8"))]
-    for name, R in variants:
-        if not R:
-            md.append(f"| {name} | (not run) | | | |")
+    md.append("\n## Forgetting (sequential regimes): F_bar = mean_j (SR_done_j - R_j), greedy\n")
+    md.append("| Regime | F_1 | F_2 | F_3 | F_bar |\n|---|---|---|---|---|")
+    for r in order:
+        if r not in SEQUENTIAL:
             continue
-        srf = iqm_ci([x["final_train"]["4"]["greedy"] for x in R])
-        ts = [t_strong(x) for x in R]
-        reached = sum(t is not None for t in ts)
-        tsc = iqm_ci([(t or R[0]["budget"]) / 1e6 for t in ts])
-        fb = iqm_ci([np.mean(list(forgetting(x).values())) for x in R])
-        md.append(f"| {name} | {fmt(*srf)} | {fmt(*tsc)} | {reached}/{len(R)} | {fmt(*fb)} |")
+        Fs = [forgetting(x) for x in groups[r]]
+        cells = []
+        for j in ("1", "2", "3"):
+            v = [f[j] for f in Fs if j in f]
+            cells.append(fmt(*boot_ci(v)) if v else "--")
+        cells.append(fmt(*boot_ci([np.mean(list(f.values())) for f in Fs if f])))
+        md.append(f"| {LABEL[r]} | " + " | ".join(cells) + " |")
+    md.append("\nSR_done at the moment each stage was left (greedy), mean over seeds:")
+    for r in order:
+        if r in SEQUENTIAL:
+            Rr = groups[r]
+            md.append(f"- {LABEL[r]}: " + ", ".join(
+                f"stage {j}: {np.mean([x['sr_done'][j] for x in Rr if j in x['sr_done']]):.2f}"
+                for j in ("1", "2", "3") if any(j in x["sr_done"] for x in Rr)))
 
-    # ---- wall time
-    wt = [x["wall_time_s"] for r in REGIMES for x in main_runs[r]]
-    md.append(f"\nWall time per main run: mean {np.mean(wt):.0f}s, total {np.sum(wt)/60:.1f} min.\n")
+    md.append("\n## Where the steps went (thousands): stages 1-3 / stage-4 tasks before the target / target\n")
+    for r in order:
+        rows = [pre_target_breakdown(x) for x in groups[r]]
+        rows = [x for x in rows if x is not None]
+        if not rows:
+            continue
+        a = np.array(rows)
+        md.append(f"- {LABEL[r]}: stages 1-3 {a[:,0].min():.0f}-{a[:,0].max():.0f} (mean {a[:,0].mean():.0f}); "
+                  f"stage-4 pre-target {a[:,1].min():.0f}-{a[:,1].max():.0f} (mean {a[:,1].mean():.0f}); "
+                  f"all pre-target {(a[:,0]+a[:,1]).min():.0f}-{(a[:,0]+a[:,1]).max():.0f}; "
+                  f"target {a[:,2].min():.0f}-{a[:,2].max():.0f} (share {a[:,2].mean()/B*1e3:.2f})")
+    if "threshold" in groups:
+        md.append("\nProgressive-Threshold per seed (k steps: stage 1, 2, 3, stage-4 pre-target, target; target entry step):")
+        for x in groups["threshold"]:
+            ent = x["task_entry_step"]
+            st = {}
+            for task, step in ent.items():
+                s_ = int(task.strip("()").split(",")[0]); st[s_] = min(st.get(s_, step), step)
+            e43 = ent.get("(4, 3)")
+            cells = [f"{(st[s+1]-st[s])/1e3:.0f}" if s in st and s+1 in st else "--" for s in (1, 2, 3)]
+            if e43 is not None and 4 in st:
+                cells += [f"{(e43-st[4])/1e3:.0f}", f"{(x['budget']-e43)/1e3:.0f}"]
+            md.append(f"- seed {x['seed']}: " + ", ".join(cells) + f"; entered target at {e43}")
 
-    open(os.path.join(OUT, "results_tables.tex"), "w").write("\n".join(tex))
-    open(os.path.join(OUT, "summary.md"), "w").write("\n".join(md))
-    figures(main_runs)
-    print("\n".join(md))
+    if "threshold_random" in groups:
+        md.append("\nThreshold, random order: final task reached per seed: " + ", ".join(
+            f"{x['seed']}:{x['final_task_reached']}" for x in groups["threshold_random"]))
 
-
-# ------------------------------------------------------------- figures
-def _style(ax):
-    for s in ("top", "right"):
-        ax.spines[s].set_visible(False)
-    ax.spines["left"].set_color("#9c9c9c")
-    ax.spines["bottom"].set_color("#9c9c9c")
-    ax.tick_params(colors="#555555", labelsize=8)
-    ax.grid(axis="y", color="#e6e6e6", linewidth=0.6)
-    ax.set_axisbelow(True)
-
-
-def _curve_band(runs, key_fn):
-    steps = [c["step"] for c in runs[0]["curve"]]
-    vals = np.array([[key_fn(r, i) for i in range(len(steps))] for r in runs])
-    m, lo, hi = [], [], []
-    for i in range(len(steps)):
-        a, b, c = iqm_ci(vals[:, i], n_boot=1000)
-        m.append(a); lo.append(b); hi.append(c)
-    return np.array(steps) / 1e6, np.array(m), np.array(lo), np.array(hi)
-
-
-def figures(main_runs):
-    plt.rcParams.update({"font.family": "serif", "font.size": 9})
-
-    # Fig: target-task learning curves
-    fig, ax = plt.subplots(figsize=(3.5, 2.4))
-    for r in REGIMES:
-        x, m, lo, hi = _curve_band(main_runs[r], lambda run, i: run["curve"][i]["greedy"])
-        ax.fill_between(x, lo, hi, color=COLOR[r], alpha=0.15, linewidth=0)
-        ax.plot(x, m, STYLE[r], color=COLOR[r], linewidth=1.6, label=LABEL[r],
-                marker=MARK[r], markevery=8, markersize=4)
-    ax.axhline(TAU_STAR, color="#9c9c9c", linewidth=0.8, linestyle=(0, (2, 2)))
-    ax.text(0.02, TAU_STAR + 0.02, r"$\tau^*=0.8$", fontsize=7, color="#555555")
-    ax.set_xlabel("Total steps, all tasks counted (M)")
-    ax.set_ylabel("Target (4,3) success (greedy)")
-    ax.set_ylim(0, 1.02)
-    _style(ax)
-    ax.legend(fontsize=7, frameon=False, loc="lower right")
-    fig.tight_layout()
-    fig.savefig(os.path.join(OUT, "fig_target_curve.png"), dpi=300)
-    plt.close(fig)
-
-    # Fig: per-stage curves, one panel per regime
-    fig, axes = plt.subplots(2, 2, figsize=(3.5, 3.2), sharex=True, sharey=True)
-    stage_col = {"1": "#257de0", "2": "#f47230", "3": "#00b894", "4": "#f2a600"}
-    stage_sty = {"1": "-", "2": "--", "3": "-.", "4": ":"}
-    for ax, r in zip(axes.ravel(), REGIMES):
-        for j in ("1", "2", "3", "4"):
-            x, m, _, _ = _curve_band(main_runs[r], lambda run, i, j=j: run["stage_curve"][i][j])
-            ax.plot(x, m, stage_sty[j], color=stage_col[j], linewidth=1.3, label=f"Stage {j} ($d$=3)")
-        ax.set_title(LABEL[r], fontsize=8)
-        ax.set_ylim(0, 1.02)
-        _style(ax)
-    for ax in axes[1]:
-        ax.set_xlabel("Steps (M)", fontsize=8)
-    for ax in axes[:, 0]:
-        ax.set_ylabel("Success (greedy)", fontsize=8)
-    h, l = axes[0, 0].get_legend_handles_labels()
-    fig.legend(h, l, loc="lower center", ncol=2, fontsize=7, frameon=False)
-    fig.tight_layout(rect=(0, 0.1, 1, 1))
-    fig.savefig(os.path.join(OUT, "fig_per_stage.png"), dpi=300)
-    plt.close(fig)
-
-    # Fig: forgetting per stage
-    fig, ax = plt.subplots(figsize=(3.5, 2.2))
-    width = 0.36
-    for o, r in zip((-width / 2, width / 2), ("fixed", "threshold")):
-        Fs = [forgetting(x) for x in main_runs[r]]
-        for j in (1, 2, 3):
-            v = [f[str(j)] for f in Fs if str(j) in f]
-            if not v:
+    # ---- difficulty validation
+    diff = load(os.path.join(res_dir, "difficulty"))
+    if diff:
+        md.append("\n## Difficulty validation: Direct training on each task alone (0.5M steps)\n")
+        md.append("Success on that task's own Xi_train layouts at the end of training; T at tau* in M steps (median, reached/total).\n")
+        md.append("| Task | n | SR greedy | SR stoch. | T_0.6 greedy | T_0.8 greedy | T_0.8 stoch. |")
+        md.append("|---|---|---|---|---|---|---|")
+        for (i, d) in [(i, d) for i in range(1, 5) for d in range(4)]:
+            R = diff.get(f"direct_{i}_{d}")
+            if not R:
                 continue
-            ax.bar(j + o, np.mean(v), width - 0.04, color=COLOR[r],
-                   label=LABEL[r] if j == 1 else None)
-            ax.scatter(np.full(len(v), j + o), v, s=10, color="#333333", zorder=3, linewidths=0)
-    ax.axhline(0, color="#9c9c9c", linewidth=0.8)
-    ax.set_xticks([1, 2, 3], ["Stage 1", "Stage 2", "Stage 3"])
-    ax.set_ylabel(r"Forgetting $F_j$")
-    _style(ax)
-    ax.legend(fontsize=7, frameon=False)
-    fig.tight_layout()
-    fig.savefig(os.path.join(OUT, "fig_forgetting.png"), dpi=300)
-    plt.close(fig)
+            def tc(tau, mode):
+                c = tstrong_cell(R, tau, mode)
+                return f"{c[1]} ({c[0]})"
+            md.append(f"| ({i},{d}) | {len(R)} | {fmt(*boot_ci([target_final(x) for x in R]))} | "
+                      f"{fmt(*boot_ci([target_final(x, 'stochastic') for x in R]))} | "
+                      f"{tc(0.6,'greedy')} | {tc(0.8,'greedy')} | {tc(0.8,'stochastic')} |")
 
-    # Fig: example layouts
-    from matplotlib.colors import ListedColormap
-    cmap = ListedColormap(["#ffffff", "#555555", "#f47230", "#00b894", "#f2a600", "#257de0", "#cce3fd"])
-    fig, axes = plt.subplots(1, 4, figsize=(7.0, 2.2))
-    for ax, st in zip(axes, (1, 2, 3, 4)):
-        grid, agent, goal, key, door, _ = make_layout(st, 3, 7)
-        ax.imshow(grid, cmap=cmap, vmin=0, vmax=6)
-        ax.text(agent[1], agent[0], "A", ha="center", va="center", fontsize=8, weight="bold")
-        if goal: ax.text(goal[1], goal[0], "G", ha="center", va="center", fontsize=7, color="white")
-        if key: ax.text(key[1], key[0], "K", ha="center", va="center", fontsize=7)
-        if door: ax.text(door[1], door[0], "D", ha="center", va="center", fontsize=7, color="white")
-        n = grid.shape[0]
-        ax.set_xticks(np.arange(-0.5, n), minor=True)
-        ax.set_yticks(np.arange(-0.5, n), minor=True)
-        ax.grid(which="minor", color="#dddddd", linewidth=0.4)
-        ax.tick_params(which="both", length=0, labelbottom=False, labelleft=False)
-        ax.set_title(f"Stage {st}, $d$=3 ({n}$\\times${n})", fontsize=8)
-    fig.text(0.5, 0.02, "A agent   G goal   K key   D locked door   orange: lava   grey: wall",
-             ha="center", fontsize=7, color="#333333")
-    fig.tight_layout(rect=(0, 0.07, 1, 0.97))
-    fig.savefig(os.path.join(OUT, "fig_layouts.png"), dpi=300)
-    plt.close(fig)
+    sens = load(os.path.join(res_dir, "sensitivity"))
+    if sens:
+        md.append("\n## Sensitivity (3 seeds)\n")
+        md.append("| Variant | SR_final | T_0.8 reached / median / restr. mean | F_bar |\n|---|---|---|---|")
+        base = {k: [x for x in groups.get(k, []) if x["seed"] in (42, 101, 202)] for k in ("fixed", "threshold")}
+        for name, R in [("fixed rho=0.25", sens.get("fixed_rho0.25")), ("fixed rho=0.5", base["fixed"]),
+                        ("fixed rho=0.75", sens.get("fixed_rho0.75")), ("threshold tau=0.5", sens.get("threshold_tau0.5")),
+                        ("threshold tau=0.6", base["threshold"]), ("threshold tau=0.8", sens.get("threshold_tau0.8"))]:
+            if not R:
+                continue
+            md.append(f"| {name} | {fmt(*boot_ci([target_final(x) for x in R]))} | "
+                      f"{' / '.join(tstrong_cell(R, 0.8))} | "
+                      f"{fmt(*boot_ci([np.mean(list(forgetting(x).values())) for x in R]))} |")
+
+    san = load(os.path.join(res_dir, "sanity"))
+    if san:
+        md.append("\n## Sanity checks\n")
+        for k, R in sorted(san.items()):
+            x = R[0]
+            md.append(f"- {k}: first eval with greedy SR>=0.8 at {t_strong(x, 0.8)}; "
+                      f"final test greedy {np.mean(x['final_test']['greedy']):.2f}, stoch {np.mean(x['final_test']['stochastic']):.2f}")
+
+    wt = [x["wall_time_s"] for r in order for x in groups[r]]
+    md.append(f"\nWall time per 2M-step run: mean {np.mean(wt):.0f}s.\n")
+    text = "\n".join(md)
+    open(os.path.join(out, "summary.md"), "w", encoding="utf-8").write(text)
+    try:
+        figures(groups, order, out)
+    except Exception as e:                     # figures are optional
+        print("figures skipped:", e)
+    print(text)
+
+
+def figures(groups, order, out):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    plt.rcParams.update({"font.family": "serif", "font.size": 9})
+    colors = plt.cm.tab10.colors
+    for keys, fname in ((MAIN, "fig_target_curve.png"), (order, "fig_target_curve_all.png")):
+        fig, ax = plt.subplots(figsize=(3.5 if keys is MAIN else 5.5, 2.6))
+        for c, r in zip(colors, [k for k in keys if k in groups]):
+            R = groups[r]
+            L = min(len(x["curve"]) for x in R)
+            x = np.array([c_["step"] for c_ in R[0]["curve"][:L]]) / 1e6
+            v = np.array([[c_["greedy"] for c_ in run["curve"][:L]] for run in R])
+            ci = np.array([boot_ci(v[:, i])[1:] for i in range(L)])
+            ax.fill_between(x, ci[:, 0], ci[:, 1], color=c, alpha=0.15, linewidth=0)
+            ax.plot(x, v.mean(0), color=c, linewidth=1.4, label=f"{LABEL[r]} (n={len(R)})")
+        ax.axhline(0.8, color="#999", lw=0.8, ls=":")
+        ax.set_xlabel("Total steps, all tasks counted (M)")
+        ax.set_ylabel("Target (4,3) success (greedy)")
+        ax.set_ylim(0, 1.02)
+        ax.legend(fontsize=6, frameon=False, loc="lower right")
+        for s in ("top", "right"):
+            ax.spines[s].set_visible(False)
+        fig.tight_layout()
+        fig.savefig(os.path.join(out, fname), dpi=300)
+        plt.close(fig)
 
 
 if __name__ == "__main__":
-    main()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--results", default="results_v2")
+    ap.add_argument("--out", default="paper_outputs_v2")
+    a = ap.parse_args()
+    report(a.results, a.out)

@@ -1,15 +1,30 @@
 """
 train.py - trains one PPO agent under one regime and saves a JSON log.
 
-Regimes: direct | fixed | threshold | mixed
+Regimes
+    direct      all steps on the target task
+    fixed       sequential curriculum, rho*B/(K-1) steps per non-target task
+    threshold   sequential curriculum, advance when the moving-window training
+                success on the current task reaches tau
+    mixed       every episode: target w.p. 0.5, else a uniform non-target task
+    warmstart   warm_steps on one easy task (default M_{1,0}), then the target
+
+--order (fixed / threshold only)
+    forward     (1,0), (1,1), ..., (4,2), then the target   [paper default]
+    reverse     (4,2), (4,1), ..., (1,0), then the target   [hard -> easy]
+    random      the 15 non-target tasks in a random order (drawn per seed),
+                then the target
+
     python train.py --regime threshold --seed 42 --budget 2000000
+    python train.py --regime fixed --order reverse --seed 42
 
 Every environment step on every task counts toward the budget.
-Writes results/<name>.json with learning curves, per-stage retention,
-forgetting, generalization outcomes, and stage-progression times.
+Training randomness (`rng`) and evaluation randomness (`eval_rng`) are separate,
+so how often you evaluate does not change the training run.
+Writes <out>/<name>_s<seed>.json.
 """
 import argparse, json, os, time
-from collections import deque
+from collections import deque, Counter
 import numpy as np
 
 from lava_env import (LavaCurriculumEnv, TASKS, TARGET, OBS_DIM, N_ACTIONS,
@@ -18,12 +33,13 @@ from ppo import PPO, gae
 
 N_ENVS = 8
 ROLLOUT = 512                    # total steps per update (64 per env)
-STAGE_FINAL = {(j, 3) for j in (1, 2, 3)}
+REGIMES = ("direct", "fixed", "threshold", "mixed", "warmstart")
+ORDERS = ("forward", "reverse", "random")
 
 
 # ------------------------------------------------------------ evaluation
 def evaluate(net, task, seeds, greedy, rng):
-    """One episode per layout seed, all run in parallel. Returns 0/1 array."""
+    """One episode per layout seed, all run in parallel. Returns a 0/1 array."""
     envs = [LavaCurriculumEnv(*task) for _ in seeds]
     obs = np.stack([e.reset(options={"layout_seed": int(s)})[0] for e, s in zip(envs, seeds)])
     active = np.ones(len(seeds), bool)
@@ -40,29 +56,54 @@ def evaluate(net, task, seeds, greedy, rng):
     return success
 
 
+def build_schedule(regime, order, seed, target, warm_task):
+    """Ordered list of tasks trained before (and ending with) the target."""
+    if regime == "direct":
+        return [target]
+    if regime == "warmstart":
+        return [warm_task, target]
+    pre = [t for t in TASKS if t != target]
+    if order == "reverse":
+        pre = pre[::-1]
+    elif order == "random":
+        perm = np.random.default_rng(seed + 2_000_000).permutation(len(pre))
+        pre = [pre[i] for i in perm]
+    return pre + [target]
+
+
 # ------------------------------------------------------------ training
 def train(regime, seed, budget, rho=0.5, tau=0.6, window=40, e_min=40,
-          eval_every=50_000, name=None, out_dir="results", verbose=True, target=TARGET):
-    """target: task Direct trains on and that is tracked as the target (sanity checks use (1,0), (4,0))."""
+          eval_every=50_000, name=None, out_dir="results", verbose=True,
+          target=TARGET, order="forward", warm_task=(1, 0), warm_steps=137_000):
+    assert regime in REGIMES and order in ORDERS
     rng = np.random.default_rng(seed)
+    eval_rng = np.random.default_rng(seed + 1_000_000)
     agent = PPO(OBS_DIM, N_ACTIONS, rng)
-    K = len(TASKS)
-    k = 0 if regime in ("fixed", "threshold") else K - 1
-    if regime == "direct":
-        k = TASKS.index(target)     # current task index
-    fixed_alloc = rho * budget / (K - 1)
+    target = tuple(target)
+    sched = build_schedule(regime, order, seed, target, tuple(warm_task))
+    K = len(sched)
+    sequential = regime in ("fixed", "threshold", "warmstart")
+    non_target = [t for t in TASKS if t != target]
+    stage_final = {(j, 3) for j in (1, 2, 3)} - {target}
+    k = 0
+    alloc = warm_steps if regime == "warmstart" else rho * budget / max(1, len(TASKS) - 1)
 
     def pick_task():
         if regime == "mixed":
-            return target if rng.random() < 0.5 else TASKS[int(rng.integers(K - 1))]
-        return TASKS[k]
+            return target if rng.random() < 0.5 else non_target[int(rng.integers(len(non_target)))]
+        return sched[k]
 
-    envs = [LavaCurriculumEnv(*TASKS[k], seed_pool=TRAIN_POOL) for _ in range(N_ENVS)]
+    envs = [LavaCurriculumEnv(*sched[0], seed_pool=TRAIN_POOL) for _ in range(N_ENVS)]
     obs = np.stack([e.reset(seed=int(rng.integers(1 << 31)),
                             options={"task": pick_task()})[0] for e in envs])
 
-    log = {"regime": regime, "seed": seed, "budget": budget, "rho": rho, "tau": tau,
-           "curve": [], "stage_curve": [], "sr_done": {}, "task_entry_step": {str(TASKS[k]): 0}}
+    log = {"regime": regime, "order": order, "seed": seed, "budget": budget, "rho": rho,
+           "tau": tau, "target": list(target), "schedule": [list(t) for t in sched],
+           "warm_task": list(warm_task) if regime == "warmstart" else None,
+           "warm_steps": warm_steps if regime == "warmstart" else None,
+           "curve": [], "stage_curve": [], "sr_done": {}, "sr_done_stoch": {},
+           "task_entry_step": {str(sched[0]): 0}}
+    steps_by_task, episodes_by_task = Counter(), Counter()
     t, steps_on_task, ep_window = 0, 0, deque(maxlen=window)
     next_eval, t0 = eval_every, time.time()
     T = ROLLOUT // N_ENVS
@@ -79,10 +120,14 @@ def train(regime, seed, budget, rho=0.5, tau=0.6, window=40, e_min=40,
             b_obs[s], b_act[s], b_logp[s], b_val[s] = obs, a, lp, v
             for i, e in enumerate(envs):
                 o, r, term, trunc, info = e.step(int(a[i]))
+                steps_by_task[str(e.task)] += 1
                 b_rew[s, i] = r
                 if term or trunc:
                     b_done[s, i] = 1.0
-                    if regime == "threshold" and e.task == TASKS[k]:
+                    if trunc and not term:   # time limit, not a true end: bootstrap V(final obs)
+                        b_rew[s, i] += agent.gamma * agent.net.forward(o[None])[1][0]
+                    episodes_by_task[str(e.task)] += 1
+                    if regime == "threshold" and e.task == sched[k]:
                         ep_window.append(info["success"])
                     o, _ = e.reset(options={"task": pick_task()})
                 obs[i] = o
@@ -95,46 +140,52 @@ def train(regime, seed, budget, rho=0.5, tau=0.6, window=40, e_min=40,
 
         # ---- curriculum pacing
         advance = False
-        if regime == "fixed" and k < K - 1 and steps_on_task >= fixed_alloc:
+        if regime in ("fixed", "warmstart") and k < K - 1 and steps_on_task >= alloc:
             advance = True
         if regime == "threshold" and k < K - 1 and len(ep_window) >= max(window, e_min) \
                 and np.mean(ep_window) >= tau:
             advance = True
         if advance:
-            if TASKS[k] in STAGE_FINAL:          # leaving a stage: record SR_done
-                sr = evaluate(agent.net, TASKS[k], EVAL_TRAIN_SEEDS, True, rng).mean()
-                log["sr_done"][str(TASKS[k][0])] = float(sr)
+            if sched[k] in stage_final:          # leaving a stage's hardest task: record SR_done
+                j = str(sched[k][0])
+                log["sr_done"][j] = float(evaluate(agent.net, sched[k], EVAL_TRAIN_SEEDS, True, eval_rng).mean())
+                log["sr_done_stoch"][j] = float(evaluate(agent.net, sched[k], EVAL_TRAIN_SEEDS, False, eval_rng).mean())
             k += 1
             steps_on_task = 0
             ep_window.clear()
-            log["task_entry_step"][str(TASKS[k])] = t
-            obs = np.stack([e.reset(options={"task": TASKS[k]})[0] for e in envs])
+            log["task_entry_step"][str(sched[k])] = t
+            obs = np.stack([e.reset(options={"task": sched[k]})[0] for e in envs])
 
         # ---- periodic evaluation (target + hardest task of every stage)
         if t >= next_eval or t >= budget:
             next_eval += eval_every
-            g = evaluate(agent.net, target, EVAL_TRAIN_SEEDS, True, rng).mean()
-            st = evaluate(agent.net, target, EVAL_TRAIN_SEEDS, False, rng).mean()
-            per_stage = {j: float(evaluate(agent.net, (j, 3), EVAL_TRAIN_SEEDS, True, rng).mean())
+            g = evaluate(agent.net, target, EVAL_TRAIN_SEEDS, True, eval_rng).mean()
+            st = evaluate(agent.net, target, EVAL_TRAIN_SEEDS, False, eval_rng).mean()
+            per_stage = {j: float(evaluate(agent.net, (j, 3), EVAL_TRAIN_SEEDS, True, eval_rng).mean())
                          for j in (1, 2, 3)}
-            log["curve"].append({"step": t, "greedy": float(g), "stochastic": float(st),
-                                 "task": str(TASKS[k]) if regime in ("fixed", "threshold") else regime})
+            cur = str(sched[k]) if sequential else regime
+            log["curve"].append({"step": t, "greedy": float(g), "stochastic": float(st), "task": cur})
             log["stage_curve"].append({"step": t, **{str(j): v for j, v in per_stage.items()}, "4": float(g)})
             if verbose:
-                print(f"[{name or regime} s{seed}] {t:>9,} steps  task={TASKS[k] if regime in ('fixed','threshold') else regime}"
-                      f"  target greedy={g:.2f} stoch={st:.2f}  stages={[round(v, 2) for v in per_stage.values()]}"
+                print(f"[{name or regime} s{seed}] {t:>9,} steps  task={cur}  target greedy={g:.2f} "
+                      f"stoch={st:.2f}  stages={[round(v, 2) for v in per_stage.values()]}"
                       f"  {time.time() - t0:.0f}s", flush=True)
 
     # ---- final evaluation
     final = {}
     for j in (1, 2, 3, 4):
         task = (j, 3)
-        final[str(j)] = {"greedy": evaluate(agent.net, task, EVAL_TRAIN_SEEDS, True, rng).tolist(),
-                         "stochastic": evaluate(agent.net, task, EVAL_TRAIN_SEEDS, False, rng).tolist()}
+        final[str(j)] = {"greedy": evaluate(agent.net, task, EVAL_TRAIN_SEEDS, True, eval_rng).tolist(),
+                         "stochastic": evaluate(agent.net, task, EVAL_TRAIN_SEEDS, False, eval_rng).tolist()}
     log["final_train"] = final
-    log["final_test"] = {"greedy": evaluate(agent.net, target, EVAL_TEST_SEEDS, True, rng).tolist(),
-                         "stochastic": evaluate(agent.net, target, EVAL_TEST_SEEDS, False, rng).tolist()}
-    log["final_task_reached"] = str(TASKS[k]) if regime in ("fixed", "threshold") else str(target)
+    log["final_target_train"] = {
+        "greedy": evaluate(agent.net, target, EVAL_TRAIN_SEEDS, True, eval_rng).tolist(),
+        "stochastic": evaluate(agent.net, target, EVAL_TRAIN_SEEDS, False, eval_rng).tolist()}
+    log["final_test"] = {"greedy": evaluate(agent.net, target, EVAL_TEST_SEEDS, True, eval_rng).tolist(),
+                         "stochastic": evaluate(agent.net, target, EVAL_TEST_SEEDS, False, eval_rng).tolist()}
+    log["final_task_reached"] = str(sched[k])
+    log["steps_by_task"] = dict(steps_by_task)
+    log["episodes_by_task"] = dict(episodes_by_task)
     log["wall_time_s"] = time.time() - t0
 
     os.makedirs(out_dir, exist_ok=True)
@@ -146,14 +197,18 @@ def train(regime, seed, budget, rho=0.5, tau=0.6, window=40, e_min=40,
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--regime", required=True, choices=["direct", "fixed", "threshold", "mixed"])
+    ap.add_argument("--regime", required=True, choices=REGIMES)
+    ap.add_argument("--order", default="forward", choices=ORDERS)
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--budget", type=int, default=2_000_000)
     ap.add_argument("--rho", type=float, default=0.5)
     ap.add_argument("--tau", type=float, default=0.6)
+    ap.add_argument("--warm-steps", type=int, default=137_000)
+    ap.add_argument("--target", type=int, nargs=2, default=list(TARGET))
     ap.add_argument("--eval-every", type=int, default=50_000)
     ap.add_argument("--name", default=None)
     ap.add_argument("--out", default="results")
     a = ap.parse_args()
     print(train(a.regime, a.seed, a.budget, a.rho, a.tau, eval_every=a.eval_every,
-                name=a.name, out_dir=a.out))
+                name=a.name, out_dir=a.out, target=tuple(a.target), order=a.order,
+                warm_steps=a.warm_steps))
