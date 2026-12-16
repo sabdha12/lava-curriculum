@@ -1,10 +1,4 @@
-git init
-git add .
-git commit -m "Add environment, PPO code, experiment runner and results"
-git branch -M main
-git remote add origin https://github.com/YOURNAME/lava-curriculum.git
-git pull origin main --allow-unrelated-histories
-git push -u origin main"""
+"""
 run_all.py - runs every experiment in the paper, in parallel.
 
     python run_all.py sanity        # Section V-B sanity checks (run first)
